@@ -1,6 +1,31 @@
 {
  "itens": [
   {
+   "id": "s79",
+   "criado": "2026-12-01T08:08:01+00:00",
+   "notas": [],
+   "historico": [],
+   "tipo": "short",
+   "titulo": "Por Que Você Demora Pra Responder Mensagem #shorts",
+   "descricao": "Efeito Zeigarnik (1927) e custo de resposta.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "responder mensagem",
+    "zeigarnik",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Demora pra responder",
+   "duracao_s": 18,
+   "run": "46602900961",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602900961",
+   "status": "renderizado"
+  },
+  {
    "id": "s125",
    "criado": "2026-12-01T08:07:33+00:00",
    "notas": [],
@@ -5632,5 +5657,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:07:40+00:00"
+ "atualizado": "2026-12-01T08:08:02+00:00"
 }
