@@ -1,0 +1,1862 @@
+{
+ "id": "015",
+ "titulo": "E se você fosse criado no escuro até os 16?",
+ "trilha": "misterio3",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você tem dezesseis anos. Está de pé numa praça, numa cidade que nunca viu, com uma carta na mão.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 401
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você só sabe dizer uma frase. Não sabe comer pão. Não sabe o que é uma escada. A luz do sol dói.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "dor",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Porque, até ontem, você passou a vida inteira trancado num buraco escuro, sem ver um único rosto humano.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "preto",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.7
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "vermelho"
+      }
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real de Kaspar Hauser, o menino que apareceu do nada. E do que acontece com um cérebro que cresce sem gente, sem luz e sem palavras.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ FOSSE CRIADO",
+      "sub": "NO ESCURO ATÉ OS 16?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O menino da praça"
+   },
+   "capitulo": "O menino da praça",
+   "id": 6
+  },
+  {
+   "texto": "Vinte e seis de maio de mil oitocentos e vinte e oito. Segunda-feira de Pentecostes, em Nuremberg, na Alemanha. Um sapateiro vê um rapaz parado numa praça, cambaleando, vestido com roupas de camponês que não são dele.",
+   "local": {
+    "texto": "Nuremberg, Alemanha",
+    "ano": 1828
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 401
+       },
+       {
+        "traje": "campones",
+        "x": 500,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 402,
+        "fundo": 0.2
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.5,
+       "seed": 402,
+       "chapeu": "boina"
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "data",
+        "txt": "26 DE MAIO DE 1828",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Você estende uma carta. Está endereçada ao capitão da cavalaria. Dentro, alguém escreveu que você foi entregue a ele quando bebê, que nunca saiu de casa, e que agora quer ser soldado como o pai.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.5,
+       "seed": 402,
+       "chapeu": "boina"
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "O sapateiro te leva até o capitão. Você só repete uma frase, como um papagaio: quero ser cavaleiro como meu pai foi. E outra palavra: cavalo. A tudo que te mostram, você diz: cavalo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 800,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 401
+       },
+       {
+        "traje": "campones",
+        "x": 1100,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 402
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "“QUERO SER CAVALEIRO COMO MEU PAI FOI”",
+      "sub": "a única frase"
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Você recusa a carne e a cerveja. Vomita. Só aceita pão e água. Quando te dão um espelho, você olha atrás dele, procurando a pessoa. Quando acendem uma vela, você tenta pegar a chama com a mão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "lampiao",
+      "camera": "push",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Pedem para você escrever. E você escreve, com letra de criança, um nome: Kaspar Hauser.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "KASPAR HAUSER"
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "A polícia não sabe o que fazer e te tranca numa torre. Um carcereiro te observa por um buraco na porta. Você fica sentado no chão, horas, sem se mexer, sem se entediar. Como quem sempre viveu assim.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 407,
+       "chapeu": "capotain"
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "fixa",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "O buraco"
+   },
+   "capitulo": "O buraco",
+   "id": 13
+  },
+  {
+   "texto": "Aos poucos, você aprende palavras. E, com elas, conta de onde veio. Você diz que viveu numa cela pequena, onde não dava para ficar de pé. Sem janela. Chão de terra, um cobertor de palha.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.45
+     },
+     {
+      "tiro": "preto",
+      "texto": "UMA CELA ONDE NÃO DAVA PARA FICAR DE PÉ"
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "Toda manhã, ao acordar, havia pão e água ao seu lado. Às vezes a água tinha um gosto amargo, e você dormia pesado. Quando acordava, estava limpo, com as unhas cortadas e o cabelo aparado. Nunca viu quem fazia isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Os seus brinquedos eram dois cavalinhos de madeira e um cachorro. Você brincava com eles no escuro, e enfeitava os cavalos com fitas. Não sabia que existiam outras pessoas. Não sabia que existia o dia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "DOIS CAVALINHOS DE MADEIRA",
+      "sub": "os únicos amigos"
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Um dia, um homem apareceu. Você nunca viu o rosto dele. Ele te ensinou a escrever o nome, te fez decorar a frase do cavaleiro, te colocou de pé pela primeira vez, e te carregou por um caminho longo até a praça. E sumiu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "puritano",
+        "x": 800,
+        "pose": "andando",
+        "rosto": "fechado",
+        "seed": 410
+       },
+       {
+        "traje": "campones",
+        "x": 1050,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 401
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "Deixa eu entrar aqui. O seu cérebro nasce esperando o mundo. Esperando luz para montar a visão, vozes para montar a linguagem, rostos para montar a emoção. Existem janelas de tempo para isso. Quando a janela fecha sem o mundo ter entrado, uma parte nunca se monta direito.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.2,
+     "rotulo": "JANELAS DO DESENVOLVIMENTO",
+     "cor": "amarelo"
+    }
+   },
+   "id": 18
+  },
+  {
+   "texto": "Na prisão, as primeiras pessoas que te visitam notam coisas estranhas. Os seus pés são macios como os de um bebê, sem calo nenhum. Você anda como quem aprendeu ontem. E tem uma marca de vacina no braço, coisa que, naquela época, só as famílias ricas faziam.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 407,
+       "chapeu": "capotain"
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "UMA MARCA DE VACINA",
+      "sub": "coisa de família rica"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O menino que virou experimento"
+   },
+   "capitulo": "O menino que virou experimento",
+   "id": 20
+  },
+  {
+   "texto": "A cidade inteira quer te ver. Nuremberg te declara filho adotivo da cidade. Um professor chamado Georg Daumer te leva para casa, para te educar. E te observa como um cientista observa um bicho raro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "campones",
+       "pose": "apontando",
+       "rosto": "feliz"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 403,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "GEORG DAUMER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PROFESSOR",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "Daumer anota tudo. Você enxerga no escuro como um gato, e lê a Bíblia à noite sem vela. Reconhece pessoas pelo cheiro a metros de distância. Sente o cheiro de um cemitério antes de vê-lo, e passa mal.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.35
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.65
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 401
+       }
+      ]
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "O sol te machuca. Um trovão te derruba. O cheiro de café te deixa doente. Tudo o que para os outros é normal, para você chega no volume máximo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "forca": 1.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "objeto": "raios",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "SEM FILTRO",
+       "fase": "raios"
+      }
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "E você aprende rápido. Em um ano, fala, lê, escreve, toca piano, desenha. Mas sente as coisas como criança: chora quando vê uma árvore ser podada, porque acha que ela sente dor.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 401
+       },
+       {
+        "traje": "anos30",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 403
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Quanto mais o mundo entra, mais os seus sentidos especiais somem. A visão noturna vai embora. O olfato fica normal. É como se o cérebro, finalmente recebendo o que esperava, desligasse o que tinha inventado para sobreviver.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "acao": "apagar",
+       "quando": 0.3,
+       "cor": "ciano",
+       "rotulo": "O CÉREBRO SE REORGANIZA"
+      },
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Mas tem um lado que incomoda Daumer. Você mente. Pequenas mentiras, de criança: diz que fez a lição quando não fez, inventa desculpas. E gosta demais de ser olhado. Quando a atenção some, você fica doente, ou aparece com um machucado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 403,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "O príncipe perdido"
+   },
+   "capitulo": "O príncipe perdido",
+   "id": 27
+  },
+  {
+   "texto": "E então começam os boatos. Quem é esse menino? Por que alguém o esconderia por dezesseis anos? A resposta que a Europa inteira adora: ele é um príncipe.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-esq",
+      "multidao": {
+       "n": 8,
+       "traje": "campones",
+       "pose": "falando",
+       "rosto": "feliz"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "UM PRÍNCIPE?",
+      "sub": "o boato que a Europa adorou"
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "A teoria: você seria o herdeiro do trono de Baden, trocado no berço por um bebê moribundo em mil oitocentos e doze, para que outro ramo da família ficasse com a coroa. A sua idade bate. Os seus modos bateriam. Ninguém consegue provar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "noite",
+      "camera": "grua",
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Em outubro de mil oitocentos e vinte e nove, você aparece no porão da casa de Daumer com um corte na testa, sangrando. Diz que um homem de rosto coberto te atacou com uma lâmina. A polícia não encontra ninguém.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "noite",
+      "camera": "mao",
+      "forca": 1.4,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401,
+       "sangue": true
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.4,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 407,
+       "chapeu": "capotain"
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "Alguns acham que foi o homem do buraco, mandado para te calar. Outros começam a desconfiar que você mesmo fez o corte, para chamar atenção. A dúvida nunca mais te larga.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 403,
+       "oculos": true
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "Um nobre inglês excêntrico, Lord Stanhope, aparece, te cobre de presentes e promete te levar para a Inglaterra. Ele investiga a sua origem por meses. Depois, de repente, perde o interesse, te deixa numa cidade pequena e vai embora. Mais tarde, escreve um livro dizendo que você era um impostor.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.6,
+       "seed": 405
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "LORD STANHOPE",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.6,
+       "seed": 405
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Você vai morar em Ansbach, com um professor chamado Meyer, que não gosta de você. Ele te acha mentiroso e preguiçoso. Você trabalha num cartório, copiando documentos. A cidade que te adorava já te esqueceu.",
+   "local": {
+    "texto": "Ansbach, Alemanha",
+    "ano": 1831
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 406
+      },
+      "expressao": "raiva",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JOHANN MEYER",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 401
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "O jurista Anselm von Feuerbach, um dos homens mais respeitados da Alemanha, escreve um livro sobre você. Chama o que te fizeram de crime contra a alma de um ser humano. É a primeira vez que alguém diz que roubar a infância de uma criança é um crime.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 404
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ANSELM VON FEUERBACH",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "JURISTA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“CRIME CONTRA A ALMA”",
+      "sub": "Feuerbach, 1832"
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "Feuerbach morre meses depois, de repente. Há quem diga que foi envenenado por saber demais. Provavelmente foi um derrame. Mas a lenda não precisa de provas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 404
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "Você começa a sonhar com um castelo, com uma mulher de vestido bonito, com um brasão. Daumer e Feuerbach anotam os sonhos como pistas. Hoje, qualquer psicólogo diria: um menino que ouviu mil vezes que podia ser príncipe passa a sonhar com castelos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 404
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O jardim do palácio"
+   },
+   "capitulo": "O jardim do palácio",
+   "id": 37
+  },
+  {
+   "texto": "Catorze de dezembro de mil oitocentos e trinta e três. Você tem vinte e um anos. Volta para casa, no frio, com a mão apertada na barriga. Diz que um homem te chamou ao jardim do palácio, prometendo revelar quem era a sua mãe. E te esfaqueou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "mao",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 401
+       }
+      ],
+      "forca": 1.3,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "ate": 0.75
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "noite",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "No jardim, a polícia encontra um bilhete, escrito de trás para a frente, em espelho. Diz: Hauser vai poder contar exatamente como eu sou e de onde venho. Para poupar o esforço, eu mesmo digo. Eu venho da fronteira da Baviera. O meu nome é M. L. Ö.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "M. L. Ö.",
+      "sub": "o bilhete escrito em espelho"
+     }
+    ]
+   },
+   "id": 39
+  },
+  {
+   "texto": "Você agoniza por três dias. Meyer te acusa, até o fim, de ter se ferido sozinho. As suas últimas palavras, segundo quem estava lá: cansado, muito cansado. Ainda tenho que fazer uma longa viagem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 406
+      },
+      "expressao": "raiva",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.6,
+      "ate": 0.85
+     },
+     {
+      "tiro": "preto",
+      "texto": "17 DE DEZEMBRO DE 1833"
+     }
+    ]
+   },
+   "id": 40
+  },
+  {
+   "texto": "O rei da Baviera oferece uma recompensa pelo assassino. Ninguém é preso. Na sua lápide, escrevem em latim: aqui jaz Kaspar Hauser, enigma do seu tempo, de nascimento desconhecido, de morte misteriosa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ENIGMA DO SEU TEMPO”",
+      "sub": "a lápide, em Ansbach"
+     }
+    ]
+   },
+   "id": 41
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "Príncipe ou impostor?"
+   },
+   "capitulo": "Príncipe ou impostor?",
+   "id": 42
+  },
+  {
+   "texto": "Em mil novecentos e noventa e seis, cientistas testam o DNA do sangue da sua cueca, guardada num museu, contra descendentes da família de Baden. Não bate. Impostor, dizem as manchetes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 420
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "DNA: NÃO BATE",
+      "sub": "1996"
+     }
+    ]
+   },
+   "id": 43
+  },
+  {
+   "texto": "Em dois mil e dois, outro teste, com fios de cabelo e suor de roupas suas: o DNA é parecido com o da família, mas não conclusivo. Príncipe de novo, dizem as manchetes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "DNA: PARECIDO",
+      "sub": "2002"
+     }
+    ]
+   },
+   "id": 44
+  },
+  {
+   "texto": "Em dois mil e vinte e quatro, uma análise mais completa do DNA das amostras fecha a questão: você não era da linhagem de Baden. Não era príncipe. O que você era, ninguém descobriu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 408
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO ERA PRÍNCIPE",
+      "sub": "análise de 2024"
+     }
+    ]
+   },
+   "id": 45
+  },
+  {
+   "texto": "Resta a outra pergunta: a história do buraco era verdade? Muitos pesquisadores hoje acham que não, pelo menos não inteira. Uma criança trancada no escuro por dezesseis anos, sem andar, dificilmente teria pernas, olhos e cérebro capazes de aprender tão rápido. Talvez você tenha sido mantido isolado, sim. Mas não daquele jeito.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.2,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "A HISTÓRIA ERA VERDADE?"
+      }
+     }
+    ]
+   },
+   "id": 46
+  },
+  {
+   "texto": "Então por que a história de Kaspar nunca morreu? Porque ela junta tudo o que a gente teme e deseja ao mesmo tempo: a criança abandonada, o segredo de família, o príncipe escondido, o assassino sem rosto. Werner Herzog fez um filme. Verlaine fez um poema. Até hoje, Ansbach faz um festival em sua homenagem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "multidao": {
+       "n": 9,
+       "traje": "campones",
+       "pose": "dancando",
+       "rosto": "feliz"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 47
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 7,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 48
+  },
+  {
+   "texto": "A ciência sabe disso porque viu casos reais. Em mil novecentos e setenta, na Califórnia, uma menina de treze anos chamada Genie foi encontrada depois de passar a vida amarrada numa cadeira, num quarto fechado, sem ninguém falar com ela.",
+   "local": {
+    "texto": "Los Angeles",
+    "ano": 1970
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 430,
+        "escala": 0.8
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 408
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "O CASO GENIE · 1970",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 49
+  },
+  {
+   "texto": "Genie aprendeu centenas de palavras. Mas nunca aprendeu gramática: nunca conseguiu montar uma frase de verdade. A janela da linguagem tinha fechado. O que Kaspar talvez tenha inventado, Genie viveu de verdade.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal-esq",
+       "acao": "apagar",
+       "quando": 0.3,
+       "cor": "vermelho",
+       "rotulo": "A JANELA FECHOU"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 408
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 50
+  },
+  {
+   "texto": "Agora pensa na sua cabeça. Tudo o que você é foi montado nos primeiros anos, por rostos que te olharam, vozes que te chamaram e mãos que te pegaram no colo. Você não lembra de nada disso. Mas está tudo aí, no jeito como você fala, ama e tem medo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca"
+     }
+    ]
+   },
+   "id": 51
+  },
+  {
+   "texto": "Me conta nos comentários: você acredita na história do buraco, ou acha que Kaspar inventou?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "A história do buraco era...",
+    "a": "Verdade",
+    "b": "Invenção"
+   },
+   "id": 52
+  },
+  {
+   "texto": "No próximo episódio: e se você nunca mais conseguisse dormir? Nem uma noite. Até morrer. Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 53
+  }
+ ]
+}
