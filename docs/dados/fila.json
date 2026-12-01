@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s67",
+   "criado": "2026-12-01T07:55:28+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:55:32+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Você Vai Bocejar em 10 Segundos #shorts",
+   "descricao": "Bocejo contagioso e proximidade social (Norscia & Palagi, PLOS ONE, 2011).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "bocejo contagioso",
+    "empatia",
+    "teste",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Bocejo",
+   "duracao_s": 20,
+   "run": "46600712887",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600712887",
+   "status": "agendado",
+   "youtube_id": "Xks3-lEXIgE",
+   "agendado_para": "2026-12-09T16:00:00Z"
+  },
+  {
    "id": "s63",
    "criado": "2026-12-01T07:52:50+00:00",
    "notas": [],
@@ -3568,5 +3600,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:52:56+00:00"
+ "atualizado": "2026-12-01T07:55:32+00:00"
 }
