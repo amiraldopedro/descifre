@@ -1,6 +1,46 @@
 {
  "itens": [
   {
+   "id": "016",
+   "criado": "2026-12-01T07:25:15+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:25:24+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Nunca Mais Conseguisse Dormir? (Insônia Familiar Fatal)",
+   "descricao": "Uma família de Veneza carrega há mais de 200 anos uma mutação que, por volta dos 50 anos, faz a pessoa parar de dormir. Para sempre. Em 1984, Silvano pediu para ser filmado e estudado até a morte, e o cérebro dele revelou a doença mais rara e cruel do sono. Neste episódio da série E se fosse a sua cabeça?, você vive o caso da insônia familiar fatal e descobre o que o sono faz com o seu cérebro toda noite.\n\nCAPÍTULOS\n0:00 Abertura\n0:36 O médico que não dormia\n2:20 Oito meses\n4:13 Buracos no cérebro\n5:29 A proteína que se dobra errado\n7:12 A família que sabe\n8:32 O que o sono faz com você\n9:46 E a sua cabeça?\n10:32 Próximo episódio\n\nFONTES\n- Lugaresi, E. e colegas (1986). Fatal familial insomnia and dysautonomia with selective degeneration of thalamic nuclei. New England Journal of Medicine.\n- Medori, R. e colegas (1992). Fatal familial insomnia, a prion disease with a mutation at codon 178 of the prion protein gene. New England Journal of Medicine.\n- Prusiner, S. B. (1982). Novel proteinaceous infectious particles cause scrapie. Science.\n- Max, D. T. (2006). The Family That Couldn't Sleep: A Medical Mystery.\n- Xie, L. e colegas (2013). Sleep drives metabolite clearance from the adult brain. Science.\n- Vallabh, S. M. e Minikel, E. V. (Broad Institute): Prion Alliance.\n- Gulevich, G., Dement, W. e Johnson, L. (1966). Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Interloper\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "insônia familiar fatal",
+    "não conseguir dormir",
+    "príon",
+    "tálamo",
+    "sono",
+    "Silvano",
+    "doença rara",
+    "casos reais",
+    "e se você",
+    "neurociência",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "A família que não",
+    "destaque": "consegue dormir",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você nunca mais conseguisse dormir?",
+   "duracao_s": 648,
+   "run": "46596057782",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46596057782",
+   "status": "agendado",
+   "youtube_id": "6fG8VHMIsks",
+   "agendado_para": "2026-12-14T21:00:00Z"
+  },
+  {
    "id": "015",
    "criado": "2026-12-01T07:17:44+00:00",
    "notas": [],
@@ -2998,5 +3038,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:17:54+00:00"
+ "atualizado": "2026-12-01T07:25:24+00:00"
 }
