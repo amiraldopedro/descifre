@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s78",
+   "criado": "2026-12-01T08:01:17+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:01:23+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Idade Depois da Qual o Cérebro Não Aprende Igual #shorts",
+   "descricao": "Períodos críticos: Hubel & Wiesel (1963); aquisição de linguagem (Lenneberg, 1967; Johnson & Newport, 1989).\n\nVídeo completo: https://youtu.be/rUEnzaAeeVk\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "período crítico",
+    "aprendizado",
+    "cérebro",
+    "kaspar hauser",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Kaspar: janela fechada",
+   "duracao_s": 30,
+   "run": "46600800555",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600800555",
+   "status": "agendado",
+   "youtube_id": "_qEj0H1yoDk",
+   "agendado_para": "2026-12-13T11:00:00Z"
+  },
+  {
    "id": "s69",
    "criado": "2026-12-01T08:00:04+00:00",
    "notas": [],
@@ -3830,5 +3862,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:00:14+00:00"
+ "atualizado": "2026-12-01T08:01:23+00:00"
 }
