@@ -1,6 +1,45 @@
 {
  "itens": [
   {
+   "id": "017",
+   "criado": "2026-12-01T07:29:14+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:29:21+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Tirassem Metade do Seu Cérebro? (Hemisferectomia)",
+   "descricao": "Existe uma cirurgia em que se retira um hemisfério inteiro do cérebro. Ela é feita em crianças com epilepsias devastadoras, como a encefalite de Rasmussen. E a maioria dessas crianças cresce, fala, estuda e trabalha. Neste episódio da série E se fosse a sua cabeça?, você vive a história de uma criança que passou pela hemisferectomia, e descobre o quanto o seu cérebro consegue se reorganizar.\n\nCAPÍTULOS\n0:00 Abertura\n0:37 O lado que pegou fogo\n2:18 Uma ideia de 1923\n3:49 O dia da cirurgia\n5:38 Meio cérebro, uma vida inteira\n7:25 O que se perde\n8:46 E a sua cabeça?\n9:43 Próximo episódio\n\nFONTES\n- Dandy, W. E. (1928). Removal of right cerebral hemisphere for certain tumors with hemiplegia. JAMA.\n- Vining, E. P. G., Freeman, J. M., Carson, B. S. e colegas (1997). Why would you remove half a brain? The outcome of 58 children after hemispherectomy. Pediatrics.\n- Kliemann, D. e colegas (2019). Intrinsic functional connectivity of the brain in adults with a single cerebral hemisphere. Cell Reports.\n- Granovetter, M. C. e colegas (2022). With childhood hemispherectomy, one hemisphere can support, but is suboptimal for, word and face recognition. PNAS.\n- Moosa, A. N. V. e colegas (2013). Long-term functional outcomes and their predictors after hemispherectomy in 115 children. Epilepsia.\n- Johns Hopkins Medicine: Hemispherectomy.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Stormfront\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "hemisferectomia",
+    "metade do cérebro",
+    "plasticidade cerebral",
+    "epilepsia",
+    "Rasmussen",
+    "Ben Carson",
+    "neurociência",
+    "casos reais",
+    "e se você",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "Viver com",
+    "destaque": "metade do cérebro",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se tirassem metade do seu cérebro?",
+   "duracao_s": 601,
+   "run": "46596383379",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46596383379",
+   "status": "agendado",
+   "youtube_id": "EienjWkVpWA",
+   "agendado_para": "2026-12-16T21:00:00Z"
+  },
+  {
    "id": "016",
    "criado": "2026-12-01T07:25:15+00:00",
    "notas": [],
@@ -3038,5 +3077,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:25:24+00:00"
+ "atualizado": "2026-12-01T07:29:21+00:00"
 }
