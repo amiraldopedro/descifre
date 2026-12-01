@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s100",
+   "criado": "2026-12-01T08:03:36+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:44+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ela Nasceu Sem Sentir Dor (Não É Superpoder) #shorts",
+   "descricao": "Insensibilidade congênita à dor, gene SCN9A (Cox et al., Nature, 2006); caso de Ashlyn Blocker (NYT, 2012).\n\nVídeo completo: https://youtu.be/FqWHjQ94YTw\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "insensibilidade à dor",
+    "scn9a",
+    "dor",
+    "caso real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dor: a menina que não sente",
+   "duracao_s": 31,
+   "run": "46600989501",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600989501",
+   "status": "agendado",
+   "youtube_id": "7X2zjav-zls",
+   "agendado_para": "2026-12-20T16:00:00Z"
+  },
+  {
    "id": "s85",
    "criado": "2026-12-01T08:03:32+00:00",
    "notas": [],
@@ -4278,5 +4310,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:41+00:00"
+ "atualizado": "2026-12-01T08:03:44+00:00"
 }
