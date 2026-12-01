@@ -1,6 +1,44 @@
 {
  "itens": [
   {
+   "id": "010",
+   "criado": "2026-12-01T05:50:01+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:50:09+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? (Phineas Gage)",
+   "descricao": "Em 1848, uma barra de ferro de 6 quilos atravessou a cabeça de Phineas Gage. Ele sobreviveu, conversou com o médico minutos depois... e virou outra pessoa. Neste episódio da série E se fosse a sua cabeça?, você vive a história de dentro e entende o que a barra levou do cérebro dele, e o que isso diz sobre o seu.\n\nCAPÍTULOS\n0:00 Abertura\n0:29 O melhor capataz da ferrovia\n1:22 Quatro e meia da tarde\n2:39 Ele não passa desta noite\n3:26 Gage não é mais Gage\n4:27 Você e a sua barra\n5:51 E a sua cabeça?\n6:42 Próximo episódio\n\nFONTES\n- Harlow, J. M. (1848). Passage of an iron rod through the head. Boston Medical and Surgical Journal.\n- Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head. Publications of the Massachusetts Medical Society.\n- Macmillan, M. (2000). An Odd Kind of Fame: Stories of Phineas Gage. MIT Press.\n- Macmillan, M. e Lena, M. L. (2010). Rehabilitating Phineas Gage. Neuropsychological Rehabilitation.\n- Damasio, H. e colegas (1994). The return of Phineas Gage. Science.\n- Van Horn, J. D. e colegas (2012). Mapping connectivity damage in the case of Phineas Gage. PLoS ONE.\n- Warren Anatomical Museum, Harvard Medical School.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário",
+   "tags": [
+    "Phineas Gage",
+    "barra de ferro na cabeça",
+    "lobo frontal",
+    "córtex pré-frontal",
+    "neurociência",
+    "história da medicina",
+    "casos médicos reais",
+    "e se você fosse",
+    "psicologia",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "E se fosse a",
+    "destaque": "sua cabeça?",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você fosse Phineas Gage?",
+   "duracao_s": 418,
+   "run": "46584888915",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584888915",
+   "status": "rascunho",
+   "youtube_id": "wNyq3F5eZpc"
+  },
+  {
    "id": "s54",
    "criado": "2026-12-01T05:49:48+00:00",
    "notas": [],
@@ -2707,5 +2745,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:49:53+00:00"
+ "atualizado": "2026-12-01T05:50:10+00:00"
 }
