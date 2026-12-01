@@ -65,6 +65,38 @@
    "agendado_para": "2026-12-24T16:00:00Z"
   },
   {
+   "id": "s120",
+   "criado": "2026-12-01T08:05:10+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:18+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Epidemia de Risada de 1962 #shorts",
+   "descricao": "Epidemia de riso de Tanganica (Rankin & Philip, 1963).\n\nVídeo completo: https://youtu.be/e29XTwpjwpU\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "epidemia de riso",
+    "histeria coletiva",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dança: contágio hoje",
+   "duracao_s": 22,
+   "run": "46601156752",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601156752",
+   "status": "agendado",
+   "youtube_id": "yby42QPHfdw",
+   "agendado_para": "2026-12-27T11:00:00Z"
+  },
+  {
    "id": "s128",
    "criado": "2026-12-01T08:05:09+00:00",
    "notas": [],
@@ -5138,5 +5170,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:24+00:00"
+ "atualizado": "2026-12-01T08:05:27+00:00"
 }
