@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s73",
+   "criado": "2026-12-01T07:57:28+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:57:34+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Música Que Não Sai da Cabeça #shorts",
+   "descricao": "Earworms e loop fonológico; chiclete reduz (Beaman & Williams, 2010; Beaman et al., 2015).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "earworm",
+    "música na cabeça",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Earworm",
+   "duracao_s": 24,
+   "run": "46600759541",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600759541",
+   "status": "agendado",
+   "youtube_id": "Mc_T4bWtMcU",
+   "agendado_para": "2026-12-11T16:00:00Z"
+  },
+  {
    "id": "s71",
    "criado": "2026-12-01T07:56:00+00:00",
    "notas": [],
@@ -3670,5 +3702,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:56:04+00:00"
+ "atualizado": "2026-12-01T07:57:34+00:00"
 }
