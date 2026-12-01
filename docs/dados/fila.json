@@ -1,6 +1,45 @@
 {
  "itens": [
   {
+   "id": "024",
+   "criado": "2026-12-01T07:55:32+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:55:42+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Sentisse a Dor dos Outros no Seu Corpo? (Sinestesia de Toque Espelhado)",
+   "descricao": "O neurologista Joel Salinas sente no próprio corpo cada toque que vê: a agulha no braço do paciente, o tapa do outro lado da rua, a convulsão na maca. Cerca de 1 em cada 60 pessoas tem algum grau disso e nunca contou a ninguém. Neste episódio da série E se fosse a sua cabeça?, você vive a sinestesia de toque espelhado, conhece os neurônios-espelho e descobre o botão de volume da sua empatia.\n\nCAPÍTULOS\n0:00 Abertura\n0:46 O médico que sente os pacientes\n1:58 Os neurônios-espelho\n4:04 Um em cada cinquenta\n5:00 Viver com o espelho ligado\n7:15 O espelho que todo mundo tem\n9:10 E a sua cabeça?\n10:07 Até a próxima\n\nFONTES\n- Salinas, J. (2017). Mirror Touch: Notes from a Doctor Who Can Feel Your Pain.\n- Blakemore, S.-J. e colegas (2005). Somatosensory activations during the observation of touch and a case of vision-touch synaesthesia. Brain.\n- Banissy, M. J. e Ward, J. (2007). Mirror-touch synesthesia is linked with empathy. Nature Neuroscience.\n- Di Pellegrino, G., Fadiga, L., Fogassi, L., Gallese, V. e Rizzolatti, G. (1992). Understanding motor events: a neurophysiological study. Experimental Brain Research.\n- Goller, A. I. e colegas (2013). Mirror-touch synaesthesia in the phantom limbs of amputees. Cortex.\n- Ward, J. e Banissy, M. J. (2015). Explaining mirror-touch synesthesia. Cognitive Neuroscience.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Lightless Dawn\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "sinestesia de toque espelhado",
+    "sentir a dor dos outros",
+    "neurônios-espelho",
+    "empatia",
+    "Joel Salinas",
+    "Rizzolatti",
+    "neurociência",
+    "casos reais",
+    "e se você",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "Ele sente a dor",
+    "destaque": "dos outros",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você sentisse a dor dos outros?",
+   "duracao_s": 626,
+   "run": "46599092419",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46599092419",
+   "status": "agendado",
+   "youtube_id": "xWEw_W4kamc",
+   "agendado_para": "2026-12-30T21:00:00Z"
+  },
+  {
    "id": "s67",
    "criado": "2026-12-01T07:55:28+00:00",
    "notas": [],
@@ -3600,5 +3639,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:55:32+00:00"
+ "atualizado": "2026-12-01T07:55:42+00:00"
 }
