@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s90",
+   "criado": "2026-12-01T08:03:25+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:33+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Você Não É 'Lado Direito do Cérebro' #shorts",
+   "descricao": "O mito da lateralização de personalidade (Nielsen et al., PLOS ONE, 2013).\n\nVídeo completo: https://youtu.be/EienjWkVpWA\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "mito",
+    "cérebro",
+    "lado direito",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Metade: lado esquerdo e direito",
+   "duracao_s": 24,
+   "run": "46600898978",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600898978",
+   "status": "agendado",
+   "youtube_id": "sjF6IiXf65s",
+   "agendado_para": "2026-12-17T11:00:00Z"
+  },
+  {
    "id": "s86",
    "criado": "2026-12-01T08:03:12+00:00",
    "notas": [],
@@ -4150,5 +4182,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:23+00:00"
+ "atualizado": "2026-12-01T08:03:34+00:00"
 }
