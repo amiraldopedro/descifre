@@ -1,6 +1,44 @@
 {
  "itens": [
   {
+   "id": "011",
+   "criado": "2026-12-01T05:51:05+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:51:14+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Fosse Nikola Tesla? Como Funcionaria a Sua Cabeça",
+   "descricao": "Tesla dizia que via máquinas inteiras funcionando na cabeça antes de construir. Também contava passos, limpava os talheres com 18 guardanapos e só aceitava quartos com número divisível por 3. Neste episódio da série E se fosse a sua cabeça?, você vive a vida de Nikola Tesla por dentro: o dom, o preço e o fim sozinho no quarto 3327.\n\nCAPÍTULOS\n0:00 Abertura\n0:32 A cabeça que via demais\n1:27 O motor no parque\n2:39 O número três\n3:39 A queda\n4:45 Quarto 3327\n5:27 E a sua cabeça?\n6:12 Próximo episódio\n\nFONTES\n- Tesla, N. (1919). My Inventions. Electrical Experimenter.\n- O'Neill, J. J. (1944). Prodigal Genius: The Life of Nikola Tesla.\n- Carlson, W. B. (2013). Tesla: Inventor of the Electrical Age. Princeton University Press.\n- Seifer, M. (1996). Wizard: The Life and Times of Nikola Tesla.\n- Zeman, A. e colegas (2015, 2020). Lives without imagery / Phantasia (afantasia e hiperfantasia). Cortex.\n- FBI Records: Nikola Tesla (relatório de John G. Trump, 1943).\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário",
+   "tags": [
+    "Nikola Tesla",
+    "como funcionava a cabeça de Tesla",
+    "Tesla número 3",
+    "hiperfantasia",
+    "afantasia",
+    "gênios",
+    "neurociência",
+    "e se você fosse",
+    "psicologia",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "E se você fosse",
+    "destaque": "Nikola Tesla?",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você fosse Nikola Tesla?",
+   "duracao_s": 386,
+   "run": "46584898447",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584898447",
+   "status": "rascunho",
+   "youtube_id": "3Nu1U6aYCNQ"
+  },
+  {
    "id": "s55",
    "criado": "2026-12-01T05:50:22+00:00",
    "notas": [],
@@ -2776,5 +2814,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:50:26+00:00"
+ "atualizado": "2026-12-01T05:51:14+00:00"
 }
