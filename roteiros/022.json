@@ -1,0 +1,1393 @@
+{
+ "id": "022",
+ "titulo": "E se você dançasse sem conseguir parar?",
+ "trilha": "suspense3",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você está no meio da rua, numa manhã de julho. E começa a dançar.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "neutro",
+        "seed": 1101
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Não tem música. Você não quer dançar. Mas os seus pés não param. Uma hora. Seis horas. Um dia inteiro. Até cair.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "assustado",
+        "seed": 1101,
+        "intensidade": 1.2
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca",
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "E, quando você acorda, levanta e dança de novo. E outras pessoas começam a dançar com você. Dezenas. Depois, centenas. Até morrerem.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "grua",
+      "multidao": {
+       "n": 14,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "grito",
+       "contagio": true,
+       "entra": 0.1
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real da praga da dança de mil quinhentos e dezoito. E do que ela ensina sobre o poder que a sua mente tem sobre o seu corpo, e sobre o corpo dos outros.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ DANÇASSE",
+      "sub": "SEM CONSEGUIR PARAR?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "Frau Troffea"
+   },
+   "capitulo": "Frau Troffea",
+   "id": 6
+  },
+  {
+   "texto": "Estrasburgo, hoje na França, na época parte do Sacro Império. Julho de mil quinhentos e dezoito. Você se chama Frau Troffea. Mora numa rua estreita perto do rio, com o seu marido. E, numa manhã, sai de casa e começa a dançar.",
+   "local": {
+    "texto": "Estrasburgo",
+    "ano": 1518
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "neutro",
+        "seed": 1101
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "FRAU TROFFEA",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "data",
+        "txt": "JULHO DE 1518",
+        "x": 8,
+        "y": 46
+       }
+      ]
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "O seu marido grita para você parar. Os vizinhos riem. Depois param de rir. Você dança a manhã inteira, a tarde inteira, até a noite. Os pés sangram. Você cai, dorme algumas horas no chão, acorda e continua.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cheia",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 1102
+      },
+      "expressao": "raiva",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "assustado",
+        "seed": 1101,
+        "intensidade": 1.3
+       },
+       {
+        "traje": "campones",
+        "x": 600,
+        "pose": "apontando",
+        "rosto": "assustado",
+        "seed": 1102
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca",
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Seis dias. Você dança por seis dias. No fim da semana, outras pessoas começam a dançar. Primeiro, umas trinta. Em agosto, o relato das crônicas da cidade fala de quatrocentas pessoas dançando nas ruas, nas praças, nos salões.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 14,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "assustado",
+       "contagio": true,
+       "entra": 0.05
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "400 PESSOAS",
+      "sub": "dançando em agosto"
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Não é uma festa. As crônicas descrevem gente gritando por socorro enquanto dança. Gente com os olhos virados. Gente que dança até o coração parar. Alguns relatos falam de quinze mortos por dia no pior momento. Historiadores discutem o número. Mas que morreram, morreram.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "mao",
+      "multidao": {
+       "n": 12,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "grito",
+       "intensidade": 1.4
+      },
+      "forca": 1.3,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "grito",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "forca": 1.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "ATÉ 15 MORTOS POR DIA",
+      "sub": "segundo algumas crônicas"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Quem eram os dançarinos? As crônicas dizem: gente pobre, em maioria. Muitas mulheres. Serventes, lavadeiras, viúvas. As pessoas que mais sofriam com a fome daquele ano e que menos tinham a quem recorrer.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "multidao": {
+       "n": 10,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "preocupado"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "Sangue quente"
+   },
+   "capitulo": "Sangue quente",
+   "id": 12
+  },
+  {
+   "texto": "A cidade entra em pânico. O conselho municipal chama os médicos. E os médicos da época dão o diagnóstico que a medicina da época permite: sangue quente. Um desequilíbrio dos humores, causado pelo calor do verão. O tratamento: deixar dançar até passar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "puritano",
+        "x": 800,
+        "pose": "falando",
+        "rosto": "preocupado",
+        "seed": 1103
+       },
+       {
+        "traje": "puritano",
+        "x": 1100,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 1104
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 1103,
+       "chapeu": "capotain"
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "OS MÉDICOS DA CIDADE",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“SANGUE QUENTE”",
+      "sub": "o diagnóstico de 1518"
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "Então a cidade faz uma coisa que, cinco séculos depois, ainda parece inacreditável. Monta palcos de madeira nas praças. Abre os salões das guildas. Contrata músicos. E paga dançarinos profissionais para dançar junto, segurando os doentes para eles não caírem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 14,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "assustado"
+      },
+      "luz": true,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "cheia",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 1104,
+       "chapeu": "capotain"
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "O CONSELHO DA CIDADE",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "Deu tudo errado. Com música e palco, mais gente entrou na dança. A epidemia explodiu. Em poucos dias, o conselho desmonta tudo, proíbe música e dança na cidade inteira, e muda de ideia sobre a causa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "mao",
+      "multidao": {
+       "n": 14,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "grito",
+       "intensidade": 1.5
+      },
+      "forca": 1.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "cheia",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 1104,
+       "chapeu": "capotain"
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Agora, dizem, não é doença. É castigo. A culpa é de São Vito, um santo que, segundo a crença da região, amaldiçoava com a dança quem o ofendesse. Os dançarinos são colocados em carroças e levados a um santuário nas montanhas, a mais de cinquenta quilômetros.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 1105
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "A MALDIÇÃO DE SÃO VITO",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "acampamento",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 700,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 1110
+       },
+       {
+        "traje": "campones",
+        "x": 1000,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 1111
+       },
+       {
+        "traje": "camponesa",
+        "x": 1250,
+        "pose": "dancando",
+        "rosto": "assustado",
+        "seed": 1101
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Lá, eles recebem sapatos vermelhos, benzidos com óleo e água benta. Uma missa. Uma cruz pintada nas solas. E alguma coisa acontece: a maioria para de dançar. No fim de setembro, a epidemia acabou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 1101
+       },
+       {
+        "traje": "puritano",
+        "x": 1150,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 1105
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "SAPATOS VERMELHOS BENZIDOS",
+      "sub": "e a dança parou"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "O que as crônicas registram sobre você, Frau Troffea, termina aí. Você foi levada ao santuário, numa das primeiras carroças. Voltou. Se dançou de novo, se morreu jovem ou velha, ninguém anotou. Você é a primeira dançarina da história, e a sua vida cabe em quatro linhas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "As explicações"
+   },
+   "capitulo": "As explicações",
+   "id": 19
+  },
+  {
+   "texto": "Durante quinhentos anos, as pessoas tentaram explicar. A primeira teoria moderna: envenenamento. Existe um fungo, o esporão do centeio, que cresce no trigo úmido e produz uma substância parecida com o LSD. Quem come pão contaminado tem alucinações, convulsões e espasmos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1120
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cristais",
+      "texto": "ESPORÃO DO CENTEIO"
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "O problema: esse veneno também corta a circulação. Quem está envenenado mal consegue ficar de pé, quanto mais dançar por dias. E o esporão não escolhe: envenenaria a cidade inteira, não quatrocentas pessoas de uma vez, em grupo, pelas ruas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 1106,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JOHN WALLER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "HISTORIADOR DA MEDICINA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO FECHA",
+      "sub": "envenenado não dança seis dias"
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "Outra teoria: era uma seita, um ritual religioso disfarçado. Também não fecha. As crônicas são claras: as pessoas não queriam dançar. Pediam ajuda. Choravam.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "multidao": {
+       "n": 10,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "grito"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "grito",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "A explicação mais aceita hoje foi defendida pelo historiador John Waller, em dois mil e oito. E ela é mais assustadora que veneno, porque não precisa de veneno. Precisa só de três ingredientes: desespero, crença e multidão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 1106,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "DESESPERO · CRENÇA · MULTIDÃO",
+      "sub": "os três ingredientes"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Os três ingredientes"
+   },
+   "capitulo": "Os três ingredientes",
+   "id": 24
+  },
+  {
+   "texto": "Primeiro, o desespero. Mil quinhentos e dezoito foi um dos piores anos da história da região. Anos seguidos de colheitas ruins, fome, o preço do pão nas alturas. Varíola, sífilis e uma doença nova, a febre do suor, matando gente aos montes. Mendigos nas portas de todas as igrejas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "campones",
+       "pose": "sentado",
+       "rosto": "preocupado"
+      },
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cheia",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 1102
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "FOME · PESTE · FRIO",
+      "sub": "1518"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Segundo, a crença. Todo mundo em Estrasburgo sabia da maldição de São Vito. Era uma história contada há gerações: quem desagradasse ao santo seria condenado a dançar. Quando você acredita, de verdade, que uma maldição pode fazer o seu corpo dançar, o seu corpo já sabe o que fazer.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 1105
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "A CRENÇA NO CORPO"
+      }
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "Terceiro, a multidão. Uma pessoa dançando na rua é uma louca. Trinta é um sinal. Quatrocentas é uma prova. E ver com os próprios olhos é a forma mais forte de acreditar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 14,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "assustado",
+       "contagio": true,
+       "entra": 0.05
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "multidao"
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "Deixa eu explicar o que a ciência chama isso hoje: doença psicogênica em massa. Um estado de transe, em que a mente, sob pressão extrema e com uma crença forte, toma o controle do corpo e faz coisas que a pessoa não escolhe. Não é fingimento. A pessoa sofre de verdade. Os pés sangram de verdade. E se espalha pelo olhar, como um bocejo.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "acao": "apagar",
+     "quando": 0.3,
+     "rotulo": "TRANSE · A MENTE NO CONTROLE",
+     "cor": "amarelo"
+    }
+   },
+   "id": 28
+  },
+  {
+   "texto": "E agora a parte que confirma a teoria: a cura. Quando a cidade montou palcos e contratou músicos, reforçou a crença, e a dança cresceu. Quando levou todo mundo ao santuário, deu sapatos benzidos e fez a missa, ofereceu exatamente o que a crença pedia para acabar. E acabou.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao",
+    "texto": "O RITUAL QUE CURA"
+   },
+   "id": 29
+  },
+  {
+   "texto": "Há uma pista a mais na direção de Waller: a dança não era qualquer dança. Testemunhas descrevem movimentos parecidos entre as pessoas, com braços erguidos e giros, como nas procissões religiosas da região. Quem entrava em transe dançava do jeito que já tinha visto. A mente usa o repertório que tem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 1106,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "Não foi só uma vez"
+   },
+   "capitulo": "Não foi só uma vez",
+   "id": 31
+  },
+  {
+   "texto": "Estrasburgo não foi a única. Houve pelo menos dez surtos de dança na Europa entre mil trezentos e setenta e quatro e mil quinhentos e dezoito, sempre em tempos de fome e peste, sempre perto do rio Reno. Em mil trezentos e setenta e quatro, milhares dançaram de Aachen a Colônia, por meses.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "multidao": {
+       "n": 12,
+       "traje": "campones",
+       "pose": "dancando",
+       "rosto": "assustado"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "10 SURTOS",
+      "sub": "entre 1374 e 1518, no vale do Reno"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "E não parou no século dezesseis. Em mil novecentos e sessenta e dois, numa escola em Tanganica, hoje Tanzânia, três meninas começaram a rir e não conseguiram parar. O riso se espalhou por noventa e cinco alunas, fechou a escola e se alastrou por aldeias vizinhas durante dezoito meses.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "estudante",
+       "pose": "rindo",
+       "rosto": "riso",
+       "contagio": true,
+       "entra": 0.05
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "A EPIDEMIA DE RISO",
+      "sub": "Tanganica, 1962 · 18 meses"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "Em dois mil e onze, em Le Roy, nos Estados Unidos, dezoito adolescentes da mesma escola desenvolveram tiques e espasmos, uma depois da outra, em poucas semanas. Exames, água, solo: nada. O diagnóstico: o mesmo de Estrasburgo. E a cura veio quando a imprensa foi embora.",
+   "local": {
+    "texto": "Le Roy, Nova York",
+    "ano": 2011
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 800,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 1130
+       },
+       {
+        "traje": "estudante",
+        "x": 1050,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 1131
+       },
+       {
+        "traje": "estudante",
+        "x": 1300,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 1132
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 1107
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "No Brasil, surtos assim acontecem em escolas e fábricas com alguma frequência: desmaios em cadeia, falta de ar coletiva, crises de choro que passam de uma pessoa para a outra. Quase nunca viram notícia nacional. E quase sempre, no fim, os exames não acham nada. Porque a causa não está no sangue. Está no grupo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dourado",
+      "camera": "pan-esq",
+      "multidao": {
+       "n": 10,
+       "traje": "estudante",
+       "pose": "assustado",
+       "rosto": "assustado",
+       "contagio": true,
+       "entra": 0.1
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO ESTÁ NO SANGUE",
+      "sub": "está no grupo"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "E a internet trouxe a versão nova. Em dois mil e vinte e um, médicos de vários países notaram adolescentes chegando aos consultórios com tiques quase idênticos aos de criadores de conteúdo famosos que mostravam seus próprios tiques em vídeos. Centenas de casos. Sem contato físico. A multidão agora cabe numa tela.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "multidao": {
+       "n": 10,
+       "traje": "estudante",
+       "pose": "parado",
+       "rosto": "neutro"
+      },
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 1107
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "TIQUES PELA INTERNET · 2021",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 37
+  },
+  {
+   "texto": "Você acha que não dançaria. Que isso era gente de quinhentos anos atrás, sem ciência, com medo de santo. Mas pensa: você já bocejou porque alguém bocejou. Já ficou nervoso num avião porque o vizinho ficou. Já sentiu coceira ouvindo falar de piolho. O seu corpo copia os outros o tempo todo, sem pedir licença.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1101,
+       "chapeu": "touca"
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "parado",
+       "rosto": "neutro"
+      }
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "E a sua mente também. Pânico financeiro, boato que espalha medo, moda que todo mundo segue sem saber por quê. Estrasburgo é o caso extremo de uma coisa que você faz todo dia em escala pequena: sentir o que a multidão sente.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "multidao",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "SENTIR O QUE A MULTIDÃO SENTE"
+      }
+     }
+    ]
+   },
+   "id": 39
+  },
+  {
+   "texto": "Frau Troffea sobreviveu. Dançou, foi levada ao santuário e voltou. O que ela pensou da própria dança, ninguém anotou. Me conta nos comentários: você já se pegou fazendo algo só porque todo mundo em volta estava fazendo?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Já fez algo só porque todos faziam?",
+    "a": "Já, e me arrependi",
+    "b": "Nunca"
+   },
+   "id": 40
+  },
+  {
+   "texto": "No próximo episódio: e se a sua própria mão tivesse vontade própria, e tentasse te estrangular enquanto você dorme? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 41
+  }
+ ]
+}
