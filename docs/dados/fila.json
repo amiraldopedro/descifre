@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s99",
+   "criado": "2026-12-01T08:03:41+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:49+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "O Experimento da Multidão Olhando Pra Cima #shorts",
+   "descricao": "Milgram, Bickman & Berkowitz (1969).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "prova social",
+    "efeito manada",
+    "experimento",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Multidão olha pra cima",
+   "duracao_s": 21,
+   "run": "46600980426",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600980426",
+   "status": "agendado",
+   "youtube_id": "V9boM94cW5E",
+   "agendado_para": "2026-12-20T11:00:00Z"
+  },
+  {
    "id": "s97",
    "criado": "2026-12-01T08:03:38+00:00",
    "notas": [],
@@ -4373,5 +4405,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:47+00:00"
+ "atualizado": "2026-12-01T08:03:49+00:00"
 }
