@@ -1,0 +1,1581 @@
+{
+ "id": "017",
+ "titulo": "E se tirassem metade do seu cérebro?",
+ "trilha": "drama3",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você tem cinco anos. Um cirurgião vai abrir a sua cabeça e tirar metade do seu cérebro.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "vermelho"
+      }
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Metade. Um lado inteiro. Bilhões de células, fora.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "METADE",
+      "sub": "bilhões de células, fora"
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "E, em alguns meses, você vai estar correndo no quintal, aprendendo a ler, contando piadas. Como se nada tivesse acontecido.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "riso",
+        "seed": 601,
+        "escala": 0.7
+       }
+      ],
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real da cirurgia mais radical que existe, das crianças que passaram por ela, e do que elas revelam sobre a sua cabeça: ela consegue muito mais do que você imagina.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE TIRASSEM METADE",
+      "sub": "DO SEU CÉREBRO?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O lado que pegou fogo"
+   },
+   "capitulo": "O lado que pegou fogo",
+   "id": 6
+  },
+  {
+   "texto": "Você se chama Jody. Mora em Illinois, nos Estados Unidos. Até os três anos e meio, é uma criança como qualquer outra: corre, fala, desenha. Então, numa tarde, você cai no chão com uma convulsão.",
+   "local": {
+    "texto": "Illinois, Estados Unidos",
+    "ano": 1996
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 601,
+        "escala": 0.7
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 602
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 602
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Vêm outras. Dez por dia. Depois trinta. Depois cem. O lado direito do seu corpo fica fraco, você começa a arrastar a perna. Os remédios, todos eles, não param nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "objeto": "raios",
+       "quando": 0.1,
+       "cor": "vermelho",
+       "rotulo": "100 CRISES POR DIA",
+       "fase": "raios"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "O diagnóstico tem um nome difícil: encefalite de Rasmussen. É uma doença rara em que o sistema de defesa do corpo ataca um dos lados do cérebro. Só um lado. E vai destruindo, aos poucos, até não sobrar nada dele.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 605,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DR. JOHN FREEMAN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · JOHNS HOPKINS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "ENCEFALITE DE RASMUSSEN"
+      }
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Os seus pais ouvem a única proposta que existe: tirar o lado doente inteiro. Se não tirar, as crises vão continuar, o lado vai morrer de qualquer jeito e você vai perder o que ainda tem. Se tirar, você perde os movimentos finos da mão direita, parte da visão de um lado, e ninguém sabe exatamente o que mais.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 603
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 602
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 605,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "A sua mãe pergunta a pergunta que qualquer mãe faria: ele vai continuar sendo ele?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 602
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ELE VAI CONTINUAR SENDO ELE?”"
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "Enquanto os pais decidem, você piora. Numa semana, perde palavras que já sabia. Na outra, não consegue mais segurar o copo com a mão direita. Cada dia de espera é um pedaço do lado doente que leva junto um pedaço de você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 603
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "Eles conversam com outras famílias que passaram por isso. Veem vídeos de crianças operadas andando de bicicleta. E assinam.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 700,
+        "pose": "falando",
+        "rosto": "preocupado",
+        "seed": 602
+       },
+       {
+        "traje": "anos30",
+        "x": 950,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 603
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1250,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 640
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "Uma ideia de 1923"
+   },
+   "capitulo": "Uma ideia de 1923",
+   "id": 14
+  },
+  {
+   "texto": "A cirurgia que vão fazer em você não é nova. Em mil novecentos e vinte e três, um neurocirurgião de Baltimore chamado Walter Dandy retirou o hemisfério direito inteiro de um homem com um tumor. O paciente sobreviveu e continuou falando e pensando. Morreu do tumor, três anos depois.",
+   "local": {
+    "texto": "Baltimore",
+    "ano": 1923
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 606
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "WALTER DANDY",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIRURGIÃO · 1923",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "ciano"
+      }
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Nos anos cinquenta, a hemisferectomia foi usada em crianças com epilepsia grave. Funcionava para as crises. Mas, anos depois, muitos pacientes tinham complicações terríveis: sangramentos no espaço vazio do crânio, pressão, morte. A cirurgia foi quase abandonada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "QUASE ABANDONADA",
+      "sub": "anos 1960"
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Até que, nos anos oitenta, a equipe do hospital Johns Hopkins, com o neurologista John Freeman e um jovem neurocirurgião chamado Ben Carson, retomou a técnica, com cuidados novos. Em vez de deixar um buraco, enchiam o espaço com líquido e fechavam tudo com precisão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "grua",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#6E452B",
+       "idade": 0.4,
+       "seed": 604,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "BEN CARSON",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIRURGIÃO · ANOS 80",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 605,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "A primeira criança operada por eles, em mil novecentos e oitenta e cinco, foi uma menina de quatro anos chamada Maranda, que tinha até cento e vinte crises por dia. Depois da cirurgia, parou de convulsionar. Hoje é adulta, fala, trabalha e anda, com um leve arrastar da perna.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.08,
+       "seed": 608
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MARANDA",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "4 ANOS · 1985",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 608,
+        "escala": 0.7
+       }
+      ]
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Carson, que anos depois ficaria famoso por separar gêmeos siameses unidos pela cabeça, contava que a primeira vez que viu a cirurgia pensou: isso é loucura. E que a segunda coisa que pensou foi: mas funciona.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#6E452B",
+       "idade": 0.4,
+       "seed": 604,
+       "oculos": true
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ISSO É LOUCURA. MAS FUNCIONA.”",
+      "sub": "Ben Carson"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O dia da cirurgia"
+   },
+   "capitulo": "O dia da cirurgia",
+   "id": 20
+  },
+  {
+   "texto": "Agora é você. Mil novecentos e noventa e sete. Você tem cinco anos. A operação dura mais de dez horas. Os cirurgiões abrem o crânio, afastam as membranas, e retiram, pedaço por pedaço, todo o hemisfério esquerdo: a parte que, na maioria das pessoas, cuida da fala, da linguagem e do lado direito do corpo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.3,
+       "rotulo": "HEMISFÉRIO ESQUERDO",
+       "flash": true
+      },
+      "ate": 0.85
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#6E452B",
+       "idade": 0.4,
+       "seed": 604,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "Deixa eu explicar o que eles tiraram. O cérebro tem duas metades, ligadas por um cabo grosso de fibras. Em geral, a esquerda controla o lado direito do corpo e a linguagem; a direita, o lado esquerdo e a noção de espaço. Tirar uma metade de um adulto seria devastador.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hemisferio-esq",
+     "quando": 0.2,
+     "rotulo": "DUAS METADES",
+     "cor": "amarelo"
+    }
+   },
+   "id": 22
+  },
+  {
+   "texto": "Mas você tem cinco anos. E o cérebro de uma criança ainda não decidiu tudo. Ele é plástico: pode mudar de lugar funções inteiras. A fala, que estava do lado esquerdo, pode ir morar no direito. Isso tem um prazo. Depois dos oito ou dez anos, fica cada vez mais difícil.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "PLASTICIDADE"
+   },
+   "id": 23
+  },
+  {
+   "texto": "Você acorda. Não consegue falar. O braço direito não obedece. A sua mãe fica ao lado da cama com medo de ter feito a escolha errada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 601,
+        "escala": 0.7
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 602
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 602
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "No terceiro dia, você pede água. Em algumas semanas, está andando com apoio. Em alguns meses, correndo. As crises nunca mais voltam. Nenhuma.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.3,
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 601,
+        "escala": 0.7
+       },
+       {
+        "traje": "medico",
+        "x": 1200,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 604
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 602
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Um ano depois, a equipe de Johns Hopkins publica o resultado de cinquenta e oito crianças operadas, com um título que virou famoso: por que você tiraria metade de um cérebro? A resposta, nos números: a grande maioria ficou livre das crises ou quase, e a maior parte continuou a aprender.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "“POR QUE VOCÊ TIRARIA METADE DE UM CÉREBRO?”",
+      "sub": "Pediatrics, 1997 · 58 crianças"
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Meio cérebro, uma vida inteira"
+   },
+   "capitulo": "Meio cérebro, uma vida inteira",
+   "id": 27
+  },
+  {
+   "texto": "Você aprende a ler. Aprende a escrever com a mão esquerda. Vai para a escola normal. A mão direita nunca mais faz movimentos finos, e você não enxerga o que está à sua direita. Mas fala, pensa, discute, faz amigos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 601,
+        "escala": 0.7
+       },
+       {
+        "traje": "estudante",
+        "x": 1150,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 620,
+        "escala": 0.7
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 500,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 621
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Você cresce. Vira adulto. Faz faculdade. Trabalha. Quem te conhece na rua não desconfia de nada. Dentro do seu crânio, no lugar do hemisfério esquerdo, há líquido. E ninguém percebe.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.35,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "HOJE",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.1,
+       "cor": "ciano",
+       "rotulo": "LÍQUIDO NO LUGAR"
+      }
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Em dois mil e dezenove, pesquisadores do Instituto de Tecnologia da Califórnia colocaram seis adultos que passaram pela cirurgia na infância num aparelho de ressonância. Queriam ver como o meio cérebro se organiza.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 607
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 601
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 607
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "CALTECH · 2019",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "O resultado surpreendeu: as redes do cérebro, que normalmente ficam espalhadas pelos dois lados, estavam todas ali, no lado que sobrou. E mais conectadas entre si do que em pessoas com o cérebro inteiro. Como uma cidade que perdeu metade dos bairros e reorganizou todas as ruas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "MAIS CONECTADO",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 607
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "Em outro estudo, de dois mil e vinte e dois, quarenta adultos operados na infância fizeram testes de leitura e reconhecimento de rostos. Acertaram mais de oitenta por cento. Quase o mesmo que pessoas com dois hemisférios. Com um só lado, fazendo o trabalho de dois.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "MAIS DE 80% DE ACERTO",
+      "sub": "com um hemisfério só",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.35,
+       "seed": 601
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Tem um detalhe que impressiona os pesquisadores: a linguagem. Em crianças operadas do lado esquerdo antes dos seis anos, a fala quase sempre se muda para o direito e fica boa. Em adolescentes, muitas vezes fica presa: entendem tudo, mas falam com dificuldade. A janela existe, e ela fecha.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "A FALA SE MUDA"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O que se perde"
+   },
+   "capitulo": "O que se perde",
+   "id": 34
+  },
+  {
+   "texto": "Mas é importante ser honesto. Não é mágica. Quem passa pela cirurgia perde, para sempre, a visão de um lado e os movimentos finos de uma mão. Muitos têm dificuldade com matemática, com atenção, com memória. Quanto mais tarde a cirurgia, mais se perde.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.35,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO É MÁGICA",
+      "sub": "visão, mão, atenção"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "E a cirurgia tem riscos: sangramento, infecção, hidrocefalia. Hoje, na maioria dos casos, os cirurgiões nem retiram mais o hemisfério inteiro. Eles desconectam: cortam as ligações e deixam o tecido no lugar, morto para o resto do cérebro, mas sem o espaço vazio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "acao": "apagar",
+       "quando": 0.3,
+       "cor": "ciano",
+       "rotulo": "HEMISFEROTOMIA · DESCONECTAR"
+      }
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "No Brasil, a cirurgia é feita em alguns centros, como em São Paulo e Ribeirão Preto, pelo sistema público. São poucas dezenas de casos por ano. Cada um deles é uma criança que tinha dezenas de crises por dia e, na maioria das vezes, para de ter.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 800,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 630
+       },
+       {
+        "traje": "estudante",
+        "x": 1100,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 631,
+        "escala": 0.7
+       },
+       {
+        "traje": "comum",
+        "x": 1350,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 632
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NO BRASIL",
+      "sub": "pelo sistema público, em poucos centros"
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "E há adultos que descobrem, por acaso, que vivem com uma parte enorme do cérebro faltando desde o nascimento. Em dois mil e sete, um francês de quarenta e quatro anos, funcionário público, casado, pai de dois filhos, fez uma tomografia por causa de uma dor na perna. O cérebro dele era uma casca fina em volta de um espaço cheio de líquido. Ninguém nunca tinha notado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 650
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 650
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "FRANÇA · 2007",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "acao": "apagar",
+       "quando": 0.1,
+       "cor": "ciano"
+      }
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 39
+  },
+  {
+   "texto": "Agora pensa no que isso diz sobre você. Durante um século, a ciência acreditou que cada parte do cérebro tinha uma função fixa, e que, perdida, estava perdida. As crianças com meio cérebro provaram o contrário: as funções têm endereço, mas podem se mudar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "AS FUNÇÕES SE MUDAM"
+      }
+     }
+    ]
+   },
+   "id": 40
+  },
+  {
+   "texto": "Essa mesma capacidade está na sua cabeça agora. Menor que a de uma criança de cinco anos, mas está. É ela que faz um adulto se recuperar de um derrame, aprender um idioma aos sessenta, ou tocar um instrumento depois de aposentado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.35,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "A SUA PLASTICIDADE"
+     }
+    ]
+   },
+   "id": 41
+  },
+  {
+   "texto": "E ela responde ao uso. Cada vez que você insiste numa coisa difícil, o cérebro reorganiza um pouco as ruas. Jody fez isso com metade. Você tem o dobro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.35,
+       "seed": 601
+      },
+      "expressao": "determinado",
+      "camera": "fixa",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 42
+  },
+  {
+   "texto": "Me conta nos comentários: você é destro ou canhoto? E já tentou aprender a escrever com a outra mão?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Você é...",
+    "a": "Destro",
+    "b": "Canhoto"
+   },
+   "id": 43
+  },
+  {
+   "texto": "No próximo episódio: e se a sua memória durasse só sete segundos? A história do homem que acorda pela primeira vez mil vezes por dia. Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 44
+  }
+ ]
+}
