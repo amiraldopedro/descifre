@@ -1,41 +1,147 @@
 {
  "id": "012",
  "titulo": "E se fizessem uma lobotomia em você?",
- "trilha": "tenso",
+ "trilha": "suspense4",
  "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
  "serie": "E se fosse a sua cabeça?",
  "cenas": [
   {
    "texto": "Você está deitado numa sala. Um médico encosta dois eletrodos na sua testa.",
    "capitulo": "Abertura",
-   "id": 1,
-   "previa": 13,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 101
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "fundo": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite"
+     }
+    ]
+   },
+   "id": 1
   },
   {
    "texto": "O choque te apaga. Ele levanta a sua pálpebra e encosta um instrumento fino, parecido com um picador de gelo, em cima do seu olho.",
    "lofi": "forte",
-   "id": 2,
-   "previa": 14,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 101
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "fechado",
+      "quando": 0.15,
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "push",
+      "forca": 1.6,
+      "ate": 0.7
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "objeto": "picador",
+       "quando": 0.2,
+       "fase": "picador"
+      }
+     }
+    ]
+   },
+   "id": 2
   },
   {
    "texto": "Dez minutos depois, você está liberado. Mas não volta para casa inteiro.",
-   "id": 3,
-   "previa": 24,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 101
+      },
+      "expressao": "neutro",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 3
   },
   {
    "texto": "Esta é a história real da cirurgia que ganhou um Prêmio Nobel e destruiu milhares de vidas.",
    "animacao": {
-    "tipo": "titulo",
-    "texto": "E se fizessem uma lobotomia em você?"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "grua",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE FIZESSEM UMA",
+      "sub": "LOBOTOMIA EM VOCÊ?"
+     }
+    ]
    },
    "id": 4
   },
@@ -57,42 +163,429 @@
    "id": 6
   },
   {
-   "texto": "Mil novecentos e trinta e cinco. O neurologista português Egas Moniz ouve, num congresso, o relato de uma experiência com chimpanzés. Depois de perderem parte da frente do cérebro, os animais pareciam mais calmos.",
+   "texto": "Mil novecentos e trinta e cinco. O neurologista português Egas Moniz ouve, num congresso em Londres, o relato de uma experiência com chimpanzés. Depois de perderem parte da frente do cérebro, os animais pareciam mais calmos.",
+   "local": {
+    "texto": "Londres",
+    "ano": 1935
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 760,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 110
+       },
+       {
+        "traje": "anos30",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 102
+       },
+       {
+        "traje": "anos30",
+        "x": 1300,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 111
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "EGAS MONIZ",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · PORTUGAL",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Moniz tem sessenta e um anos, já foi ministro e embaixador, e quer um grande feito na medicina. Ele sai do congresso com uma ideia na cabeça: e se fizéssemos o mesmo em pessoas?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "pessoa": "andando"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Moniz não é um qualquer. Anos antes, ele inventou um exame que mostra os vasos do cérebro numa radiografia, a angiografia. Já tinha sido indicado ao Nobel por isso. Mas o prêmio não veio. E ele quer muito aquele prêmio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 102
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "ANGIOGRAFIA CEREBRAL · 1927",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Ele também tem as mãos deformadas pela gota. Não consegue operar. Por isso, quem vai abrir os crânios é um neurocirurgião jovem, Almeida Lima, seguindo as ordens dele.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 150
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ALMEIDA LIMA",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIRURGIÃO",
+        "x": 8,
+        "y": 46
+       }
+      ]
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Meses depois, em Lisboa, um cirurgião faz furos no crânio de pacientes de um hospital psiquiátrico e injeta álcool para destruir as ligações da parte da frente do cérebro. Depois, passam a cortar com um instrumento próprio, o leucótomo.",
    "local": {
     "texto": "Lisboa, Portugal",
     "ano": 1935
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "hospital",
-     "hora": "dourado"
-    }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.35
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "acao": "apagar",
+       "quando": 0.3,
+       "rotulo": "LIGAÇÕES CORTADAS"
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
    },
-   "id": 7
+   "id": 11
   },
   {
-   "texto": "Ele decide tentar em pessoas. Um cirurgião faz furos no crânio de pacientes de um hospital psiquiátrico e injeta álcool para destruir as ligações da parte da frente do cérebro. Depois, passam a cortar com um instrumento próprio.",
+   "texto": "Os primeiros vinte pacientes são operados em poucas semanas. Moniz quase não os acompanha depois. Mesmo assim, declara que sete estão curados e sete melhoraram.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cabeca/regiao",
-    "props": {
-     "regiao": "frontal",
-     "acao": "apagar",
-     "quando": 0.45,
-     "rotulo": "LIGAÇÕES CORTADAS"
-    }
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 800,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 112
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 113
+       },
+       {
+        "traje": "comum",
+        "x": 1300,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 114
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "7 “CURADOS” · 7 MELHORARAM",
+      "sub": "segundo o próprio Moniz, sem acompanhamento"
+     }
+    ]
    },
-   "id": 8
+   "id": 12
+  },
+  {
+   "texto": "Ele publica o livro em poucos meses. Na Europa, muitos médicos desconfiam. Mas a ideia de uma cirurgia que acalma os pacientes dos hospícios lotados é tentadora demais. Ela se espalha pela Itália, pela Inglaterra e pela América.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "luz": false,
+      "pessoa": "andando"
+     }
+    ]
+   },
+   "id": 13
   },
   {
    "texto": "Moniz chama a operação de leucotomia. E, em mil novecentos e quarenta e nove, ganha o Prêmio Nobel de Medicina por ela.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "PRÊMIO NOBEL, 1949"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "PRÊMIO NOBEL DE MEDICINA",
+      "flash": true,
+      "sub": "1949"
+     }
+    ]
    },
-   "id": 9
+   "id": 14
+  },
+  {
+   "texto": "Na cerimônia, em Estocolmo, o comitê diz que a leucotomia é uma das descobertas mais importantes já feitas na terapia psiquiátrica. No mesmo ano, um paciente que Moniz tinha tratado anos antes atira nele dentro do consultório. Ele sobrevive, mas passa o resto da vida numa cadeira de rodas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 102
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "mao",
+      "forca": 1.5
+     }
+    ]
+   },
+   "id": 15
   },
   {
    "texto": "",
@@ -102,7 +595,7 @@
     "titulo": "O médico do picador"
    },
    "capitulo": "O médico do picador",
-   "id": 10
+   "id": 16
   },
   {
    "texto": "Do outro lado do oceano, um médico americano lê o trabalho e fica fascinado. O nome dele é Walter Freeman.",
@@ -111,72 +604,467 @@
     "ano": 1936
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "governo",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "noite",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "WALTER FREEMAN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · EUA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 11
+   "id": 17
   },
   {
-   "texto": "Ele e o neurocirurgião James Watts começam a operar nos Estados Unidos e rebatizam a cirurgia de lobotomia. Mas abrir o crânio exige cirurgião, sala de cirurgia e tempo. Freeman quer algo mais rápido.",
+   "texto": "Freeman é carismático, vaidoso, adora plateia. Não é cirurgião. Por isso chama o neurocirurgião James Watts, e os dois começam a operar nos Estados Unidos. Rebatizam a cirurgia: lobotomia.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "engrenagens"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 104
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JAMES WATTS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIRURGIÃO",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.65
+     },
+     {
+      "tiro": "texto",
+      "texto": "LOBOTOMIA"
+     }
+    ]
    },
-   "id": 12
+   "id": 18
+  },
+  {
+   "texto": "Mas abrir o crânio exige cirurgião, sala de cirurgia, anestesia e tempo. Freeman quer algo mais rápido. Algo que ele mesmo possa fazer, em qualquer lugar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 19
   },
   {
    "texto": "Em mil novecentos e quarenta e seis, ele cria a lobotomia pelo olho. Segundo o filho dele, os primeiros testes foram feitos com um picador de gelo da cozinha da família.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "sala-cirurgia",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "push",
+      "forca": 1.4,
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 13
+   "id": 20
   },
   {
    "texto": "Funciona assim: um choque elétrico para apagar o paciente. A ponta encostada em cima do olho. Uma martelada para atravessar o osso fino. Um movimento para os lados. Depois, o outro olho.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cabeca/regiao",
-    "props": {
-     "regiao": "frontal",
-     "objeto": "picador",
-     "acao": "apagar",
-     "quando": 0.35,
-     "rotulo": "LOBOTOMIA TRANSORBITAL",
-     "fase": "picador"
-    }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 101
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "fechado",
+      "quando": 0.2,
+      "ate": 0.3
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "objeto": "picador",
+       "acao": "apagar",
+       "quando": 0.3,
+       "rotulo": "LOBOTOMIA TRANSORBITAL",
+       "fase": "picador"
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "pan-dir"
+     }
+    ]
    },
-   "id": 14
+   "id": 21
   },
   {
-   "texto": "Freeman faz isso no consultório, sem cirurgião, às vezes em menos de dez minutos. O parceiro dele, Watts, fica horrorizado e rompe a parceria.",
+   "texto": "Freeman faz isso no consultório, sem cirurgião, às vezes em menos de dez minutos. Chega a operar com as duas mãos ao mesmo tempo, um picador em cada olho, para a plateia de médicos.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "10 MINUTOS"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 500,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 103
+       },
+       {
+        "traje": "medico",
+        "x": 1300,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 115,
+        "fundo": 0.3
+       },
+       {
+        "traje": "medico",
+        "x": 1500,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 116,
+        "fundo": 0.4
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
    },
-   "lofi": "forte",
-   "id": 15
+   "id": 22
   },
   {
-   "texto": "Freeman então pega a estrada. Dirige de hospital em hospital pelo país, ensinando e operando. Em alguns dias, faz dezenas de lobotomias seguidas.",
+   "texto": "Ele faz questão de ser visto. Entra na sala com chapéu, bengala e barba pontuda. Posa para fotos com o picador na mão. Jornais chamam a operação de cirurgia da alma, e revistas publicam que a lobotomia transforma animais selvagens em criaturas gentis.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "hospital",
-     "hora": "noite",
-     "pessoa": "andando"
-    }
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pan-dir",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "“CIRURGIA DA ALMA”",
+      "sub": "manchete dos jornais, anos 1940"
+     }
+    ]
    },
-   "id": 16
+   "id": 23
+  },
+  {
+   "texto": "O parceiro dele, Watts, fica horrorizado. Diz que aquilo não é cirurgia, é um show. E rompe a parceria.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 104
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.4,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Freeman então pega a estrada. Numa van que ele chama de lobotomóvel, dirige de hospital em hospital pelo país, ensinando e operando. Em alguns dias, faz dezenas de lobotomias seguidas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 103
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "“LOBOTOMÓVEL”",
+      "sub": "de hospital em hospital"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Num único dia, num hospital do estado de Virgínia, ele opera trinta e cinco mulheres seguidas. Em doze dias, duzentas e vinte e oito pessoas. A conta de cada uma: vinte e cinco dólares.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "multidao": {
+       "n": 10,
+       "traje": "anos30mulher",
+       "pose": "sentado",
+       "rosto": "preocupado"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "228 PESSOAS EM 12 DIAS",
+      "sub": "US$ 25 cada",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 26
   },
   {
    "texto": "",
@@ -186,68 +1074,581 @@
     "titulo": "Quem estava na maca"
    },
    "capitulo": "Quem estava na maca",
-   "id": 17
+   "id": 27
   },
   {
    "texto": "Quem recebia a cirurgia? Pacientes com esquizofrenia e depressão grave, sim. Mas também gente considerada difícil. Pessoas agressivas, teimosas, mulheres vistas como rebeldes demais. Até crianças.",
    "animacao": {
-    "tipo": "lista",
-    "itens": [
-     "Esquizofrenia",
-     "Depressão grave",
-     "Gente \"difícil\"",
-     "Mulheres \"rebeldes\"",
-     "Crianças"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 500,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 120
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 800,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 121
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 122
+       },
+       {
+        "traje": "estudante",
+        "x": 1400,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 123,
+        "escala": 0.8
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 105
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
     ]
    },
-   "id": 18
+   "id": 28
   },
   {
-   "texto": "Rosemary Kennedy, irmã do futuro presidente John Kennedy, tinha vinte e três anos quando o pai autorizou a cirurgia, em mil novecentos e quarenta e um. Ela saiu sem conseguir andar nem falar direito. Viveu o resto da vida numa instituição.",
+   "texto": "Rosemary Kennedy, irmã do futuro presidente John Kennedy, tinha vinte e três anos. Era alegre, bonita, com dificuldades de aprendizado e crises de humor que envergonhavam a família.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 105
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ROSEMARY KENNEDY",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "23 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 900,
+        "pose": "dancando",
+        "rosto": "feliz",
+        "seed": 105
+       },
+       {
+        "traje": "anos30",
+        "x": 1200,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 106
+       }
+      ]
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Em mil novecentos e quarenta e um, o pai dela, Joseph Kennedy, autorizou a cirurgia sem contar à esposa. Freeman e Watts operaram com Rosemary acordada, pedindo que ela cantasse e contasse, e cortaram até ela parar de responder.",
    "local": {
     "texto": "Washington",
     "ano": 1941
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "hospital",
-     "hora": "noite",
-     "figuras": [
-      {
-       "traje": "anos30mulher",
-       "x": 960,
-       "pose": "parado",
-       "rosto": "preocupado",
-       "seed": 8
-      }
-     ]
-    }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 106,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JOSEPH KENNEDY",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 105
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "forca": 1.4,
+      "para": "fechado",
+      "quando": 0.6,
+      "ate": 0.85
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
    },
-   "id": 19
+   "id": 30
   },
   {
-   "texto": "E há um menino que sobreviveu para contar. Em mil novecentos e sessenta, Howard Dully tinha doze anos. A madrasta dizia que ele era desobediente e vivia sonhando acordado. Freeman o operou.",
+   "texto": "Ela saiu sem conseguir andar nem falar direito. Viveu o resto da vida numa instituição, longe da família, e morreu em dois mil e cinco, aos oitenta e seis anos.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "sala-cirurgia",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F7DCC8",
+       "idade": 0.5,
+       "seed": 105
+      },
+      "expressao": "cansado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 105
+       }
+      ]
+     }
+    ]
    },
-   "id": 20
+   "id": 31
   },
   {
-   "texto": "Décadas depois, já adulto, Howard encontrou a própria ficha médica e escreveu um livro. Contou que passou a vida se sentindo diferente, como se faltasse alguma coisa, sem saber o quê.",
+   "texto": "Rose Williams, irmã do escritor Tennessee Williams, foi operada em mil novecentos e quarenta e três, por causa de crises e de falas que a mãe achava indecentes. Ela nunca mais foi a mesma. O irmão carregou a culpa pelo resto da vida e a transformou em personagens das suas peças.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Howard Dully",
-    "frase": "Operado aos 12 anos",
-    "rotulo": "O QUE ELE CONTOU"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 140
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ROSE WILLIAMS",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 141
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "TENNESSEE WILLIAMS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "O IRMÃO · ESCRITOR",
+        "x": 8,
+        "y": 46
+       }
+      ]
+     }
+    ]
    },
-   "id": 21
+   "id": 32
+  },
+  {
+   "texto": "E há um menino que sobreviveu para contar. Em mil novecentos e sessenta, Howard Dully tinha doze anos. A madrasta dizia que ele era desobediente, que vivia sonhando acordado e que não tomava banho direito.",
+   "local": {
+    "texto": "Califórnia",
+    "ano": 1960
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "HOWARD DULLY",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "12 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 108
+      },
+      "expressao": "raiva",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.8
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "Ela procurou vários médicos. Todos disseram que o menino era normal. Até que ela chegou a Freeman. Ele anotou na ficha: a criança é teimosa e desafia a mãe. E agendou a lobotomia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 108
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "Howard conta que, no dia, não sabia o que ia acontecer. Lembra de um quarto de hospital, de uma enfermeira simpática e de dormir. Quando acordou, estava com os dois olhos roxos e uma febre que durou dias. Ninguém explicou nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.35,
+       "seed": 109,
+       "chapeu": "touca"
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "Howard recebeu a lobotomia pelo olho. Doze anos. O pai pagou duzentos dólares.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 107,
+        "escala": 0.8
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "US$ 200",
+      "flash": true,
+      "sub": "o preço da cirurgia"
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "Décadas depois, já adulto, Howard encontrou a própria ficha médica nos arquivos de Freeman e escreveu um livro. Contou que passou a vida se sentindo diferente, como se faltasse alguma coisa, sem saber o quê.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 107
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“COMO SE FALTASSE ALGUMA COISA”",
+      "sub": "Howard Dully, My Lobotomy"
+     }
+    ]
+   },
+   "id": 37
   },
   {
    "texto": "",
@@ -257,40 +1658,199 @@
     "titulo": "O que a cirurgia levava"
    },
    "capitulo": "O que a cirurgia levava",
-   "id": 22
+   "id": 38
   },
   {
    "texto": "Aqui eu explico. A lobotomia cortava as ligações entre a frente do cérebro e o resto. A pessoa parava de se agitar, sim. Mas também parava de planejar, de se importar, de sentir as coisas com profundidade.",
    "quem": "cifrinho",
-   "animacao": {
-    "tipo": "mascote",
-    "texto": "O que ela cortava?"
-   },
-   "id": 23
-  },
-  {
-   "texto": "É o mesmo freio que a barra de ferro tirou de Phineas Gage, no primeiro episódio da série. Só que, desta vez, de propósito.",
    "animacao": {
     "tipo": "sobmedida",
     "nome": "cabeca/regiao",
     "props": {
      "regiao": "frontal",
      "acao": "apagar",
-     "quando": 0.2,
-     "rotulo": "O FREIO DESLIGADO"
+     "quando": 0.3,
+     "rotulo": "O QUE ELA CORTAVA",
+     "cor": "amarelo"
     }
    },
-   "id": 24
+   "id": 39
   },
   {
-   "texto": "Os hospícios estavam lotados, não existiam remédios, e muitas famílias estavam desesperadas. Por isso tanta gente aplaudiu. Freeman dizia que os pacientes ficavam mais tranquilos. E ficavam. Muitos, para sempre.",
+   "texto": "Pensa na frente do seu cérebro como o maestro de uma orquestra. Ela não toca nenhum instrumento. Mas decide quem entra, quem espera e quando a música para. A lobotomia não matava os músicos. Ela mandava o maestro embora.",
+   "quem": "cifrinho",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Calma não é cura",
-    "frase": "Quieto não quer dizer melhor",
-    "rotulo": "A ARMADILHA"
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.2,
+     "rotulo": "O MAESTRO",
+     "cor": "ciano"
+    }
    },
-   "id": 25
+   "id": 40
+  },
+  {
+   "texto": "É o mesmo freio que a barra de ferro tirou de Phineas Gage, no primeiro episódio da série. Só que, desta vez, de propósito.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pan-esq",
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "pan-dir"
+     }
+    ]
+   },
+   "id": 41
+  },
+  {
+   "texto": "Muitos pacientes ficaram apáticos, infantilizados, sem iniciativa. Alguns não controlavam mais a urina. Algumas famílias diziam que a pessoa tinha virado um móvel na sala.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 101
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 700,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 120
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1000,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 121
+       },
+       {
+        "traje": "comum",
+        "x": 1300,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 122
+       }
+      ]
+     }
+    ]
+   },
+   "id": 42
+  },
+  {
+   "texto": "Freeman acompanhava alguns pacientes por cartas e cartões de Natal, e contava como sucesso quem conseguia morar em casa, mesmo sem trabalhar, sem amigos e sem vontade de nada. O critério dele de melhora era: dá menos trabalho.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“DÁ MENOS TRABALHO”",
+      "sub": "o critério de sucesso"
+     }
+    ]
+   },
+   "id": 43
+  },
+  {
+   "texto": "Então por que tanta gente aplaudiu? Porque os hospícios estavam lotados, não existiam remédios, e muitas famílias estavam desesperadas. Freeman dizia que os pacientes ficavam mais tranquilos. E ficavam. Muitos, para sempre.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "parado",
+       "rosto": "preocupado"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "QUIETO NÃO QUER DIZER MELHOR"
+     }
+    ]
+   },
+   "id": 44
   },
   {
    "texto": "",
@@ -300,42 +1860,279 @@
     "titulo": "O fim"
    },
    "capitulo": "O fim",
-   "id": 26
+   "id": 45
   },
   {
-   "texto": "Na década de cinquenta, chega um remédio, a clorpromazina, que acalma sem destruir. A lobotomia começa a desaparecer.",
+   "texto": "Na década de cinquenta, chega um remédio, a clorpromazina, que acalma sem destruir. Os hospitais começam a preferir o comprimido ao picador. A lobotomia começa a desaparecer.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "balanca"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 130
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 27
+   "id": 46
   },
   {
-   "texto": "Freeman continua operando até mil novecentos e sessenta e sete, quando uma paciente morre de hemorragia na terceira lobotomia que ele fez nela. Ele é proibido de operar.",
+   "texto": "Freeman continua operando até mil novecentos e sessenta e sete. Naquele ano, uma paciente chamada Helen Mortensen morre de hemorragia na terceira lobotomia que ele faz nela. Ele é proibido de operar.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "PROIBIDO"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "PROIBIDO DE OPERAR",
+      "sub": "1967"
+     }
+    ]
    },
-   "lofi": "forte",
-   "id": 28
+   "id": 47
   },
   {
-   "texto": "Ao todo, ele fez cerca de três mil e quinhentas lobotomias. Só nos Estados Unidos, foram por volta de quarenta mil.",
+   "texto": "Antes disso, em mil novecentos e sessenta e dois, o livro Um Estranho no Ninho e depois o filme mostraram ao público o que a lobotomia fazia com um paciente rebelde. A opinião pública virou. O picador passou de milagre a símbolo de horror.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "40 mil",
-    "frase": "Lobotomias nos Estados Unidos",
-    "rotulo": "O TAMANHO"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 180
+       }
+      ]
+     }
+    ]
    },
-   "id": 29
+   "id": 48
   },
   {
-   "texto": "Até hoje, há famílias pedindo que o Prêmio Nobel de Egas Moniz seja retirado. Ele nunca foi.",
+   "texto": "Ele passa os últimos anos viajando de carro pelo país, visitando antigos pacientes, tentando provar que a cirurgia funcionou. Morre em mil novecentos e setenta e dois.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "cadeado"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 30
+   "id": 49
+  },
+  {
+   "texto": "Ao todo, ele fez cerca de três mil e quinhentas lobotomias. Só nos Estados Unidos, foram por volta de quarenta mil. No mundo, dezenas de milhares. No Brasil, também se fez lobotomia em hospícios, nos anos quarenta e cinquenta.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "3.500",
+      "sub": "lobotomias feitas por Freeman",
+      "ate": 0.35
+     },
+     {
+      "tiro": "texto",
+      "texto": "40.000",
+      "sub": "nos Estados Unidos",
+      "ate": 0.7
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "multidao"
+     }
+    ]
+   },
+   "id": 50
+  },
+  {
+   "texto": "No Brasil, a cirurgia chegou já em mil novecentos e trinta e seis, no hospício do Juquery, em São Paulo, poucos meses depois do livro de Moniz. Nas décadas seguintes, foi feita em hospitais do Rio, de Minas e do Rio Grande do Sul, quase sempre em pacientes pobres, que não tinham como dizer não.",
+   "local": {
+    "texto": "Hospício do Juquery, São Paulo",
+    "ano": 1936
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 760,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 160
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 161
+       },
+       {
+        "traje": "comum",
+        "x": 1300,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 162
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.4,
+       "seed": 163
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 51
+  },
+  {
+   "texto": "Até hoje, há famílias pedindo que o Prêmio Nobel de Egas Moniz seja retirado. A Fundação Nobel nunca retirou um prêmio. E não vai começar por este.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 102,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 52
   },
   {
    "texto": "",
@@ -345,39 +2142,195 @@
     "titulo": "E a sua cabeça?"
    },
    "capitulo": "E a sua cabeça?",
-   "id": 31
+   "id": 53
   },
   {
-   "texto": "A lição não é só sobre um médico ruim. É sobre como uma ideia errada, com prêmio, manchete e aplauso, pode passar por ciência durante décadas.",
+   "texto": "A lição não é só sobre um médico ruim. É sobre como uma ideia errada, com prêmio, manchete e aplauso, pode passar por ciência durante décadas. E sobre quem decide o que é normal.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "multidao"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "multidao",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 103,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
    },
-   "id": 32
+   "id": 54
+  },
+  {
+   "texto": "Pensa em Howard. Um menino de doze anos que sonhava acordado e não gostava de tomar banho. Hoje, talvez ele ganhasse um abraço, uma conversa, ou um acompanhamento. Em mil novecentos e sessenta, ganhou um picador no olho.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 107
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 107
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 55
+  },
+  {
+   "texto": "E a cirurgia no cérebro para doenças da mente não acabou. Hoje existe a estimulação cerebral profunda: eletrodos finos, colocados com precisão de milímetros, que podem ser ligados e desligados. Ela é usada em casos graves, com comitês de ética, consentimento e acompanhamento por anos. Tudo o que Freeman não tinha.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 170
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 171
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.3,
+       "cor": "ciano",
+       "rotulo": "ESTIMULAÇÃO PROFUNDA"
+      }
+     }
+    ]
+   },
+   "id": 56
+  },
+  {
+   "texto": "A diferença entre uma coisa e outra não é só a tecnologia. É perguntar ao paciente. É medir o resultado. É aceitar que a resposta pode ser não.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 107
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.6,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "PERGUNTAR · MEDIR · ACEITAR O NÃO"
+     }
+    ]
+   },
+   "id": 57
   },
   {
    "texto": "E é sobre aquela parte da sua cabeça, logo atrás da testa. A parte que planeja, que se importa, que sente. A parte que faz você ser você. Agora você sabe o que acontece quando ela é desligada.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "cabeca"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "quando": 0.3,
+       "cor": "ciano",
+       "rotulo": "A PARTE QUE É VOCÊ"
+      }
+     }
+    ]
    },
-   "id": 33
+   "id": 58
   },
   {
    "texto": "Me conta nos comentários: qual história te assustou mais, a barra de Gage ou o picador de Freeman?",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "Gage ou Freeman?"
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Qual te assustou mais?",
+    "a": "A barra de Gage",
+    "b": "O picador de Freeman"
    },
-   "id": 34
+   "id": 59
   },
   {
-   "texto": "No próximo episódio: e se você nunca mais conseguisse guardar nenhuma lembrança nova? Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "texto": "No próximo episódio: e se você nunca mais conseguisse guardar nenhuma lembrança nova? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
    "animacao": {
     "tipo": "encerramento"
    },
    "capitulo": "Próximo episódio",
-   "id": 35
+   "id": 60
   }
  ]
 }
