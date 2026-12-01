@@ -33,7 +33,7 @@ Padrão: **abre com data ou com nome histórico**, não fala com quem está assi
 4. **Formatos:** Cifrinho + cenas 3D sob medida (s44) e formato "tweet" (s49–s51). Todo Short tem o Cifrinho.
    Cenas prontas para reaproveitar: `anima/quarto` (com `chuva`), `sono/posicoes`, `criacao/estilos`, `social/bateria`,
    `d02/elevador`, `d02/linhas-asch`, e as cenas 3D padrão (`cerebro`, `neuronios`, `tunel`, `cabeca`, `multidao`).
-5. **Cadência: 2 Shorts por dia**, um entre 7h e 11h30 e outro entre 17h e 20h30 (Brasília). Nunca 3 ou mais no mesmo dia.
+5. **Cadência: 3 Shorts por dia** (7h–9h, 12h–14h, 19h–21h, Brasília) + 1 documentário cinematográfico de 12 a 18 min a cada 2 dias (18h). Nunca mais de 3 Shorts no mesmo dia.
 6. **Cada Short aponta para um longo** no campo "Vídeo relacionado" (`video_relacionado` no meta). Os longos do canal:
    001 manipulação, 002 cérebro mente, 003 cadeira, 004 teste de burrice, 005 grossos com quem amamos, 006 escada, 007 QI.
 7. **Duração:** Shorts de 35 a 48 s; tweets de 18 a 24 s. Fechar sempre com pergunta para comentar + "tá no vídeo do canal".

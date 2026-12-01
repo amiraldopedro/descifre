@@ -35,14 +35,22 @@ Cada documentário gera **1 Short de chamada** (Cifrinho + `cabeca/regiao` ou fo
 | 22–28/12 | 14 novos (4 de chamada + 10 do banco) | a fazer |
 | 29–31/12 | 6 novos (1 de chamada + 5 do banco) | a fazer |
 
-## Molde do documentário (seguir 010–012)
+## Molde do documentário CINEMATOGRÁFICO (decisão de 01/12, seguir `maquina/ep010.py`)
 
-1. Gancho frio (4 frases em "você", usando `previa` para mostrar cenas de dentro do episódio) → título "E se...?" → vinheta.
-2. Seis capítulos: quem você era → o dia em que tudo muda (o macabro, contado devagar) → depois → o que mudou na sua cabeça
-   (Cifrinho explica + `cabeca/regiao`) → o fim real → "E a sua cabeça?" (o que isso diz sobre quem assiste, teste ou pergunta).
-3. Encerramento sempre chama o próximo episódio.
-4. 900 a 1.300 palavras, 35 a 50 cenas, voz pt-BR-AntonioNeural, trilha `tenso` ou `misterio`.
-5. Visual em código (decisão de 01/12): `cenario/lugar` (com `figuras` e `local`), `cabeca/regiao`, `documento`, `citacao`,
-   `carimbo`, `conceito`, `lista`, cenas 3D padrão. Até 2 lugares novos ou cenas sob medida por episódio.
-6. Fatos só com fonte na descrição. Nada de diagnóstico de pessoa real; quando não se sabe, dizer que não se sabe.
-7. Escrever o roteiro com `maquina/doc.py` (veja `maquina/ep010.py`).
+Formato: **12 a 18 minutos** (1.800 a 2.700 palavras), narrado em segunda pessoa, ritmo de filme (`"ritmo": "cinema"` quase sem pausa),
+trilha de drama/suspense (`drama1`, `drama2`, `suspense2`...), voz pt-BR-AntonioNeural `+4%`.
+
+1. **Abertura fria** (4 a 5 cenas em "você", já em planos de cinema: close + lugar + 3D) → cartela `texto("E SE VOCÊ FOSSE", "X?")` → vinheta.
+2. **7 capítulos**: quem você era → o dia em que tudo muda (o macabro, devagar) → a luta → o que mudou na sua cabeça
+   (Cifrinho + `cabeca/regiao`) → o que inventaram / o que se sabe → o fim real → "E a sua cabeça?" (teste ou pergunta).
+3. **Toda cena narrativa é `CINE(...)`** com 2 a 4 planos e corte seco: `lugar` (parallax, figuras) → `close` (rosto detalhado com
+   reação `para`/`quando`) → `detalhe` (objeto) → `medio` (figura no cenário) → `sm("cabeca/regiao")` / `c3(...)` / `texto` / `preto`.
+   Câmeras: push, pull, pan-esq/dir, tilt, grua, mao. `flash=True` em impactos. `grade`: dourado (dia/memória), noite, frio (ciência), sangue (horror).
+4. **Elenco do episódio** no topo do arquivo: um dicionário de `Rosto` por personagem (cabelo, barba, chapéu, idade, pele, seed) e
+   versões (ferido, depois, velho). Marcas Born in Lore: `marca("nome", ...)`, `marca("idade", ...)`, `marca("data", ...)`.
+5. **Ainda permitidos** (poucos): `documento` (sempre com `destaque`), `capitulo`, `pergunta`+`contagem`, `encerramento`. Evitar
+   `lista`, `conceito`, `citacao`, `carimbo`, `ilustracao` (viram `texto`, `detalhe` ou close).
+6. Até 2 lugares novos (`cenario/lugar.tsx`) e 2 objetos novos (`cinema/Objetos.tsx`) por episódio. Fatos só com fonte na descrição.
+7. Testar 12 a 15 quadros espalhados antes do push (closes, lugares novos, 3D).
+
+Pendentes de conversão para este molde: 011 (Tesla) e 012 (lobotomia), já escritos em formato antigo.
