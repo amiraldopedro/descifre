@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s52",
+   "criado": "2026-12-01T05:49:25+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:49:31+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? #shorts",
+   "descricao": "Phineas Gage (1848): uma barra de 1,10 m e 6 kg atravessou o lobo frontal esquerdo. Ele sobreviveu e mudou de personalidade (Harlow, 1868; Damasio et al., 1994).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Unseen Horrors\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "Phineas Gage",
+    "barra de ferro na cabeça",
+    "lobo frontal",
+    "neurociência",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Barra na cabeça",
+   "duracao_s": 36,
+   "run": "46584916910",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584916910",
+   "status": "rascunho",
+   "youtube_id": "1qEoDWlHBnQ"
+  },
+  {
    "id": "s56",
    "criado": "2026-12-01T05:49:23+00:00",
    "notas": [],
@@ -2614,5 +2645,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:49:29+00:00"
+ "atualizado": "2026-12-01T05:49:31+00:00"
 }
