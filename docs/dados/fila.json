@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s111",
+   "criado": "2026-12-01T08:04:42+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:51+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Música Triste Faz Bem Quando Você Está Mal #shorts",
+   "descricao": "Prolactina e música triste (Huron, 2011).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "música triste",
+    "emoção",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Música triste",
+   "duracao_s": 20,
+   "run": "46601084822",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601084822",
+   "status": "agendado",
+   "youtube_id": "vWALTacASiA",
+   "agendado_para": "2026-12-24T11:00:00Z"
+  },
+  {
    "id": "s106",
    "criado": "2026-12-01T08:04:38+00:00",
    "notas": [],
@@ -4820,5 +4852,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:44+00:00"
+ "atualizado": "2026-12-01T08:04:51+00:00"
 }
