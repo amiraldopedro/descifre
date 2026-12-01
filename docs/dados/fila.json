@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s57",
+   "criado": "2026-12-01T05:49:44+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:49:49+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Se Arrepia Ouvindo Música #shorts",
+   "descricao": "Frisson: Salimpoor e colegas (Nature Neuroscience, 2011) mostraram liberação de dopamina no estriado na antecipação e no pico da música. Estimativas de 55% a 86% das pessoas sentem.\n\nVídeo completo: https://youtu.be/qY0j5kTWY48\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "frisson",
+    "arrepio com música",
+    "dopamina",
+    "música e cérebro",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Arrepio com música",
+   "duracao_s": 35,
+   "run": "46584961881",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584961881",
+   "status": "rascunho",
+   "youtube_id": "RrzH6hwdJqQ"
+  },
+  {
    "id": "s52",
    "criado": "2026-12-01T05:49:25+00:00",
    "notas": [],
@@ -2645,5 +2676,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:49:31+00:00"
+ "atualizado": "2026-12-01T05:49:49+00:00"
 }
