@@ -287,6 +287,19 @@ def sfx(cenas, roteiro, destino: Path, short: bool):
         elif tipo == "cena3d":
             for nome, s_ in SONS_CENA3D.get(a.get("nome"), [("brilho", 0.3)]):
                 por(nome, t0 + s_)
+        elif tipo == "cinema":  # planos: corte seco; cada plano pode trazer sons (p relativo ao plano) e flash
+            fala_s = c["fala"] / FPS
+            planos = a.get("planos") or []
+            ini = 0.0
+            for i, pl in enumerate(planos):
+                fim = (c["duracao"] / FPS) if i == len(planos) - 1 else (pl.get("ate", (i + 1) / len(planos)) * fala_s)
+                if pl.get("flash"):
+                    por("impacto", t0 + ini, 0.9)
+                elif i > 0 and pl.get("tiro") in ("close", "detalhe"):
+                    por("batida_leve", t0 + ini, 0.25)
+                for s_ in pl.get("sons", []):
+                    por(s_["som"], t0 + ini + s_.get("p", 0) * max(0.0, fim - ini), s_.get("vol", 1))
+                ini = max(ini, fim)
         elif tipo == "sobmedida":
             fala_s = c["fala"] / FPS
             fase = (a.get("props") or {}).get("fase")
@@ -360,6 +373,8 @@ def main(vid, estimar_tempos=False):
             pausa = PAUSA_CONTAGEM if anim["tipo"] == "contagem" else PAUSA
         if anim["tipo"] == "encerramento":
             pausa = 2.5
+        if roteiro.get("ritmo") == "cinema" and anim["tipo"] not in ("contagem", "cta", "tweet", "capitulo", "vinheta", "encerramento"):
+            pausa = min(pausa, 0.12)  # documentário cinematográfico: quase sem respiro entre cenas
         pausa = c.get("pausa", pausa)  # o roteiro pode pedir um tempo para o espectador pensar
         prox = cenas_rot[idx + 1] if idx + 1 < len(cenas_rot) else None
         if prox and prox.get("animacao", {}).get("tipo") == "capitulo":
@@ -426,7 +441,7 @@ def main(vid, estimar_tempos=False):
     musica = f"musica/{trilha}.mp3" if (RAIZ / "public" / "musica" / f"{trilha}.mp3").exists() else None
     manifesto = {"id": vid, "titulo": roteiro["titulo"], "fps": FPS, "totalFrames": inicio,
                  "narracao": narracao, "musica": musica, "sfx": sfx_arq,
-                 "formato": roteiro.get("formato", "longo"), "layout": roteiro.get("layout", "padrao"), "musica_inicio": roteiro.get("trilha_inicio", 0), "cenas": cenas}
+                 "formato": roteiro.get("formato", "longo"), "layout": roteiro.get("layout", "padrao"), "ritmo": roteiro.get("ritmo"), "musica_inicio": roteiro.get("trilha_inicio", 0), "cenas": cenas}
     build.mkdir(parents=True, exist_ok=True)
     (build / "manifest.json").write_text(json.dumps(manifesto, ensure_ascii=False))
     print(f"manifesto: {len(cenas)} cenas, {inicio} frames ({inicio / FPS / 60:.1f} min)")

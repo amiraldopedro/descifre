@@ -1,49 +1,208 @@
 {
  "id": "010",
  "titulo": "E se você fosse Phineas Gage?",
- "trilha": "tenso",
+ "trilha": "drama1",
  "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
  "serie": "E se fosse a sua cabeça?",
  "cenas": [
   {
    "texto": "Você está de pé numa pedreira, com uma barra de ferro na mão.",
    "capitulo": "Abertura",
-   "id": 1,
-   "previa": 8,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 1000,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 1
   },
   {
    "texto": "Um segundo depois, essa barra atravessa a sua cabeça.",
    "lofi": "forte",
-   "id": 2,
-   "previa": 15,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "forca": 1.6,
+      "para": "surpresa",
+      "quando": 0.3,
+      "ate": 0.45
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal-esq",
+       "objeto": "barra",
+       "quando": 0.15,
+       "flash": true,
+       "fase": "barra"
+      }
+     }
+    ]
+   },
+   "id": 2
   },
   {
    "texto": "E você continua acordado. Conversando.",
-   "id": 3,
-   "previa": 17,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "fundo": "lugar",
+      "lugar": "ferrovia",
+      "hora": "noite",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 3
   },
   {
    "texto": "Mas a pessoa que levantou daquele chão... já não era você.",
-   "id": 4,
-   "previa": 27,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 640,
+        "pose": "falando",
+        "rosto": "preocupado",
+        "seed": 21
+       },
+       {
+        "traje": "puritana",
+        "x": 900,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 33
+       },
+       {
+        "traje": "campones",
+        "x": 1360,
+        "pose": "apontando",
+        "rosto": "fechado",
+        "seed": 7
+       }
+      ],
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "raiva",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 4
   },
   {
-   "texto": "Esta é a história real do homem que sobreviveu a uma barra de ferro no cérebro. E do que ela revelou sobre quem você é.",
+   "texto": "Esta é a história real do homem que sobreviveu a uma barra de ferro no cérebro. A história que mudou o que a ciência sabe sobre quem você é. E que, durante cento e cinquenta anos, foi contada errado.",
    "animacao": {
-    "tipo": "titulo",
-    "texto": "E se você fosse Phineas Gage?"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pull",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ FOSSE",
+      "sub": "PHINEAS GAGE?"
+     }
+    ]
    },
    "id": 5
   },
@@ -65,62 +224,372 @@
    "id": 7
   },
   {
-   "texto": "Volta um pouco. Você tem vinte e cinco anos. É o ano de mil oitocentos e quarenta e oito, em Cavendish, uma cidadezinha no estado de Vermont, nos Estados Unidos. Você chefia uma turma que abre caminho na rocha para uma estrada de ferro.",
+   "texto": "Volta um pouco. Você tem vinte e cinco anos. É o ano de mil oitocentos e quarenta e oito, em Cavendish, uma cidadezinha no estado de Vermont, nos Estados Unidos.",
    "local": {
     "texto": "Cavendish, Vermont",
     "ano": 1848
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "ferrovia",
-     "hora": "dourado",
-     "figuras": [
-      {
-       "traje": "campones",
-       "x": 1000,
-       "pose": "parado",
-       "rosto": "neutro",
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
        "seed": 7
-      }
-     ]
-    }
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "PHINEAS GAGE",
+        "x": 8,
+        "y": 34
+       },
+       {
+        "tipo": "idade",
+        "txt": "25 ANOS",
+        "x": 8,
+        "y": 44
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.6
+     }
+    ]
    },
    "id": 8
   },
   {
-   "texto": "Os seus chefes dizem que você é o capataz mais eficiente e capaz da empresa. Você é calmo, educado, sabe lidar com gente. Os homens da sua turma te respeitam.",
+   "texto": "Você chefia uma turma que abre caminho na rocha para uma estrada de ferro. Os Estados Unidos estão enlouquecidos por trens. Cada cidade quer a sua estação, e cada estrada precisa atravessar morros, rios e pedreiras.",
    "animacao": {
-    "tipo": "citacao",
-    "texto": "O mais eficiente e capaz",
-    "autor": "Seus chefes, segundo o médico John Harlow"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 1000,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 7
+       },
+       {
+        "traje": "campones",
+        "x": 500,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 12,
+        "fundo": 0.3
+       },
+       {
+        "traje": "campones",
+        "x": 760,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 13,
+        "fundo": 0.5
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "push",
+      "luz": true
+     }
+    ]
    },
    "id": 9
   },
   {
-   "texto": "O trabalho é perigoso. Você faz um furo na rocha, enche de pólvora, cobre com areia e soca tudo com uma barra de ferro. Depois acende o pavio e corre.",
+   "texto": "Quem sabe explodir rocha com segurança vale ouro. E você sabe. Os seus chefes dizem que você é o capataz mais eficiente e capaz da empresa.",
    "animacao": {
-    "tipo": "lista",
-    "itens": [
-     "Furar a rocha",
-     "Encher de pólvora",
-     "Cobrir com areia",
-     "Socar com a barra",
-     "Acender e correr"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "medio",
+      "figura": {
+       "traje": "campones",
+       "pose": "apontando",
+       "rosto": "neutro",
+       "seed": 7
+      },
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "push",
+      "lado": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“O MAIS EFICIENTE E CAPAZ”",
+      "sub": "seus chefes, segundo o médico John Harlow"
+     }
     ]
    },
    "id": 10
   },
   {
-   "texto": "A sua barra foi feita sob medida: um metro e dez de comprimento, três centímetros de grossura e seis quilos. Numa das pontas, ela afina como uma lança.",
+   "texto": "O médico que vai cuidar de você descreveu como você era: equilibrado, esperto, enérgico, persistente. Um homem de negócios astuto.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "1,10 m · 6 kg",
-    "frase": "A sua barra de socar",
-    "rotulo": "A FERRAMENTA"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 40
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DR. JOHN HARLOW",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "sorriso",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
    },
    "id": 11
+  },
+  {
+   "texto": "Os homens da sua turma, a maioria imigrantes irlandeses, te respeitam. Você é firme, mas justo. Ninguém lembra de ter ouvido você levantar a voz à toa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 700,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 7
+       },
+       {
+        "traje": "campones",
+        "x": 1000,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 21
+       },
+       {
+        "traje": "campones",
+        "x": 1260,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 12
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "cheia",
+       "cabeloCor": "#7A5233",
+       "pele": "#E3B48E",
+       "idade": 0.4,
+       "seed": 21,
+       "chapeu": "boina"
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "O trabalho é perigoso. Você faz um furo fundo na rocha, enche de pólvora, coloca um pavio, cobre com areia e soca tudo com uma barra de ferro. Depois acende o pavio e corre.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 1180,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pan-dir",
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 500,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 7
+       },
+       {
+        "traje": "campones",
+        "x": 300,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 12,
+        "fundo": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "A areia é a parte mais importante. Ela fica entre o ferro e a pólvora. Sem ela, uma faísca do ferro batendo na pedra pode explodir tudo na sua cara.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push",
+      "forca": 1.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "A sua barra foi feita sob medida por um ferreiro: um metro e dez de comprimento, três centímetros de grossura e seis quilos. Numa das pontas, ela afina como uma lança. Ela é lisa e brilhante de tanto uso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pan-esq",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "1,10 M · 6 KG",
+        "x": 62,
+        "y": 70
+       }
+      ],
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 15
   },
   {
    "texto": "",
@@ -130,122 +599,414 @@
     "titulo": "Quatro e meia da tarde"
    },
    "capitulo": "Quatro e meia da tarde",
-   "id": 12
-  },
-  {
-   "texto": "Treze de setembro de mil oitocentos e quarenta e oito, quatro e meia da tarde. Você está socando a pólvora de mais um furo. Alguém te chama. Você vira a cabeça por um segundo.",
-   "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "ferrovia",
-     "hora": "dourado",
-     "figuras": [
-      {
-       "traje": "campones",
-       "x": 1180,
-       "pose": "ouvindo",
-       "rosto": "neutro",
-       "seed": 7
-      },
-      {
-       "traje": "campones",
-       "x": 520,
-       "pose": "apontando",
-       "rosto": "neutro",
-       "seed": 12,
-       "fundo": 0.4
-      }
-     ]
-    }
-   },
-   "id": 13
-  },
-  {
-   "texto": "A areia ainda não estava no furo. O ferro raspa na pedra, solta uma faísca... e a pólvora explode.",
-   "animacao": {
-    "tipo": "ilustracao",
-    "nome": "raio"
-   },
-   "lofi": "forte",
-   "sons": [
-    {
-     "som": "boom_forte",
-     "t": 2.6
-    }
-   ],
-   "id": 14
-  },
-  {
-   "texto": "A barra entra embaixo do seu olho esquerdo, atravessa a parte da frente do seu cérebro e sai pelo topo da cabeça. Ela cai a mais de vinte metros dali, suja de sangue e de cérebro.",
-   "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cabeca/regiao",
-    "props": {
-     "regiao": "frontal-esq",
-     "objeto": "barra",
-     "quando": 0.3,
-     "rotulo": "LOBO FRONTAL",
-     "fase": "barra"
-    }
-   },
-   "id": 15
-  },
-  {
-   "texto": "Você cai de costas. O corpo treme. E, em poucos minutos... você fala.",
-   "animacao": {
-    "tipo": "ilustracao",
-    "nome": "olho"
-   },
    "id": 16
   },
   {
-   "texto": "Seus homens te colocam numa carroça de bois. Você vai sentado, conversando, até a pensão onde mora, mais de um quilômetro dali. E sobe os degraus da varanda quase sozinho.",
+   "texto": "Treze de setembro de mil oitocentos e quarenta e oito, quatro e meia da tarde. Você está socando a pólvora de mais um furo. Alguém da turma te chama. Você vira a cabeça por um segundo.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "ferrovia",
-     "hora": "noite",
-     "figuras": [
-      {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 1180,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "marcas": [
+       {
+        "tipo": "data",
+        "txt": "13 DE SETEMBRO DE 1848 · 16H30",
+        "x": 6,
+        "y": 22
+       }
+      ],
+      "ate": 0.28
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "medio",
+      "figura": {
        "traje": "campones",
-       "x": 400,
-       "pose": "sentado",
-       "rosto": "preocupado",
-       "seed": 7,
-       "fundo": 0.25
+       "pose": "apontando",
+       "rosto": "neutro",
+       "seed": 12
       },
-      {
-       "traje": "campones",
-       "x": 820,
-       "pose": "andando",
-       "rosto": "preocupado",
-       "seed": 21,
-       "fundo": 0.1
-      }
-     ]
-    }
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "lado": "esquerda",
+      "ate": 0.68
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.45
+     }
+    ]
    },
    "id": 17
   },
   {
-   "texto": "O primeiro médico chega e não acredita no que vê. Você mostra a cabeça e diz, com calma: doutor, aqui tem trabalho suficiente para o senhor.",
+   "texto": "Ninguém sabe ao certo o que aconteceu naquele segundo. A versão mais aceita: a areia ainda não tinha sido colocada. O ferro raspa na pedra, solta uma faísca... e a pólvora explode.",
+   "sons": [
+    {
+     "som": "boom_forte",
+     "t": 7.2
+    }
+   ],
    "animacao": {
-    "tipo": "citacao",
-    "texto": "Aqui tem trabalho suficiente para o senhor",
-    "autor": "Phineas Gage, ao médico Edward Williams"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "forca": 1.6,
+      "ate": 0.35
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push",
+      "forca": 1.8,
+      "ate": 0.7
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
    },
    "id": 18
   },
   {
-   "texto": "O médico contou depois que dava para ver o seu cérebro pulsando pelo buraco no alto da cabeça. Você vomita, e o esforço empurra pedaços de cérebro para fora.",
+   "texto": "A barra entra embaixo do seu olho esquerdo, atravessa a parte da frente do seu cérebro e sai pelo topo da cabeça. Ela voa longe e cai a mais de vinte metros dali, suja de sangue e de cérebro.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "RELATO REAL"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal-esq",
+       "objeto": "barra",
+       "quando": 0.3,
+       "rotulo": "LOBO FRONTAL",
+       "flash": true,
+       "fase": "barra"
+      },
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dourado",
+      "camera": "pull",
+      "forca": 1.5
+     }
+    ]
    },
-   "lofi": "forte",
    "id": 19
+  },
+  {
+   "texto": "Você cai de costas. O corpo treme. Os homens correm até você, certos de que você morreu. E, em poucos minutos... você fala.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "tilt",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.6,
+      "ate": 0.45
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 700,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 21
+       },
+       {
+        "traje": "campones",
+        "x": 1000,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 12,
+        "fundo": 0.2
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "fundo": "lugar",
+      "lugar": "ferrovia",
+      "hora": "noite",
+      "para": "sorriso",
+      "quando": 0.55
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "Seus homens te colocam numa carroça de bois. Você vai sentado, conversando, até a pensão onde mora, mais de um quilômetro dali. E sobe os degraus da varanda quase sozinho.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 400,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 7,
+        "fundo": 0.25
+       },
+       {
+        "traje": "campones",
+        "x": 820,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 21,
+        "fundo": 0.1
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 7
+       }
+      ]
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "Você se senta numa cadeira na varanda e espera o médico. Uns trinta minutos depois, chega o doutor Edward Williams. Você mostra a cabeça e diz, com calma: doutor, aqui tem trabalho suficiente para o senhor.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 41
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DR. EDWARD WILLIAMS",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.55,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "O médico não acredita na história da barra. Acha que você está confuso. Até que você se levanta e vomita, e o esforço empurra pedaços de cérebro para fora. Ele escreveu depois que dava para ver o seu cérebro pulsando pelo buraco no alto da cabeça.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 41
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.45,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal-esq",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "giro": 0.5
+      }
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "Enquanto isso, na pedreira, os seus homens encontram a barra. Ela está coberta de sangue e de algo gorduroso. Eles lavam o ferro num riacho. Um dia, ele vai voltar para as suas mãos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 600,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 12
+       },
+       {
+        "traje": "campones",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "assustado",
+        "seed": 21
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 24
   },
   {
    "texto": "",
@@ -255,49 +1016,370 @@
     "titulo": "Ele não passa desta noite"
    },
    "capitulo": "Ele não passa desta noite",
-   "id": 20
+   "id": 25
   },
   {
-   "texto": "Quem cuida de você é o médico John Harlow. Ele limpa a ferida, tira lascas de osso e fecha o que dá. Na cidade, um marceneiro já tira as suas medidas para o caixão.",
+   "texto": "Por volta das seis da tarde, chega o médico que vai mudar a sua vida: John Harlow, de vinte e nove anos. Ele raspa a sua cabeça, tira lascas de osso, empurra de volta os pedaços de crânio que ainda estão presos e fecha o que dá.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "hospital",
-     "hora": "noite"
-    }
-   },
-   "id": 21
-  },
-  {
-   "texto": "Nos dias seguintes, a ferida infecciona. Você delira, entra em coma. Harlow abre um abscesso embaixo do seu olho e drena o pus. E, contra tudo, você melhora.",
-   "animacao": {
-    "tipo": "ilustracao",
-    "nome": "coracao"
-   },
-   "id": 22
-  },
-  {
-   "texto": "Dez semanas depois, você volta para a casa dos seus pais, em New Hampshire. Perdeu a visão do olho esquerdo. O resto funciona: você anda, fala, lembra das pessoas, faz contas.",
-   "animacao": {
-    "tipo": "lista",
-    "itens": [
-     "Anda",
-     "Fala",
-     "Lembra das pessoas",
-     "Faz contas"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 40
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 40
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DR. JOHN HARLOW",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "29 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.5
+     }
     ]
    },
-   "id": 23
+   "id": 26
+  },
+  {
+   "texto": "Na cidade, ninguém acha que você sobrevive. Um marceneiro já tira as suas medidas para o caixão. Ele fica pronto, encostado num canto, esperando.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 700,
+        "pose": "falando",
+        "rosto": "preocupado",
+        "seed": 70
+       },
+       {
+        "traje": "puritana",
+        "x": 1000,
+        "pose": "ouvindo",
+        "rosto": "assustado",
+        "seed": 71
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "caixao",
+      "camera": "push",
+      "forca": 1.3
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "Nos dias seguintes, a ferida infecciona. Você delira. Pede as calças para sair de casa. Fala de negócios que não existem. Depois, entra em coma.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "forca": 1.5,
+      "para": "grito",
+      "quando": 0.3,
+      "ate": 0.45
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "tunel",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.25,
+       "seed": 7,
+       "sangue": true,
+       "suor": true
+      },
+      "expressao": "fechado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Harlow faz uma coisa ousada para a época: abre um abscesso embaixo do seu olho e drena o pus. E mantém a sua cabeça elevada, para a ferida escorrer. Contra tudo, você melhora.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 40
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "ate": 0.45
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Dez semanas depois, você volta para a casa dos seus pais, em New Hampshire. Perdeu a visão do olho esquerdo, e ficou com uma cicatriz funda na testa. O resto funciona: você anda, fala, lembra das pessoas, faz contas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "10 SEMANAS DEPOIS",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "Harlow publica o seu caso numa revista médica de Boston. E muitos médicos simplesmente não acreditam. Um homem com um buraco desses no cérebro, vivo? Só pode ser exagero de médico do interior.",
+   "animacao": {
+    "tipo": "documento",
+    "titulo": "Passage of an iron rod through the head",
+    "autor": "J. M. Harlow",
+    "ano": 1848,
+    "trecho": "The patient was thrown upon his back by the explosion, and gave a few convulsive motions of the extremities, but spoke in a few minutes."
+   },
+   "id": 31
+  },
+  {
+   "texto": "Então, no ano seguinte, você vai até Boston. Um professor da Universidade Harvard, Henry Bigelow, te examina pessoalmente, mede a barra, apalpa o crânio. E escreve: o caso não tem paralelo na história da cirurgia.",
+   "local": {
+    "texto": "Boston, Massachusetts",
+    "ano": 1849
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 760,
+        "pose": "apontando",
+        "rosto": "preocupado",
+        "seed": 42
+       },
+       {
+        "traje": "campones",
+        "x": 1160,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "costeleta",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.8,
+       "seed": 42,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "PROF. HENRY BIGELOW",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "“SEM PARALELO NA HISTÓRIA DA CIRURGIA”",
+      "sub": "Henry Bigelow, Harvard, 1850"
+     }
+    ]
+   },
+   "id": 32
   },
   {
    "texto": "Parece um milagre. Mas é aqui que a história fica estranha.",
-   "animacao": {
-    "tipo": "carimbo",
-    "texto": "MAS..."
-   },
    "lofi": "forte",
-   "id": 24
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "forca": 1.4,
+      "para": "serio",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 33
   },
   {
    "texto": "",
@@ -307,80 +1389,206 @@
     "titulo": "Gage não é mais Gage"
    },
    "capitulo": "Gage não é mais Gage",
-   "id": 25
+   "id": 34
   },
   {
    "texto": "Você tenta voltar para o seu posto de capataz. E a empresa não te aceita de volta.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "ferrovia",
-     "hora": "dia",
-     "figuras": [
-      {
-       "traje": "campones",
-       "x": 960,
-       "pose": "parado",
-       "rosto": "fechado",
-       "seed": 7
-      }
-     ]
-    }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "ferrovia",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "fechado",
+        "seed": 7
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.45
+     }
+    ]
    },
-   "id": 26
+   "id": 35
   },
   {
    "texto": "Os seus amigos dizem que você agora é impaciente, teimoso, solta palavrões o tempo todo. Faz mil planos e abandona todos. Que virou uma criança no corpo de um homem forte.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "vila-puritana",
-     "hora": "dourado",
-     "figuras": [
-      {
-       "traje": "campones",
-       "x": 640,
-       "pose": "falando",
-       "rosto": "preocupado",
-       "seed": 21
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 640,
+        "pose": "falando",
+        "rosto": "preocupado",
+        "seed": 21
+       },
+       {
+        "traje": "puritana",
+        "x": 900,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 33
+       },
+       {
+        "traje": "campones",
+        "x": 1360,
+        "pose": "apontando",
+        "rosto": "fechado",
+        "seed": 7
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "cheia",
+       "cabeloCor": "#7A5233",
+       "pele": "#E3B48E",
+       "idade": 0.4,
+       "seed": 21,
+       "chapeu": "boina"
       },
-      {
-       "traje": "puritana",
-       "x": 900,
-       "pose": "ouvindo",
-       "rosto": "preocupado",
-       "seed": 33
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
       },
-      {
-       "traje": "campones",
-       "x": 1360,
-       "pose": "apontando",
-       "rosto": "fechado",
-       "seed": 7
-      }
-     ]
-    }
+      "expressao": "raiva",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "forca": 1.4,
+      "para": "grito",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 27
+   "id": 36
   },
   {
-   "texto": "O doutor Harlow escreveu a frase que ficou famosa. Segundo os seus amigos, você não era mais o Gage.",
+   "texto": "Vinte anos depois, o doutor Harlow escreveu o retrato que ficou famoso. Instável. Sem respeito pelos outros. Impaciente com qualquer conselho que contrarie a sua vontade. Teimoso e, ao mesmo tempo, indeciso. E a frase final: segundo os seus amigos, você não era mais o Gage.",
    "animacao": {
-    "tipo": "citacao",
-    "texto": "Ele não era mais o Gage",
-    "autor": "John Harlow, 1868"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 40
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "20 ANOS DEPOIS",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ELE NÃO ERA MAIS O GAGE”",
+      "sub": "John Harlow, 1868"
+     }
+    ]
    },
-   "id": 28
+   "id": 37
   },
   {
    "texto": "A sua memória continuava ali. A sua inteligência também. O que a barra levou foi outra coisa: o freio.",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "O que a barra levou?"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca"
+     }
+    ]
    },
-   "id": 29
+   "id": 38
   },
   {
    "texto": "E é aqui que eu entro. A parte da frente do seu cérebro, atrás da testa, funciona como o freio de um carro. Ela segura o impulso, pensa no amanhã e pesa o que os outros vão sentir.",
@@ -395,173 +1603,975 @@
      "cor": "amarelo"
     }
    },
-   "id": 30
+   "id": 39
   },
   {
    "texto": "Sem esse freio, a vontade sai direto pela boca. Você continua sabendo o que é certo. Só não consegue mais esperar.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Córtex pré-frontal",
-    "frase": "O freio entre a vontade e a ação",
-    "rotulo": "O QUE A BARRA LEVOU"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "raiva",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.6
+     }
+    ]
    },
-   "id": 31
+   "id": 40
+  },
+  {
+   "texto": "Na época, uma pseudociência estava na moda: a frenologia. Ela dizia que o caráter de uma pessoa podia ser lido pelos calombos do crânio. E os frenólogos adoraram o seu caso.",
+   "animacao": {
+    "tipo": "documento",
+    "titulo": "Phrenological chart",
+    "autor": "Frenologia, século 19",
+    "ano": 1848,
+    "trecho": "Veneration. Benevolence. Firmness. Each faculty of the mind has its organ in the brain."
+   },
+   "id": 41
+  },
+  {
+   "texto": "Segundo eles, a barra tinha destruído o seu órgão da veneração e o da bondade. Por isso você teria ficado grosso. A explicação estava errada. Mas a pergunta era boa: será que cada parte do cérebro faz uma coisa diferente?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "pan-esq",
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro"
+     }
+    ]
+   },
+   "id": 42
   },
   {
    "texto": "",
    "animacao": {
     "tipo": "capitulo",
     "numero": 5,
-    "titulo": "Você e a sua barra"
+    "titulo": "O que inventaram sobre você"
    },
-   "capitulo": "Você e a sua barra",
-   "id": 32
+   "capitulo": "O que inventaram sobre você",
+   "id": 43
   },
   {
-   "texto": "Sem emprego, você faz o que dá. Por um tempo, conta a sua história em cidades da Nova Inglaterra, mostrando a cicatriz e a barra, que agora vai com você para todo lugar. Depois, trabalha num estábulo.",
+   "texto": "E aí começa a segunda tragédia da sua vida: a das histórias inventadas. Durante mais de cem anos, livros e aulas de psicologia disseram que você virou um bêbado, um mentiroso, um homem que batia na família, um vagabundo de circo.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "vila-puritana",
-     "hora": "dourado",
-     "figuras": [
-      {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 760,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 80
+       },
+       {
+        "traje": "estudante",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 81
+       },
+       {
+        "traje": "estudante",
+        "x": 1300,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 82
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.4,
+      "ate": 0.65
+     },
+     {
+      "tiro": "texto",
+      "texto": "BÊBADO · MENTIROSO · VIOLENTO · VAGABUNDO",
+      "sub": "o que os livros disseram"
+     }
+    ]
+   },
+   "id": 44
+  },
+  {
+   "texto": "O pesquisador australiano Malcolm Macmillan passou décadas atrás de documentos sobre você. E não encontrou nenhuma prova de nada disso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 60,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MALCOLM MACMILLAN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PSICÓLOGO · AUSTRÁLIA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.55
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 45
+  },
+  {
+   "texto": "Diz a lenda que você se exibiu no museu de curiosidades de P. T. Barnum, em Nova York, com a sua barra. Pode ser verdade. Mas ninguém achou um único documento que confirme.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "pessoa": "parada",
+      "ate": 0.5
+     },
+     {
+      "tiro": "medio",
+      "figura": {
        "traje": "campones",
-       "x": 960,
-       "pose": "falando",
+       "pose": "apontando",
        "rosto": "neutro",
        "seed": 7
-      }
-     ]
-    }
+      },
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "lado": "direita",
+      "luz": true
+     }
+    ]
    },
-   "id": 33
+   "id": 46
   },
   {
-   "texto": "Em mil oitocentos e cinquenta e dois, você faz algo que ninguém espera. Vai para o Chile, e passa sete anos dirigindo diligências de seis cavalos na estrada entre Valparaíso e Santiago.",
-   "local": {
-    "texto": "Valparaíso, Chile",
-    "ano": 1852
-   },
-   "broll": "horse carriage mountain road",
+   "texto": "Cada autor foi aumentando um pouco a história, porque uma tragédia completa vende mais. Esse é um aviso para quem estuda a mente: até um caso famoso pode virar fofoca científica.",
    "animacao": {
-    "tipo": "nenhuma"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "triste",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 34
-  },
-  {
-   "texto": "Pensa no que isso exige: acordar cedo, cuidar dos cavalos, decorar a estrada, ser educado com os passageiros. Muitos pesquisadores hoje acham que você reaprendeu parte do que perdeu. Que o cérebro, aos poucos, montou outro freio.",
-   "animacao": {
-    "tipo": "cena3d",
-    "nome": "neuronios",
-    "texto": "PLASTICIDADE"
-   },
-   "id": 35
-  },
-  {
-   "texto": "Mas a saúde não aguenta. Em mil oitocentos e cinquenta e nove, doente, você vai morar com a sua mãe, em San Francisco.",
-   "local": {
-    "texto": "San Francisco, Califórnia",
-    "ano": 1859
-   },
-   "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "vila-puritana",
-     "hora": "noite"
-    }
-   },
-   "id": 36
-  },
-  {
-   "texto": "Em maio de mil oitocentos e sessenta começam as convulsões. Uma atrás da outra. No dia vinte e um, você morre. Tem trinta e seis anos.",
-   "animacao": {
-    "tipo": "carimbo",
-    "texto": "21 DE MAIO DE 1860"
-   },
-   "lofi": "forte",
-   "id": 37
-  },
-  {
-   "texto": "Sete anos depois, o doutor Harlow pede à sua família uma coisa macabra: o seu crânio. O corpo é desenterrado, e o crânio e a barra vão parar nas mãos dele.",
-   "animacao": {
-    "tipo": "carimbo",
-    "texto": "DESENTERRADO"
-   },
-   "lofi": "forte",
-   "id": 38
-  },
-  {
-   "texto": "Hoje, os dois estão lado a lado num museu da Universidade Harvard. Qualquer pessoa pode ir lá e ver o buraco.",
-   "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "universidade",
-     "hora": "dia"
-    }
-   },
-   "id": 39
+   "id": 47
   },
   {
    "texto": "",
    "animacao": {
     "tipo": "capitulo",
     "numero": 6,
-    "titulo": "E a sua cabeça?"
+    "titulo": "Você e a sua barra"
    },
-   "capitulo": "E a sua cabeça?",
-   "id": 40
+   "capitulo": "Você e a sua barra",
+   "id": 48
   },
   {
-   "texto": "A sua história virou a mais famosa da neurociência. Ela ajudou a mostrar que o cérebro não é uma peça só. Cada parte tem um papel. E a personalidade mora em algum lugar.",
+   "texto": "O que se sabe com segurança é isto. Sem emprego, você trabalha um tempo num estábulo, em New Hampshire. Cuida de cavalos. E a barra vai com você para todo lugar.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "cerebro"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 7
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push"
+     }
+    ]
    },
-   "id": 41
+   "id": 49
   },
   {
-   "texto": "Em mil novecentos e noventa e quatro, a neurocientista Hanna Damásio usou o seu crânio para refazer no computador o caminho da barra. Ela atingiu justamente a área que nos ajuda a tomar decisões sobre outras pessoas.",
+   "texto": "Em mil oitocentos e cinquenta e dois, você faz algo que ninguém espera. Aceita um convite e vai para o Chile, ajudar a montar uma linha de diligências. E passa uns sete anos dirigindo carruagens de seis cavalos na estrada entre Valparaíso e Santiago. São mais de cento e cinquenta quilômetros, por montanhas, em um dia.",
+   "local": {
+    "texto": "Valparaíso, Chile",
+    "ano": 1852
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "CHILE",
+      "sub": "1852",
+      "ate": 0.15
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 50
+  },
+  {
+   "texto": "Pensa no que isso exige: acordar de madrugada, preparar os cavalos, decorar cada curva, cobrar passagem e ser educado com os passageiros. Não parece o homem sem freio que os livros descreveram.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 900,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 7
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "ouvindo",
+        "rosto": "feliz",
+        "seed": 90
+       }
+      ],
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 51
+  },
+  {
+   "texto": "Por isso, muitos pesquisadores hoje acham que você se recuperou em boa parte. Que a rotina organizada do trabalho te ajudou a reaprender o controle. Que o cérebro, aos poucos, montou outro freio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "PLASTICIDADE",
+      "ate": 0.6
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "OUTRO FREIO"
+      }
+     }
+    ]
+   },
+   "id": 52
+  },
+  {
+   "texto": "E existe uma prova surpreendente. Em dois mil e nove, um casal de colecionadores percebeu que um retrato antigo que eles tinham não mostrava um baleeiro segurando um arpão. Era você. Um homem bem vestido, com um olho fechado, segurando a sua barra.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "preto",
+      "texto": "2009",
+      "ate": 0.15
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "determinado",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "forca": 1.3,
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "O RETRATO · c. 1850",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "fixa"
+     }
+    ]
+   },
+   "id": 53
+  },
+  {
+   "texto": "No retrato, você não parece um homem destruído. Parece orgulhoso. Firme. Como alguém que sobreviveu e sabe disso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "forca": 0.8,
+      "para": "sorriso",
+      "quando": 0.55
+     }
+    ]
+   },
+   "id": 54
+  },
+  {
+   "texto": "Mas a saúde não aguenta. Em mil oitocentos e cinquenta e nove, doente, você vai morar com a sua mãe e a sua irmã, em San Francisco. Trabalha um pouco numa fazenda.",
+   "local": {
+    "texto": "San Francisco, Califórnia",
+    "ano": 1859
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 760,
+        "pose": "ouvindo",
+        "rosto": "preocupado",
+        "seed": 50
+       },
+       {
+        "traje": "campones",
+        "x": 1100,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 7
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 50
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 55
+  },
+  {
+   "texto": "Em fevereiro de mil oitocentos e sessenta começam as convulsões. Primeiro, de vez em quando. Depois, uma atrás da outra. No dia vinte e um de maio, você morre. Tem trinta e seis anos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.7,
+       "seed": 7,
+       "tapaOlho": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "forca": 1.6,
+      "para": "dor",
+      "quando": 0.3,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 50
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "preto",
+      "texto": "21 DE MAIO DE 1860"
+     }
+    ]
+   },
+   "id": 56
+  },
+  {
+   "texto": "Hoje se acredita que as convulsões vieram da cicatriz deixada pela barra no seu cérebro. O ferro levou doze anos para terminar o que começou.",
    "animacao": {
     "tipo": "sobmedida",
     "nome": "cabeca/regiao",
     "props": {
-     "regiao": "frontal",
-     "quando": 0.4,
-     "rotulo": "DECISÕES SOCIAIS",
-     "cor": "ciano"
+     "regiao": "frontal-esq",
+     "quando": 0.3,
+     "rotulo": "A CICATRIZ"
     }
    },
-   "id": 42
+   "id": 57
   },
   {
-   "texto": "Hoje se sabe que pessoas com lesão nessa área podem ir bem em testes de inteligência e, mesmo assim, destruir a própria vida com decisões ruins.",
+   "texto": "Sete anos depois, o doutor Harlow descobre que você morreu e escreve para a sua família. Ele pede uma coisa macabra: o seu crânio. O corpo é desenterrado. E o crânio e a barra vão parar nas mãos dele.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Inteligência não basta",
-    "frase": "Sem freio, a vida desanda",
-    "rotulo": "O QUE SE SABE HOJE"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 40
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 800,
+        "pose": "andando",
+        "rosto": "fechado",
+        "seed": 70
+       },
+       {
+        "traje": "campones",
+        "x": 1100,
+        "pose": "andando",
+        "rosto": "fechado",
+        "seed": 71
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "flash": true
+     }
+    ]
    },
-   "id": 43
+   "id": 58
+  },
+  {
+   "texto": "Hoje, os dois estão lado a lado num museu da Universidade Harvard, em Boston. Na barra, ainda dá para ler a inscrição gravada contando o acidente. E qualquer pessoa pode ir lá e ver o buraco no seu crânio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "pan-dir",
+      "ate": 0.7
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 59
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 7,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 60
+  },
+  {
+   "texto": "A sua história virou a mais famosa da neurociência. Ela ajudou a mostrar que o cérebro não é uma peça só. Cada parte tem um papel. E a personalidade mora em algum lugar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "ciano"
+      }
+     }
+    ]
+   },
+   "id": 61
+  },
+  {
+   "texto": "Em mil novecentos e noventa e quatro, a neurocientista Hanna Damásio usou fotos e medidas do seu crânio para refazer no computador o caminho da barra. Ela atingiu justamente a área que nos ajuda a tomar decisões sobre outras pessoas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 61
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "HANNA DAMÁSIO",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · 1994",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "objeto": "barra",
+       "quando": 0.25,
+       "rotulo": "DECISÕES SOCIAIS",
+       "cor": "ciano",
+       "fase": "barra"
+      }
+     }
+    ]
+   },
+   "id": 62
+  },
+  {
+   "texto": "Em dois mil e doze, outro grupo foi mais longe e mapeou os fios que a barra cortou. A estimativa: ela destruiu cerca de onze por cento das fibras de ligação do seu cérebro, os cabos que conectam a frente com o resto.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "11% DAS LIGAÇÕES"
+     }
+    ]
+   },
+   "id": 63
+  },
+  {
+   "texto": "E existe um caso moderno parecido com o seu. O marido de Hanna, o neurologista António Damásio, atendeu um homem que ele chamou de Elliot. Elliot teve um tumor removido da mesma região. Depois da cirurgia, passava em todos os testes de inteligência.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 760,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 63
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 62
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 62
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "“ELLIOT”",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 64
+  },
+  {
+   "texto": "Mas Elliot não conseguia mais decidir. Podia passar meia hora pesando prós e contras só para escolher o dia de uma consulta. Perdeu o emprego, o casamento e as economias com decisões ruins.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 62
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 65
+  },
+  {
+   "texto": "A conclusão de Damásio virou uma ideia famosa: a emoção não atrapalha a razão. Ela é o que faz a razão funcionar. Sem sentir, você não consegue escolher.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "A EMOÇÃO FAZ A RAZÃO FUNCIONAR",
+      "sub": "António Damásio, O Erro de Descartes",
+      "ate": 0.6
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca"
+     }
+    ]
+   },
+   "id": 66
   },
   {
    "texto": "Então, da próxima vez que você engolir uma resposta atravessada, ou esperar em vez de explodir, lembra: é essa parte da sua cabeça trabalhando. A parte que uma barra de ferro tirou de Phineas Gage.",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "Seu freio está funcionando?"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "lateral",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#E3B48E",
+       "idade": 0.45,
+       "seed": 7,
+       "tapaOlho": true,
+       "sangue": false
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.6,
+      "ate": 0.6
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "pull"
+     }
+    ]
    },
-   "id": 44
+   "id": 67
   },
   {
-   "texto": "No próximo episódio: e se você fosse Nikola Tesla, e visse máquinas inteiras funcionando dentro da sua cabeça? Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "texto": "E me conta nos comentários: você decide mais com a razão ou com o instinto?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Você decide mais com...",
+    "a": "A razão",
+    "b": "O instinto"
+   },
+   "id": 68
+  },
+  {
+   "texto": "No próximo episódio: e se você fosse Nikola Tesla, e visse máquinas inteiras funcionando dentro da sua cabeça? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
    "animacao": {
     "tipo": "encerramento"
    },
    "capitulo": "Próximo episódio",
-   "id": 45
+   "id": 69
   }
  ]
 }

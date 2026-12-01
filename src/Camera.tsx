@@ -20,7 +20,7 @@ const SOBREPOE = new Set<TipoTransicao>(["fusao", "zoom", "deslize", "luz"]);
 export const FUSAO = { longo: 15, short: 12 }; // frames da fusão (0,5 s / 0,4 s)
 export const PRETO = 12; // frames de cada metade do fade para o preto
 
-const SEMPRE_PARADA = new Set(["vinheta", "fim"]);
+const SEMPRE_PARADA = new Set(["vinheta", "fim", "cinema"]); // cinema: a câmera é dos planos
 const SEMPRE_PUSH = new Set(["documento", "capitulo", "carimbo"]);
 
 export const cameraDaCena = (c: Cena): TipoCamera => {

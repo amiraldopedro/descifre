@@ -3,6 +3,7 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { Cena3D } from "./3d/cenas3d";
 import { TamanhoPalco } from "./3d/kit";
 import { SOB_MEDIDA } from "./sob-medida";
+import { Cinema } from "./cinema/Cinema";
 import { Cena, COR, FONTE_TEXTO } from "./tema";
 
 /** Desenha cenas 3D padrão e cenas sob medida (história do vídeo), em tela cheia. */
@@ -10,6 +11,7 @@ export const CamadaEspecial: React.FC<{ cena: Cena; falando: boolean }> = ({ cen
   const { width, height } = useVideoConfig();
   const vertical = height > width;
   const a = cena.animacao;
+  if (a.tipo === "cinema") return <Cinema planos={a.planos} grade={a.grade} fala={cena.fala} dur={cena.duracao} falando={falando} seed={cena.id} />;
   if (a.tipo === "cena3d") return <Cena3D nome={a.nome} texto={a.texto} dur={cena.duracao} vertical={vertical} />;
   if (a.tipo === "sobmedida") {
     const mod = SOB_MEDIDA[a.nome];
@@ -47,7 +49,7 @@ const Telinha: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   );
 };
 
-export const ehEspecial = (c: Cena) => c.animacao.tipo === "cena3d" || c.animacao.tipo === "sobmedida";
+export const ehEspecial = (c: Cena) => c.animacao.tipo === "cena3d" || c.animacao.tipo === "sobmedida" || c.animacao.tipo === "cinema";
 
 const Faltando: React.FC<{ nome: string }> = ({ nome }) => {
   const f = useCurrentFrame();

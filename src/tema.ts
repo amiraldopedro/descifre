@@ -36,6 +36,7 @@ export type Animacao =
   | { tipo: "tweet"; curtidas?: number; reposts?: number; reacao?: "surpreso" | "apontar" | "pensar" | "comemorar" | "explicar"; titulo?: string } // só Shorts: post do @descifre que se escreve com a fala
   | { tipo: "cena3d"; nome: string; texto?: string } // cena 3D padrão (src/3d/cenas3d.tsx)
   | { tipo: "sobmedida"; nome: string; props?: Record<string, any> } // cena da história deste vídeo (src/sob-medida/ID/)
+  | { tipo: "cinema"; planos: any[]; grade?: string } // sequência de planos de cinema (src/cinema/Cinema.tsx)
   // linguagem de "documentário animado" (src/Documentario.tsx)
   | { tipo: "local"; texto: string; ano?: string | number } // etiqueta "LUGAR · ANO" no canto
   | { tipo: "documento"; titulo: string; autor: string; ano: string | number; revista?: string; trecho: string; destaque: string; nota?: string; p0?: number; p1?: number }

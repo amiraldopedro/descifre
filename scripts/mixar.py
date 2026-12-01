@@ -9,12 +9,12 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-VOL = {"short": {"musica": 0.45, "sfx": 0.7}, "longo": {"musica": 0.35, "sfx": 0.32}}
+VOL = {"short": {"musica": 0.45, "sfx": 0.7}, "longo": {"musica": 0.35, "sfx": 0.32}, "cinema": {"musica": 0.5, "sfx": 0.45}}
 
 
 def main(vid, mudo, saida):
     m = json.loads((RAIZ / "public" / "build" / vid / "manifest.json").read_text())
-    v = VOL["short" if m.get("formato") == "short" else "longo"]
+    v = VOL["short" if m.get("formato") == "short" else ("cinema" if m.get("ritmo") == "cinema" else "longo")]
     ent = ["-i", mudo, "-i", str(RAIZ / "public" / m["narracao"])]
     filtros = ["[1:a]aformat=channel_layouts=stereo,asplit=2[v1][v2]"]
     mix = ["[v1]"]

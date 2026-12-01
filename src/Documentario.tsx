@@ -325,7 +325,7 @@ export const Fim: React.FC<{ texto?: string; thumb?: string | { linha1: string; 
 /* ------------------------------------------------------- camada (switch) */
 
 /** Tipos que desenham o próprio fundo (tela cheia). */
-export const DOC_TELA_CHEIA = new Set(["documento", "capitulo", "fim", "vinheta"]);
+export const DOC_TELA_CHEIA = new Set(["documento", "capitulo", "fim", "vinheta", "cinema"]);
 
 export const CamadaDocumentario: React.FC<{ cena: Cena; falando: boolean }> = ({ cena, falando }) => {
   const a = cena.animacao;
