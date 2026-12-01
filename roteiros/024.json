@@ -1,0 +1,1449 @@
+{
+ "id": "024",
+ "titulo": "E se você sentisse a dor dos outros?",
+ "trilha": "drama1",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você está num ponto de ônibus. Um homem do outro lado da rua leva um tapa no rosto.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 600,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 1301
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 1310,
+        "fundo": 0.3
+       },
+       {
+        "traje": "comum",
+        "x": 1380,
+        "pose": "apontando",
+        "rosto": "fechado",
+        "seed": 1311,
+        "fundo": 0.3
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "E a sua bochecha arde. Você leva a mão ao rosto. Não tem nada. Mas arde.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "objeto": "raios",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "fase": "raios"
+      }
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Toda vez que alguém é tocado na sua frente, você sente no seu corpo. Um abraço. Um tapa. Uma agulha entrando num braço que não é o seu. Você sente tudo. De todo mundo. O tempo todo.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real das pessoas que sentem a dor dos outros no próprio corpo. E do que elas revelam sobre uma coisa que você faz todo dia sem perceber: colocar-se no lugar de alguém.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ SENTISSE",
+      "sub": "A DOR DOS OUTROS?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O médico que sente os pacientes"
+   },
+   "capitulo": "O médico que sente os pacientes",
+   "id": 6
+  },
+  {
+   "texto": "Você se chama Joel Salinas. É neurologista em Boston. Formado em Harvard. E tem um segredo que levou anos para contar aos colegas: quando examina um paciente, você sente o que ele sente.",
+   "local": {
+    "texto": "Boston",
+    "ano": 2017
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 900,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 1301
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 1306
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DR. JOEL SALINAS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · HARVARD",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Quando um paciente tem uma convulsão, o seu corpo treme por dentro. Quando alguém leva uma agulha no braço, você sente a picada no seu. Quando um homem morreu na sua frente, no pronto-socorro, você sentiu a vida indo embora do seu próprio corpo. E precisou sair da sala para lembrar que estava vivo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.35,
+       "seed": 1306
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "dor",
+      "quando": 0.3,
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 1301
+       }
+      ],
+      "ate": 0.8
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Desde criança você é assim. Achava que todo mundo fosse. Quando o seu irmão caía, você chorava de dor. Quando um colega era abraçado, você sentia o abraço. Só aos vinte e tantos anos, na faculdade de medicina, descobriu que isso tinha nome.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 800,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 1312,
+        "escala": 0.7
+       },
+       {
+        "traje": "estudante",
+        "x": 1050,
+        "pose": "sentado",
+        "rosto": "grito",
+        "seed": 1313,
+        "escala": 0.7
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 1301,
+       "oculos": false
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Sinestesia de toque espelhado. Sinestesia é quando um sentido dispara outro: gente que vê cores ao ouvir música, ou sente gosto ao ler palavras. No seu caso, ver um toque dispara o toque. O espelho do seu cérebro está com o volume no máximo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "SINESTESIA DE TOQUE ESPELHADO",
+      "sub": "ver um toque = sentir o toque",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "O ESPELHO NO MÁXIMO"
+      }
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "Os neurônios-espelho"
+   },
+   "capitulo": "Os neurônios-espelho",
+   "id": 11
+  },
+  {
+   "texto": "Para entender você, precisamos voltar a mil novecentos e noventa e dois, numa universidade na Itália. Pesquisadores liderados por Giacomo Rizzolatti estudam o cérebro de macacos, com eletrodos que captam um neurônio de cada vez.",
+   "local": {
+    "texto": "Parma, Itália",
+    "ano": 1992
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 1305
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "GIACOMO RIZZOLATTI",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · PARMA",
+        "x": 8,
+        "y": 46
+       }
+      ]
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "Eles registram um neurônio que dispara quando o macaco pega um amendoim. Rotina. Então, num intervalo, um pesquisador pega um amendoim na frente do macaco. E o neurônio do macaco dispara. O macaco não se mexeu. Só viu. E o cérebro dele agiu como se tivesse feito.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1305
+       },
+       {
+        "traje": "jaleco",
+        "x": 1200,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 1314
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 1305
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "surpresa",
+      "quando": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "O NEURÔNIO DISPAROU"
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "Eles chamaram de neurônios-espelho. Células que tratam o que você vê o outro fazer como se fosse você fazendo. A descoberta explodiu: seria essa a base da imitação, do aprendizado, da linguagem, da empatia? Alguns exageraram. Mas uma coisa ficou: o seu cérebro simula os outros o tempo todo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "NEURÔNIOS-ESPELHO",
+      "sub": "ver = fazer, por dentro",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 1305
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "Deixa eu explicar. Quando você vê alguém ser tocado no braço, a região do seu cérebro que cuida do tato no braço acende um pouco. Em você, pouco: o suficiente para entender, não para sentir. Existe um freio que diz: isso é no outro, não em mim. Nos sinestetas de toque espelhado, esse freio é fraco. A simulação vira sensação.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.2,
+     "rotulo": "O FREIO ENTRE EU E O OUTRO",
+     "cor": "amarelo"
+    }
+   },
+   "id": 15
+  },
+  {
+   "texto": "Os cientistas testaram isso de um jeito simples. Botaram sinestetas numa cadeira e tocaram de leve o rosto deles, enquanto um vídeo mostrava outra pessoa sendo tocada na bochecha oposta. Pergunta: de que lado você foi tocado? Os sinestetas erravam. Confundiam o toque real com o toque que só viram. O cérebro deles não sabia dizer qual dos dois era o seu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 850,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1302
+       },
+       {
+        "traje": "jaleco",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1304
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 1302
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "DE QUE LADO VOCÊ FOI TOCADO?",
+      "sub": "o toque visto confunde o toque real"
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Eu sei o que você está pensando: isso não é só impressão? Não. Nas imagens do cérebro, a área de tato acende no lugar certo, do lado certo, com a força de um toque de verdade. Para o cérebro, foi tocado. A pele que não.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "rotulo": "ACENDE COMO UM TOQUE REAL",
+     "cor": "vermelho"
+    }
+   },
+   "id": 17
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "Um em cada cinquenta"
+   },
+   "capitulo": "Um em cada cinquenta",
+   "id": 18
+  },
+  {
+   "texto": "Em dois mil e cinco, em Londres, a neurocientista Sarah-Jayne Blakemore descreve o primeiro caso numa revista científica: uma mulher que sentia no próprio corpo qualquer toque que via em outra pessoa. Na ressonância, as áreas de tato dela acendiam ao ver um toque, bem mais do que nas outras pessoas.",
+   "local": {
+    "texto": "Londres",
+    "ano": 2005
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1303
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "SARAH-JAYNE BLAKEMORE",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · UCL",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1302
+       },
+       {
+        "traje": "jaleco",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1303
+       }
+      ]
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "Dois anos depois, outro grupo testa centenas de voluntários e descobre que não é tão raro: cerca de uma pessoa em cada sessenta tem algum grau disso. A maioria nunca contou a ninguém. Porque, como você, achava que era normal.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 1304
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JAMIE WARD",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PSICÓLOGO · SUSSEX",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "1 EM CADA 60",
+      "sub": "e a maioria nunca contou"
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "Nos testes, os sinestetas também são melhores em reconhecer emoções nos rostos. E pontuam mais alto em escalas de empatia emocional. Sentem mais. O que não quer dizer que entendam mais, ou que ajudem mais. Sentir e agir são coisas diferentes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 1302
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "SENTIR NÃO É AGIR"
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Viver com o espelho ligado"
+   },
+   "capitulo": "Viver com o espelho ligado",
+   "id": 22
+  },
+  {
+   "texto": "Como é a sua vida, Joel? Você evita filmes de violência. Sai da sala quando alguém faz uma tatuagem na televisão. Em restaurantes, senta de costas para a porta, para não ver gente se cumprimentando, porque cada abraço te toca.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 600,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1301
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "dancando",
+        "rosto": "feliz",
+        "seed": 1315
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1300,
+        "pose": "dancando",
+        "rosto": "feliz",
+        "seed": 1316
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "Mas você não chama de maldição. Você escreveu um livro dizendo o contrário: que isso te fez médico. Que você sabe onde dói antes de o paciente apontar. Que nunca consegue tratar alguém como um caso, porque o caso está no seu corpo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ISSO ME FEZ MÉDICO”",
+      "sub": "Joel Salinas, Mirror Touch"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Outros sinestetas contam o custo. Uma mulher que não consegue ir a hospitais visitar parentes. Um homem que desmaiou vendo um acidente de bicicleta. Uma professora que sente cada empurrão do recreio. Para eles, uma sala cheia de gente é uma sala cheia de sensações que não pediram.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "multidao": {
+       "n": 10,
+       "traje": "estudante",
+       "pose": "dancando",
+       "rosto": "riso"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.5,
+       "seed": 1307
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "E existe uma versão da condição que aparece depois de uma amputação. Pessoas que perderam um braço e, ao ver alguém ser tocado no braço, sentem o toque no braço fantasma. O cérebro, sem receber nada do membro que não existe mais, passa a aceitar o que vem pelos olhos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.35,
+       "seed": 1306
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "O TOQUE NO BRAÇO FANTASMA"
+      }
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "Tem uma história que Joel conta e que resume tudo. Um dia, no hospital, uma paciente idosa chorava de dor num canto da enfermaria. Ninguém sabia por quê: os exames estavam limpos. Joel entrou, olhou para ela e sentiu uma pontada na própria lateral do corpo. Ele apontou para o lugar e perguntou: é aqui? Ela parou de chorar. Era ali.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 760,
+        "pose": "sentado",
+        "rosto": "dor",
+        "seed": 1307
+       },
+       {
+        "traje": "medico",
+        "x": 1150,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 1301
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.5,
+       "seed": 1307
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "Não é mágica. Era uma fratura pequena que o raio X não tinha pegado. O corpo dela mostrava a dor de um jeito que os olhos de um médico comum não liam, mas que o espelho de Joel leu antes da cabeça dele. Sentir, no caso dele, é uma forma de enxergar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "SENTIR É ENXERGAR"
+      }
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Mas o preço vem junto. Depois de um plantão, Joel chega em casa com o corpo cheio de dores que não são dele. Precisa de silêncio. De uma sala vazia. De ninguém tocando ninguém. Ele chama isso de descarregar. Como quem tira um casaco molhado feito de outras pessoas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "casa",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "cansado",
+        "seed": 1301
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O espelho que todo mundo tem"
+   },
+   "capitulo": "O espelho que todo mundo tem",
+   "id": 30
+  },
+  {
+   "texto": "Agora o seu. Você não sente o tapa do outro na sua bochecha. Mas pensa no que acontece quando você vê alguém bater o dedinho do pé na quina da mesa. Você faz careta. Encolhe o pé. Diz ai. Ninguém te tocou. O espelho disparou. Só não passou do freio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 1302
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "O SEU ESPELHO"
+      }
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "É por isso que você boceja quando alguém boceja. Que ri quando ouve risada. Que sente nojo vendo alguém comer algo nojento. Que fica tenso num filme de terror, mesmo sabendo que é filme. Você passa o dia inteiro, em miniatura, vivendo o corpo dos outros.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "rindo",
+       "rosto": "riso",
+       "contagio": true,
+       "entra": 0.1
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "multidao"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "E essa é a base da empatia: não entender a dor do outro, mas simulá-la, um pouquinho, em você. Quem tem o espelho muito fraco acha difícil se importar. Quem tem o espelho muito forte, como Joel, não consegue parar. O resto de nós vive no meio, ajustando o volume sem saber que existe um botão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 1302
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "E dá para mexer nesse botão. Em dois mil e quinze, pesquisadores mostraram que, com uma ilusão simples, qualquer pessoa pode ter um gosto de como é ser sinesteta. Você olha o rosto de um estranho num espelho enquanto os dois são tocados ao mesmo tempo, no mesmo ritmo. Em poucos minutos, o seu cérebro começa a tratar aquele rosto como seu. E o toque nele, como toque em você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 820,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1316
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1317
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 1302
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "A ILUSÃO DO ROSTO",
+      "sub": "o eu e o outro se misturam em minutos"
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "Depois dessa ilusão, as pessoas julgam o estranho mais parecido com elas. Confiam mais. Dividem mais. O freio entre eu e o outro afrouxou, e a empatia subiu junto. Isso diz uma coisa poderosa sobre você: a fronteira do seu corpo não é fixa. Ela é negociada pelo cérebro o tempo todo. E quem você considera dos seus começa aí, na pele.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "multidao",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 1304
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 36
+  },
+  {
+   "texto": "Neste mês, você viveu quinze cabeças. Uma barra de ferro. Um pote com um cérebro roubado. Um homem sem memória. Uma família que não dorme. Uma mão com vontade própria. E agora, um médico que sente os pacientes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "barra",
+      "camera": "push",
+      "ate": 0.2
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.6
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "push",
+      "ate": 0.8
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "Todas essas histórias dizem a mesma coisa, de jeitos diferentes: você não é uma coisa só. Você é um acordo entre dezenas de partes, cada uma com a sua função, o seu freio, o seu jeito de falhar. E quando uma delas quebra, o que sobra ainda é alguém. Diferente. Mas alguém.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "UM ACORDO ENTRE PARTES"
+      }
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "Faz um último teste. Pensa em alguém que você ama levando uma topada. Sentiu? Esse é o seu espelho. Cuida dele.",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Sentiu a topada?",
+    "a": "Senti, encolhi o pé",
+    "b": "Nada"
+   },
+   "id": 39
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 40
+  },
+  {
+   "texto": "Me conta nos comentários qual história desse mês mais mexeu com você. E, se você chegou até aqui, obrigado por viver essas cabeças comigo. A série continua. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Até a próxima",
+   "id": 41
+  }
+ ]
+}
