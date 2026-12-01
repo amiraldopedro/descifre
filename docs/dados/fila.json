@@ -97,6 +97,38 @@
    "agendado_para": "2026-12-22T16:00:00Z"
   },
   {
+   "id": "s105",
+   "criado": "2026-12-01T08:04:35+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:43+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Você Está Vendo o Seu Nariz Agora #shorts",
+   "descricao": "Supressão de estímulo constante e preenchimento perceptivo.\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "nariz",
+    "visão",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Nariz na visão",
+   "duracao_s": 19,
+   "run": "46601033913",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601033913",
+   "status": "agendado",
+   "youtube_id": "XQF1vitDBpE",
+   "agendado_para": "2026-12-22T11:00:00Z"
+  },
+  {
    "id": "s110",
    "criado": "2026-12-01T08:04:29+00:00",
    "notas": [],
@@ -4884,5 +4916,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:54+00:00"
+ "atualizado": "2026-12-01T08:04:58+00:00"
 }
