@@ -217,10 +217,15 @@
    "id": "s50",
    "criado": "2026-11-24T13:49:02+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T04:56:22+00:00",
+     "status": "rascunho"
+    }
+   ],
    "tipo": "short",
    "titulo": "Daqui a 10 Anos Você Vai Ser Outra Pessoa (e Não Acredita) #shorts",
-   "descricao": "Ilusão do fim da história (Quoidbach, Gilbert e Wilson, Science, 2013): mais de 19 mil pessoas subestimaram o quanto ainda mudariam de gostos, valores e personalidade nos 10 anos seguintes, em todas as idades.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Ilusão do fim da história (Quoidbach, Gilbert e Wilson, Science, 2013): mais de 19 mil pessoas subestimaram o quanto ainda mudariam de gostos, valores e personalidade nos 10 anos seguintes, em todas as idades.\n\nVídeo completo: https://youtu.be/qY0j5kTWY48\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "ilusão do fim da história",
     "mudança",
@@ -233,9 +238,10 @@
    "thumb_texto": {},
    "tema": "Fim da história",
    "duracao_s": 21,
-   "run": "45406765282",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/45406765282",
-   "status": "renderizado"
+   "run": "46578955391",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578955391",
+   "status": "rascunho",
+   "youtube_id": "RYw3im8XpDU"
   },
   {
    "id": "p06",
@@ -2480,5 +2486,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-11-30T22:30:09+00:00"
+ "atualizado": "2026-12-01T04:56:23+00:00"
 }
