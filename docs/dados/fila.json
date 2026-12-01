@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s83",
+   "criado": "2026-12-01T08:02:19+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:02:28+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Pensa num Número de 1 a 10 (Vou Adivinhar) #shorts",
+   "descricao": "Viés de escolha 'aleatória' (Kubovy & Psotka, 1976).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "teste",
+    "número de 1 a 10",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Número de 1 a 10",
+   "duracao_s": 25,
+   "run": "46600842118",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600842118",
+   "status": "agendado",
+   "youtube_id": "wf37zDQ_BIE",
+   "agendado_para": "2026-12-14T22:30:00Z"
+  },
+  {
    "id": "s80",
    "criado": "2026-12-01T08:01:18+00:00",
    "notas": [],
@@ -3894,5 +3926,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:01:25+00:00"
+ "atualizado": "2026-12-01T08:02:28+00:00"
 }
