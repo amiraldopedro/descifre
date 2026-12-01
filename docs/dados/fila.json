@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s69",
+   "criado": "2026-12-01T08:00:04+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:00:14+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Não Faz Cócegas em Si Mesmo #shorts",
+   "descricao": "Previsão cerebelar cancela a sensação autoproduzida (Blakemore et al., 1998).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "cócegas",
+    "cerebelo",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Cócegas",
+   "duracao_s": 20,
+   "run": "46600728226",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600728226",
+   "status": "agendado",
+   "youtube_id": "9eRKY323r6I",
+   "agendado_para": "2026-12-10T11:00:00Z"
+  },
+  {
    "id": "s74",
    "criado": "2026-12-01T07:59:51+00:00",
    "notas": [],
@@ -3798,5 +3830,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:59:56+00:00"
+ "atualizado": "2026-12-01T08:00:14+00:00"
 }
