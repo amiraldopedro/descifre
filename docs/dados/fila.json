@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s54",
+   "criado": "2026-12-01T05:49:48+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:49:53+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Cirurgia Pelo Olho Que Ganhou o Prêmio Nobel #shorts",
+   "descricao": "Lobotomia transorbital de Walter Freeman (a partir de 1946); leucotomia de Egas Moniz, Nobel de 1949. Cerca de 40 mil lobotomias nos EUA (El-Hai, 2005; Dully, 2007).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Unseen Horrors\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "lobotomia",
+    "Walter Freeman",
+    "Egas Moniz",
+    "Nobel",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Lobotomia pelo olho",
+   "duracao_s": 34,
+   "run": "46584934723",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584934723",
+   "status": "rascunho",
+   "youtube_id": "Fzzmnr28YmQ"
+  },
+  {
    "id": "s57",
    "criado": "2026-12-01T05:49:44+00:00",
    "notas": [],
@@ -2676,5 +2707,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:49:49+00:00"
+ "atualizado": "2026-12-01T05:49:53+00:00"
 }
