@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s80",
+   "criado": "2026-12-01T08:01:18+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:01:24+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Chora em Filme e Não na Vida Real #shorts",
+   "descricao": "Lágrimas emocionais (Frey, 1985); distanciamento e catarse.\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "chorar em filme",
+    "emoção",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Chora em filme",
+   "duracao_s": 21,
+   "run": "46600816769",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600816769",
+   "status": "agendado",
+   "youtube_id": "Ri4JH6s3WaQ",
+   "agendado_para": "2026-12-13T22:30:00Z"
+  },
+  {
    "id": "s78",
    "criado": "2026-12-01T08:01:17+00:00",
    "notas": [],
@@ -3862,5 +3894,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:01:23+00:00"
+ "atualizado": "2026-12-01T08:01:25+00:00"
 }
