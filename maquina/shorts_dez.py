@@ -137,7 +137,7 @@ CALLS = [
    S("A história completa do cérebro roubado está no documentário do canal.", CTA("O CÉREBRO ROUBADO")),
   ], "Roubaram o Cérebro de Einstein #shorts", "Thomas Harvey remove o cérebro de Einstein em 1955 sem autorização prévia (Paterniti, Driving Mr. Albert, 2000; Diamond et al., 1985).", ["einstein", "cérebro de einstein", "história real", "neurociência"]),
  ("014", "Einstein: a genialidade pesa?", "misterio", [
-   S("O cérebro de Einstein pesava um quilo e duzentos e trinta gramas. Menos que a média.", TW(61200, 4800, "pensativo")),
+   S("O cérebro de Einstein pesava um quilo e duzentos e trinta gramas. Menos que a média.", TW(61200, 4800, "pensar")),
    S("Então o que fazia dele um gênio? Talvez a forma. Talvez as conexões. Talvez nada que dê para ver num pote. O documentário do canal mostra o que acharam.", CTA("PESA MENOS QUE O SEU")),
   ], "O Cérebro de Einstein Era Menor Que a Média #shorts", "Massa de 1.230 g (Witelson et al., Lancet, 1999); diferenças no lobo parietal.", ["einstein", "cérebro", "gênio", "curiosidades"]),
 
@@ -188,7 +188,7 @@ CALLS = [
    S("Documentário completo no canal. E se a sua memória durasse sete segundos?", CTA("7 SEGUNDOS")),
   ], "O Homem Com Memória de 7 Segundos #shorts", "Clive Wearing, encefalite por herpes (1985); Wearing, Forever Today (2005); Sacks, Musicophilia (2007).", ["clive wearing", "memória", "amnésia", "caso real"]),
  ("018", "Clive: o diário", "tenso", [
-   S("Ele escreve no diário: 8h31, acordei pela primeira vez. Depois risca. 8h34, agora sim, acordei de verdade. Risca. 8h40, agora, finalmente. São milhares de páginas assim.", TW(132000, 15400, "triste", "CASO REAL")),
+   S("Ele escreve no diário: 8h31, acordei pela primeira vez. Depois risca. 8h34, agora sim, acordei de verdade. Risca. 8h40, agora, finalmente. São milhares de páginas assim.", TW(132000, 15400, "cruzar", "CASO REAL")),
    S("A vida de Clive Wearing está no documentário do canal. Vê antes de esquecer.", CTA("MILHARES DE PÁGINAS")),
   ], "O Diário Mais Triste do Mundo #shorts", "Diário de Clive Wearing descrito em Wearing, Forever Today (2005).", ["clive wearing", "diário", "amnésia", "história real"]),
 
@@ -227,7 +227,7 @@ CALLS = [
    S("E se você achasse que trocaram a sua família? Documentário no canal.", CTA("IMPOSTORES")),
   ], "Ela Acha Que Trocaram o Marido Por Um Sósia #shorts", "Síndrome de Capgras; hipótese da desconexão afetiva (Ellis & Young, 1990; Hirstein & Ramachandran, 1997).", ["síndrome de capgras", "impostor", "cérebro", "caso real"]),
  ("021", "Capgras: o fio da emoção", "misterio", [
-   S("Você reconhece sua mãe por dois caminhos: um diz 'é o rosto dela', o outro diz 'é ela', com calor. Se o segundo quebrar, você vê um estranho perfeito.", TW(74300, 6200, "pensativo")),
+   S("Você reconhece sua mãe por dois caminhos: um diz 'é o rosto dela', o outro diz 'é ela', com calor. Se o segundo quebrar, você vê um estranho perfeito.", TW(74300, 6200, "pensar")),
    S("É real, tem nome, e está no documentário do canal.", CTA("DOIS CAMINHOS")),
   ], "Por Que Alguém Acha Que a Mãe É Uma Impostora #shorts", "Capgras e via emocional de reconhecimento (Hirstein & Ramachandran, 1997).", ["capgras", "reconhecimento", "psicologia", "curiosidades"]),
 
@@ -342,7 +342,7 @@ TEMAS = [
    S("O aplicativo foi desenhado assim de propósito. Não é você. Mais sobre isso no canal.", CTA("NÃO É VOCÊ")),
   ], "Por Que Você Não Consegue Parar de Rolar o Feed #shorts", "Reforço intermitente e dopamina (Skinner, 1957; Schultz, 1997).", ["rolar o feed", "dopamina", "celular", "psicologia"]),
  ("Demora pra responder", "leve", [
-   S("Você lê a mensagem e demora dias pra responder? Não é preguiça.", TW(81000, 6900, "pensativo")),
+   S("Você lê a mensagem e demora dias pra responder? Não é preguiça.", TW(81000, 6900, "pensar")),
    S("A mensagem lida vira uma tarefa aberta na cabeça. Quanto mais importante, mais pesa, mais adia. Tem nome: Zeigarnik. Mais no canal.", CTA("NÃO É PREGUIÇA")),
   ], "Por Que Você Demora Pra Responder Mensagem #shorts", "Efeito Zeigarnik (1927) e custo de resposta.", ["responder mensagem", "zeigarnik", "psicologia", "curiosidades"]),
  ("Chora em filme", "leve", [
@@ -469,7 +469,7 @@ TEMAS = [
    S("Por isso quem compra caro defende a compra. Mais no canal.", CTA("VOCÊ FAZ ISSO")),
   ], "Você Mente Pra Si Mesmo Todo Dia #shorts", "Dissonância cognitiva (Festinger, 1957).", ["dissonância cognitiva", "psicologia", "curiosidades"]),
  ("Esquece o que ia dizer", "leve", [
-   S("Você ia falar algo, alguém interrompeu, e sumiu. Pra onde foi?", TW(66300, 4600, "pensativo")),
+   S("Você ia falar algo, alguém interrompeu, e sumiu. Pra onde foi?", TW(66300, 4600, "pensar")),
    S("Memória de trabalho segura pouca coisa por poucos segundos. Entrou outra, caiu a sua. Volta se você refaz o caminho. Mais no canal.", CTA("REFAZ O CAMINHO")),
   ], "Pra Onde Vai o Que Você Ia Dizer #shorts", "Memória de trabalho e interferência (Baddeley, 2003).", ["memória de trabalho", "esquecer", "curiosidades"]),
  ("Procrastinar", "tenso", [
@@ -488,7 +488,7 @@ TEMAS = [
    S("Pergunta antes de abrir: eu comeria uma maçã agora? Se não, não é fome. Mais no canal.", CTA("COMERIA UMA MAÇÃ?")),
   ], "Por Que Você Abre a Geladeira Sem Fome #shorts", "Comer emocional e por tédio (Macht, 2008).", ["comer sem fome", "geladeira", "psicologia", "curiosidades"]),
  ("Pé balança", "leve", [
-   S("Você balança o pé sem perceber? Isso não é ansiedade. Nem sempre.", TW(39800, 2200, "pensativo")),
+   S("Você balança o pé sem perceber? Isso não é ansiedade. Nem sempre.", TW(39800, 2200, "pensar")),
    S("Muitas vezes é o cérebro buscando estímulo para manter a atenção. Movimento ajuda a pensar. Mais no canal.", CTA("BALANÇA O PÉ?")),
   ], "Por Que Você Balança o Pé Sem Perceber #shorts", "Movimento e regulação da atenção (Farley et al., 2013).", ["balançar o pé", "atenção", "curiosidades"]),
  ("Choro do bebê", "leve", [
