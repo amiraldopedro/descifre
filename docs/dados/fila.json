@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s60",
+   "criado": "2026-12-01T07:49:29+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:49:35+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Eles Voltavam Calmos. E Vazios. #shorts",
+   "descricao": "Efeitos da lobotomia frontal: apatia e perda de iniciativa (Valenstein, Great and Desperate Cures, 1986).\n\nVídeo completo: https://youtu.be/t_UcOf55zcI\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "lobotomia",
+    "lóbulo frontal",
+    "casos reais",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Lobotomia: quem sobrava",
+   "duracao_s": 28,
+   "run": "46600654842",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600654842",
+   "status": "agendado",
+   "youtube_id": "d-70LHDAz-A",
+   "agendado_para": "2026-12-07T11:00:00Z"
+  },
+  {
    "id": "023",
    "criado": "2026-12-01T07:49:19+00:00",
    "notas": [],
@@ -3313,5 +3345,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:49:29+00:00"
+ "atualizado": "2026-12-01T07:49:36+00:00"
 }
