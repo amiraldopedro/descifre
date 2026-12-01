@@ -1,0 +1,1564 @@
+{
+ "id": "018",
+ "titulo": "E se a sua memória durasse 7 segundos?",
+ "trilha": "drama2",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você abre os olhos. É a primeira vez. Você acabou de acordar, de verdade, pela primeira vez na vida.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você pega o caderno e escreve: oito e trinta e um, agora estou realmente acordado. Olha para cima. E a frase anterior diz: oito e vinte e sete, agora estou realmente acordado. Riscada. E a anterior. E a anterior.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "A sua memória dura entre sete e trinta segundos. Você acorda pela primeira vez centenas de vezes por dia. Há quarenta anos.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "forca": 1.6,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "acao": "apagar",
+       "quando": 0.1,
+       "cor": "vermelho"
+      }
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real de Clive Wearing, o homem com a pior amnésia já registrada. E da única coisa que ele nunca esqueceu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE A SUA MEMÓRIA",
+      "sub": "DURASSE 7 SEGUNDOS?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O maestro"
+   },
+   "capitulo": "O maestro",
+   "id": 6
+  },
+  {
+   "texto": "Londres, mil novecentos e oitenta e cinco. Você se chama Clive Wearing. Tem quarenta e seis anos e é um dos músicos mais respeitados da Inglaterra: maestro, especialista em música antiga, produtor da rádio BBC. Em mil novecentos e oitenta e um, você organizou a música do casamento do príncipe Charles e da princesa Diana.",
+   "local": {
+    "texto": "Londres",
+    "ano": 1985
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "CLIVE WEARING",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "46 ANOS · MAESTRO",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "pull",
+      "multidao": {
+       "n": 9,
+       "traje": "anos30",
+       "pose": "sentado",
+       "rosto": "feliz"
+      }
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Você casou há um ano e meio com Deborah, uma cantora do seu coro, vinte anos mais nova. Vocês são aquele casal que todo mundo acha exagerado de tão apaixonado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DEBORAH WEARING",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "CANTORA · A ESPOSA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 880,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 701
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1080,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 702
+       }
+      ]
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "A sua memória, naquela época, é o seu instrumento de trabalho. Você guarda partituras inteiras de cor, sabe de cabeça as datas de centenas de compositores do século dezesseis, reconhece uma peça pelos primeiros dois compassos. Os colegas brincam que você é um arquivo que anda.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 701
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     },
+     {
+      "tiro": "texto",
+      "texto": "“UM ARQUIVO QUE ANDA”",
+      "sub": "os colegas, sobre a sua memória"
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Em março, você fica com dor de cabeça. Uma dor que não passa com nada. Febre. Você acha que é gripe. O médico também. Por três dias, você fica em casa, piorando.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "No quarto dia, Deborah volta do trabalho e você não está em casa. Ela te encontra na rua, confuso, sem saber onde mora. Ela te leva ao hospital. O diagnóstico: encefalite por herpes. O vírus do herpes comum, o da ferida no lábio, entrou no seu cérebro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 701
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 702
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.45,
+       "seed": 703
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "ENCEFALITE POR HERPES",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "Deixa eu explicar. É o mesmo vírus que quase todo mundo carrega. Em casos raríssimos, ele sobe pelos nervos e inflama o cérebro. E ele tem um lugar preferido: os lobos temporais, bem onde ficam o hipocampo e a porta de entrada da memória.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "objeto": "raios",
+     "fase": "raios",
+     "quando": 0.2,
+     "rotulo": "O VÍRUS NO HIPOCAMPO",
+     "cor": "vermelho"
+    }
+   },
+   "id": 12
+  },
+  {
+   "texto": "Você passa semanas entre a vida e a morte. Quando a febre baixa, os médicos dizem a Deborah que você sobreviveu. O que eles não sabem dizer é o que sobrou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "fechado",
+        "seed": 701
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 702
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "Sete segundos"
+   },
+   "capitulo": "Sete segundos",
+   "id": 14
+  },
+  {
+   "texto": "Você acorda, e é como se tivesse acabado de nascer. Não lembra do que aconteceu há um minuto. Deborah sai para pegar um café e volta. Você levanta, abre os braços, grita o nome dela, chora de alegria. Como se não a visse há anos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3,
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 880,
+        "pose": "dancando",
+        "rosto": "riso",
+        "seed": 701
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1150,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 702
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Ela sai de novo. Dois minutos. Volta. E você faz tudo de novo: os braços, o grito, as lágrimas. Toda vez. Por décadas. Deborah conta que, no começo, chorava junto. Depois, aprendeu a sair pela porta e entrar de novo, só para ver você feliz.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Os médicos medem: a sua memória dura entre sete e trinta segundos. É a amnésia mais grave que a literatura médica já registrou. Você não guarda nada novo. E o pior: também perdeu quase tudo de antes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.45,
+       "seed": 703
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "7 A 30 SEGUNDOS",
+      "sub": "a amnésia mais grave já registrada"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "Você não lembra do casamento. Não lembra que tem filhos do primeiro casamento. Não sabe quem é o primeiro-ministro, nem reconhece uma foto da rainha. Perguntam o que você comeu: você não sabe se comeu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO LEMBRA DO CASAMENTO",
+      "sub": "nem dos filhos, nem da rainha"
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Henry Molaison, o H. M. do episódio anterior, tinha perdido só a capacidade de criar lembranças novas. Você perdeu as duas: a porta de entrada e boa parte do arquivo. O vírus levou o hipocampo e queimou os arredores.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "acao": "apagar",
+       "quando": 0.3,
+       "rotulo": "ENTRADA E ARQUIVO"
+      }
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "O jornalista e cineasta Jonathan Miller filma você, um ano depois da doença, para um documentário chamado Prisioneiro da Consciência. Nas imagens, você joga paciência, e a cada carta virada reage como se o jogo tivesse acabado de começar. O programa choca a Inglaterra.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 701
+       },
+       {
+        "traje": "anos30",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 710
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3,
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "PRISIONEIRO DA CONSCIÊNCIA",
+      "sub": "documentário, 1986"
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O caderno"
+   },
+   "capitulo": "O caderno",
+   "id": 21
+  },
+  {
+   "texto": "Você começa a escrever um diário. Não porque alguém pediu. Porque você precisa provar para si mesmo que está vivo. A cada vez que a consciência começa, você anota: agora estou acordado. Pela primeira vez.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "E aí você olha a página. Está cheia de frases iguais, com a sua letra, com horários de minutos atrás. Você não lembra de ter escrito nenhuma. Então você risca todas com raiva, porque só a última pode ser verdade. E escreve de novo: agora, sim, estou realmente acordado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "forca": 1.4,
+      "para": "raiva",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "Cadernos inteiros assim. Dezenas. Oito e trinta e um, acordado. Oito e trinta e quatro, agora sim acordado. Oito e trinta e nove, completamente acordado, pela primeira vez. Riscado. Riscado. Riscado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "8H31 · AGORA ESTOU ACORDADO",
+      "sub": "riscado",
+      "ate": 0.33
+     },
+     {
+      "tiro": "texto",
+      "texto": "8H34 · AGORA SIM, ACORDADO",
+      "sub": "riscado",
+      "ate": 0.66
+     },
+     {
+      "tiro": "texto",
+      "texto": "8H39 · PELA PRIMEIRA VEZ",
+      "sub": "riscado"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Você diz que a sua vida tem sido como a morte. Que nunca viu um ser humano, nunca ouviu uma palavra, nunca sonhou. Dia e noite, a mesma coisa. Uma frase que você repete: é como estar morto.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“É COMO ESTAR MORTO”",
+      "sub": "Clive Wearing"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Você fica agressivo com médicos e enfermeiras que, para você, são estranhos que aparecem do nada. Fica confuso em corredores. Deborah luta por anos para conseguir um lugar que te trate direito.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "noite",
+      "camera": "mao",
+      "forca": 1.3,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.4,
+       "seed": 705,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "Ela também perde. Perde o marido com quem conversava de madrugada sobre música. Ganha um homem que a ama intensamente por trinta segundos de cada vez, e depois recomeça. Ela escreveu: eu estava de luto por alguém que estava vivo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“DE LUTO POR ALGUÉM QUE ESTAVA VIVO”",
+      "sub": "Deborah Wearing"
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "A única coisa"
+   },
+   "capitulo": "A única coisa",
+   "id": 28
+  },
+  {
+   "texto": "E então vem o milagre. Um dia, alguém te coloca na frente de um piano. Você não sabe o que é aquilo. Não sabe que foi músico. Senta. E toca.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 701
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Toca Bach de cor. Lê partitura. Rege o coro, com os gestos exatos de um maestro, dando a entrada certa para cada voz. Enquanto a música dura, você é inteiro. Quando ela para, em segundos, você volta ao nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 9,
+       "traje": "anos30",
+       "pose": "parado",
+       "rosto": "feliz"
+      },
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 701
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.5,
+      "ate": 0.85
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "O neurologista Oliver Sacks, que te visitou e escreveu sobre você, explicou: a música não é uma lembrança. É um fluxo. Cada nota puxa a próxima. Você não precisa lembrar: só precisa estar dentro dela. E a memória do corpo, a dos movimentos, o vírus não levou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 704,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "OLIVER SACKS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "A MÚSICA É UM FLUXO"
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "E tem a outra coisa que o vírus não levou. Deborah. Você não sabe dizer quando a conheceu, nem onde se casaram, nem o que fizeram ontem. Mas sabe quem ela é. E sabe que a ama. Toda vez que ela entra, é a mulher da sua vida chegando.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.65,
+       "seed": 702
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 701
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Deborah tentou ir embora. Mudou para os Estados Unidos, pediu o divórcio, tentou recomeçar. Não conseguiu. Voltou, e em dois mil e dois vocês renovaram os votos de casamento. Você não lembra da cerimônia. Lembra dela.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "pessoa": "andando",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.65,
+       "seed": 702
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 880,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 701
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1080,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 702
+       }
+      ]
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "Com o tempo, aparece uma coisa que ninguém esperava. Você aprende, sem saber que aprende. Sabe o caminho até o refeitório, mesmo jurando que nunca esteve lá. Reconhece uma enfermeira como alguém bom, sem saber o nome dela. E, quando Deborah telefona, você diz que ela acabou de sair, mesmo que faça semanas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "dia",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.4,
+       "seed": 705,
+       "chapeu": "touca"
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O que é uma pessoa?"
+   },
+   "capitulo": "O que é uma pessoa?",
+   "id": 35
+  },
+  {
+   "texto": "Aqui eu volto. Clive levanta uma pergunta que a filosofia faz há séculos: se você não lembra de nada, você ainda é você? A resposta dele, sem querer, foi: sim. O jeito de rir, o gosto pela música, o amor pela esposa, o humor, até a raiva. Tudo isso ficou. A pessoa não mora só na memória.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.2,
+     "rotulo": "VOCÊ AINDA É VOCÊ?",
+     "cor": "amarelo"
+    }
+   },
+   "id": 36
+  },
+  {
+   "texto": "Os cientistas chamam isso de memória implícita: o que você sabe sem saber que sabe. Andar de bicicleta, tocar piano, gostar de alguém. Ela fica guardada em outras regiões, fora do hipocampo. É a parte de você que sobrevive quando o resto vai embora.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "MEMÓRIA IMPLÍCITA",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "FORA DO HIPOCAMPO"
+      }
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "Deborah escreveu um livro sobre vocês, chamado Para Sempre Hoje. Numa das passagens, ela conta que te perguntou se você era feliz. Você respondeu: agora que você está aqui, sim. E perguntou há quanto tempo ela tinha chegado. Ela disse: cinco segundos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "“AGORA QUE VOCÊ ESTÁ AQUI, SIM”",
+      "sub": "Clive, sobre ser feliz"
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "Clive ainda está vivo, com mais de oitenta anos, numa casa de cuidados na Inglaterra. Ainda toca. Ainda escreve no caderno que acabou de acordar. E ainda abre os braços quando Deborah entra.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 701
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 39
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 40
+  },
+  {
+   "texto": "Agora pensa em você. Você passa o dia guardando coisas sem perceber: o caminho de volta, o nome de quem acabou de conhecer, o que falou no almoço. O seu hipocampo faz isso em silêncio, milhares de vezes por dia, e você só nota quando ele falha e esquece onde deixou a chave.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "MILHARES DE VEZES POR DIA"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pull",
+      "pessoa": "andando"
+     }
+    ]
+   },
+   "id": 41
+  },
+  {
+   "texto": "E pensa no que ficaria se tudo isso fosse embora. Não a lista de fatos. O jeito. O que você ama sem precisar explicar. Isso, Clive mostrou, é o que você é de verdade.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.3,
+       "seed": 702
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 42
+  },
+  {
+   "texto": "Faz o teste: tenta lembrar o nome da última pessoa que te atendeu numa loja ou num telefone. Lembra?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "O nome de quem te atendeu hoje?",
+    "a": "Lembro",
+    "b": "Nem reparei"
+   },
+   "id": 43
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 44
+  },
+  {
+   "texto": "Me conta nos comentários: se você perdesse toda a memória, o que acha que ficaria de você?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 701
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "O QUE FICARIA DE VOCÊ?",
+        "x": 56,
+        "y": 30
+       }
+      ],
+      "ate": 0.6
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 45
+  },
+  {
+   "texto": "No próximo episódio: e se você não sentisse dor nenhuma? Parece um superpoder. É uma sentença. Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 46
+  }
+ ]
+}
