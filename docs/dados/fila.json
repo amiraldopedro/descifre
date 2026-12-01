@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s112",
+   "criado": "2026-12-01T08:05:11+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:18+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ela Acha Que Trocaram o Marido Por Um Sósia #shorts",
+   "descricao": "Síndrome de Capgras; hipótese da desconexão afetiva (Ellis & Young, 1990; Hirstein & Ramachandran, 1997).\n\nVídeo completo: https://youtu.be/7nCiogLNQWw\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "síndrome de capgras",
+    "impostor",
+    "cérebro",
+    "caso real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Capgras: impostores",
+   "duracao_s": 33,
+   "run": "46601092798",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601092798",
+   "status": "agendado",
+   "youtube_id": "84yR0gilRmA",
+   "agendado_para": "2026-12-24T16:00:00Z"
+  },
+  {
    "id": "s128",
    "criado": "2026-12-01T08:05:09+00:00",
    "notas": [],
@@ -5074,5 +5106,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:17+00:00"
+ "atualizado": "2026-12-01T08:05:18+00:00"
 }
