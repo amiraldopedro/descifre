@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s129",
+   "criado": "2026-12-01T08:05:22+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:32+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Sair no Frio Dá Gripe? #shorts",
+   "descricao": "Resposta imune reduzida em temperatura nasal baixa (Foxman et al., PNAS, 2015).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "frio dá gripe",
+    "mito",
+    "corpo",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Frio dá gripe?",
+   "duracao_s": 21,
+   "run": "46601227912",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601227912",
+   "status": "agendado",
+   "youtube_id": "13vUMkdsCdY",
+   "agendado_para": "2026-12-30T11:00:00Z"
+  },
+  {
    "id": "s124",
    "criado": "2026-12-01T08:05:15+00:00",
    "notas": [],
@@ -5170,5 +5202,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:27+00:00"
+ "atualizado": "2026-12-01T08:05:32+00:00"
 }
