@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s107",
+   "criado": "2026-12-01T08:04:27+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:35+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Sente Vergonha Alheia #shorts",
+   "descricao": "Empatia e constrangimento vicário (Krach et al., PLOS ONE, 2011).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "vergonha alheia",
+    "empatia",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Vergonha alheia",
+   "duracao_s": 19,
+   "run": "46601051416",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601051416",
+   "status": "agendado",
+   "youtube_id": "VjK_sRPBh1c",
+   "agendado_para": "2026-12-22T22:30:00Z"
+  },
+  {
    "id": "s103",
    "criado": "2026-12-01T08:04:21+00:00",
    "notas": [],
@@ -4724,5 +4756,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:30+00:00"
+ "atualizado": "2026-12-01T08:04:36+00:00"
 }
