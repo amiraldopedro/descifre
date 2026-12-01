@@ -33,6 +33,38 @@
    "agendado_para": "2026-12-30T11:00:00Z"
   },
   {
+   "id": "s126",
+   "criado": "2026-12-01T08:05:22+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:27+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Duas Pessoas Dentro de Uma Cabeça #shorts",
+   "descricao": "Pacientes de cérebro dividido (Sperry, 1968; Gazzaniga, 2005).\n\nVídeo completo: https://youtu.be/HJX8xDZsS1k\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "cérebro dividido",
+    "split brain",
+    "neurociência",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Cérebro dividido",
+   "duracao_s": 17,
+   "run": "46601203613",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601203613",
+   "status": "agendado",
+   "youtube_id": "H7epOUuNfeQ",
+   "agendado_para": "2026-12-29T11:00:00Z"
+  },
+  {
    "id": "s130",
    "criado": "2026-12-01T08:05:19+00:00",
    "notas": [],
@@ -5234,5 +5266,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:34+00:00"
+ "atualizado": "2026-12-01T08:05:36+00:00"
 }
