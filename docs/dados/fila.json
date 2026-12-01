@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s103",
+   "criado": "2026-12-01T08:04:21+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:29+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Ensaia Conversa no Chuveiro #shorts",
+   "descricao": "Fala interna e simulação social (Alderson-Day & Fernyhough, 2015).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "fala interna",
+    "conversa imaginária",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Fala interna",
+   "duracao_s": 21,
+   "run": "46601016563",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601016563",
+   "status": "agendado",
+   "youtube_id": "9vBu6i6KBWE",
+   "agendado_para": "2026-12-21T16:00:00Z"
+  },
+  {
    "id": "s102",
    "criado": "2026-12-01T08:04:16+00:00",
    "notas": [],
@@ -4692,5 +4724,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:26+00:00"
+ "atualizado": "2026-12-01T08:04:30+00:00"
 }
