@@ -1,0 +1,292 @@
+{
+ "atualizado": "2026-12-01",
+ "regras": "maquina/regras.md",
+ "temas": [
+  {
+   "eixo": "sono",
+   "gancho": "Por que você treme quando tá quase dormindo? (não é queda)",
+   "fato": "Hypnic jerk: contração quando o corpo relaxa; piora com cafeína, cansaço e estresse. Já feito em 27/11 (1.278 views) — só repetir após 10 dias com cena nova.",
+   "fonte": "Oswald 1959; AASM",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Você acorda às 3 da manhã e não volta a dormir?",
+   "fato": "Pico de cortisol antes do amanhecer e sono mais leve na 2ª metade da noite; olhar o relógio ativa o alerta.",
+   "fonte": "Born 1999 (Nature); AASM",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto luz=apagada efeito=relogio",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Por que você lembra do sonho e 5 minutos depois esquece?",
+   "fato": "O hipocampo está 'desligado' no REM e a noradrenalina baixa; sonhos não são gravados como memórias normais.",
+   "fonte": "Hobson & Pace-Schott 2002",
+   "formato": "short",
+   "cena_sugerida": "cena3d cabeca",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Dormir com a TV ligada faz isso com você",
+   "fato": "Luz durante o sono: mais frequência cardíaca, mais resistência à insulina no dia seguinte.",
+   "fonte": "Mason et al. 2022 (PNAS)",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto luz=tv",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Por que você sente que caiu num buraco antes de dormir?",
+   "fato": "Mesmo hypnic jerk + ilusão de queda pela perda do tônus; o cérebro inventa a cena da queda.",
+   "fonte": "Oswald 1959",
+   "formato": "tweet",
+   "cena_sugerida": "",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Você dorme melhor em cama de hotel? Tem explicação",
+   "fato": "'Efeito da primeira noite': um hemisfério fica mais acordado em lugar novo (vigia).",
+   "fonte": "Tamaki et al. 2016 (Current Biology)",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "sono",
+   "gancho": "Cochilo de 20 minutos ou de 1 hora: qual acorda você burro?",
+   "fato": "Inércia do sono: cochilos acima de 30 min caem em sono profundo e dão 'ressaca'.",
+   "fonte": "Brooks & Lack 2006 (Sleep)",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto pose=deitado efeito=relogio",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Por que você boceja quando vê alguém bocejar? (teste agora)",
+   "fato": "Bocejo contagioso é mais forte entre pessoas próximas; ligado à empatia; começa aos 4–5 anos.",
+   "fonte": "Norscia & Palagi 2011",
+   "formato": "short",
+   "cena_sugerida": "ilustracao olho",
+   "video_relacionado": "005",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Seu estômago ronca de fome? Mentira",
+   "fato": "Complexo motor migratório: o intestino 'varre' restos a cada 90–120 min mesmo sem fome.",
+   "fonte": "Deloose et al. 2012",
+   "formato": "tweet",
+   "cena_sugerida": "",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Por que você fica arrepiado ouvindo música?",
+   "fato": "Frisson: liberação de dopamina na antecipação do pico musical; 55–85% das pessoas sentem.",
+   "fonte": "Salimpoor et al. 2011 (Nature Neuroscience)",
+   "formato": "short",
+   "cena_sugerida": "cena3d neuronios",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Você consegue fazer cócegas em si mesmo? Não. Eis o porquê",
+   "fato": "O cerebelo prevê o toque e cancela a surpresa.",
+   "fonte": "Blakemore et al. 1998",
+   "formato": "tweet",
+   "cena_sugerida": "",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Por que a voz gravada parece estranha pra você?",
+   "fato": "Você se ouve por condução óssea (mais grave); os outros ouvem só pelo ar.",
+   "fonte": "Békésy 1949",
+   "formato": "short",
+   "cena_sugerida": "ilustracao olho",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "corpo",
+   "gancho": "Por que você esquece o que ia fazer ao mudar de cômodo?",
+   "fato": "Efeito da porta: a passagem funciona como 'fim de evento' e limpa a memória de trabalho.",
+   "fonte": "Radvansky et al. 2011",
+   "formato": "short",
+   "cena_sugerida": "criacao/estilos reaproveitar sala + porta",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Você acha que todo mundo tá olhando pra você? (efeito holofote)",
+   "fato": "Já feito: s49 (tweet). Repetir só depois de 10 dias como Short com cena.",
+   "fonte": "Gilovich 2000",
+   "formato": "short",
+   "cena_sugerida": "social/bateria festa",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Por que a música gruda na sua cabeça? (earworm)",
+   "fato": "Loop fonológico; 90% têm ao menos 1 por semana; chiclete ajuda a cortar.",
+   "fonte": "Beaman & Williams 2010; Beaman 2015",
+   "formato": "short",
+   "cena_sugerida": "cena3d cerebro",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Por que você lê 'sem querer' tudo que aparece na frente?",
+   "fato": "Efeito Stroop: ler é automático; nomear a cor da palavra é mais lento. Teste com o espectador.",
+   "fonte": "Stroop 1935",
+   "formato": "short",
+   "cena_sugerida": "pergunta + contagem",
+   "video_relacionado": "004",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Por que você acha que a fila ao lado anda mais rápido?",
+   "fato": "Ilusão: você passa mais tempo sendo ultrapassado do que ultrapassando; lembra mais do que irrita.",
+   "fonte": "Redelmeier & Tibshirani 1999",
+   "formato": "tweet",
+   "cena_sugerida": "",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Você 'viu' o celular tocar no seu bolso? Já feito (973 views)",
+   "fato": "Vibração fantasma: 89% dos universitários. Repetir só após 10 dias.",
+   "fonte": "Drouin et al. 2012",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "cerebro",
+   "gancho": "Por que o tempo passa mais rápido quando você envelhece?",
+   "fato": "Menos novidades = menos memórias gravadas = ano parece curto.",
+   "fonte": "Draaisma 2004; Friedman & Janssen 2010",
+   "formato": "short",
+   "cena_sugerida": "cena3d tunel",
+   "video_relacionado": "007",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "comportamento",
+   "gancho": "Você ensaia conversa no chuveiro? Isso é normal (e útil)",
+   "fato": "Fala interna; simulação social ativa as mesmas áreas; ajuda a regular emoção. Já feito 'fala sozinho' (1.032).",
+   "fonte": "Alderson-Day & Fernyhough 2015",
+   "formato": "short",
+   "cena_sugerida": "anima/quarto cenario=banheiro",
+   "video_relacionado": "005",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "comportamento",
+   "gancho": "Por que você não consegue parar de rolar o feed? (não é falta de força)",
+   "fato": "Recompensa variável: o cérebro responde mais ao imprevisível do que ao certo.",
+   "fonte": "Schultz 1997; Skinner",
+   "formato": "short",
+   "cena_sugerida": "cena3d neuronios + ilustracao marionete",
+   "video_relacionado": "001",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "comportamento",
+   "gancho": "Você demora pra responder mensagem? A psicologia explica",
+   "fato": "Custo de resposta + perfeccionismo; a mensagem lida vira tarefa aberta (Zeigarnik).",
+   "fonte": "Zeigarnik 1927",
+   "formato": "short",
+   "cena_sugerida": "ilustracao cadeado",
+   "video_relacionado": "005",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "comportamento",
+   "gancho": "Por que você chora em filme e não na vida real?",
+   "fato": "Distância segura: emoção sem custo social; lágrimas emocionais têm mais prolactina.",
+   "fonte": "Frey 1985; Vingerhoets 2013",
+   "formato": "tweet",
+   "cena_sugerida": "",
+   "video_relacionado": "002",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "teste",
+   "gancho": "Conta quantos F tem nesta frase (90% erram)",
+   "fato": "Teste do 'FINISHED FILES': o cérebro lê 'of' como 'ov' e pula os F.",
+   "fonte": "clássico de leitura",
+   "formato": "short",
+   "cena_sugerida": "pergunta + contagem + resultado",
+   "video_relacionado": "004",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "teste",
+   "gancho": "Em 3 segundos: pense num número de 1 a 10",
+   "fato": "A maioria escolhe 7 (e 3); vieses de escolha 'aleatória'.",
+   "fonte": "Kubovy & Psotka 1976",
+   "formato": "short",
+   "cena_sugerida": "pergunta + contagem",
+   "video_relacionado": "004",
+   "status": "livre",
+   "id": null
+  },
+  {
+   "eixo": "teste",
+   "gancho": "Diga a cor, não a palavra (você vai travar)",
+   "fato": "Stroop ao vivo com 6 palavras coloridas; o espectador joga.",
+   "fonte": "Stroop 1935",
+   "formato": "short",
+   "cena_sugerida": "pergunta + contagem",
+   "video_relacionado": "004",
+   "status": "livre",
+   "id": null
+  }
+ ]
+}

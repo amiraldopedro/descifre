@@ -1,5 +1,7 @@
 # Pauta do Descifre
 
+> **A máquina semanal** (o que dá resultado + banco de temas) está em `maquina/regras.md` e `maquina/banco-temas.json`.
+
 Temas modelados a partir de vídeos campeões de canais pequenos (views ÷ inscritos).
 Pesquisa de 10/11/2026: 17 outliers em 14 idiomas. Adaptar o tema e a estrutura, nunca copiar roteiro ou título.
 
