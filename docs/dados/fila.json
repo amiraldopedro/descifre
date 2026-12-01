@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s66",
+   "criado": "2026-12-01T07:51:57+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:52:03+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ele Nunca Lembrava de Treinar, Mas Melhorava #shorts",
+   "descricao": "Aprendizado motor preservado em H.M. (Milner, 1962): memória procedural x declarativa.\n\nVídeo completo: https://youtu.be/SsHYlcIWBqY\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "memória procedural",
+    "paciente hm",
+    "neurociência",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "H.M.: a estrela",
+   "duracao_s": 31,
+   "run": "46600705296",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600705296",
+   "status": "agendado",
+   "youtube_id": "NYAysoOHunk",
+   "agendado_para": "2026-12-09T11:00:00Z"
+  },
+  {
    "id": "s68",
    "criado": "2026-12-01T07:51:51+00:00",
    "notas": [],
@@ -3473,5 +3505,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:51:59+00:00"
+ "atualizado": "2026-12-01T07:52:03+00:00"
 }
