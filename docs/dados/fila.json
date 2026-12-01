@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s76",
+   "criado": "2026-12-01T08:02:40+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:02:46+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "O Menino Que Cresceu no Escuro #shorts",
+   "descricao": "Kaspar Hauser (Nuremberg, 1828); plasticidade e períodos críticos (Feuerbach, 1832; Kitchen, 2001).\n\nVídeo completo: https://youtu.be/rUEnzaAeeVk\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "kaspar hauser",
+    "plasticidade",
+    "caso real",
+    "mistério",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Kaspar: o escuro",
+   "duracao_s": 34,
+   "run": "46600784054",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600784054",
+   "status": "agendado",
+   "youtube_id": "FUNgZrZ8j7Y",
+   "agendado_para": "2026-12-12T16:00:00Z"
+  },
+  {
    "id": "s77",
    "criado": "2026-12-01T08:02:34+00:00",
    "notas": [],
@@ -3958,5 +3990,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:02:41+00:00"
+ "atualizado": "2026-12-01T08:02:47+00:00"
 }
