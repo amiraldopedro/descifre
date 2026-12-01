@@ -116,11 +116,15 @@
     {
      "quando": "2026-12-01T05:50:09+00:00",
      "status": "rascunho"
+    },
+    {
+     "quando": "2026-12-01T06:36:28+00:00",
+     "status": "rascunho"
     }
    ],
    "tipo": "longo",
    "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? (Phineas Gage)",
-   "descricao": "Em 1848, uma barra de ferro de 6 quilos atravessou a cabeça de Phineas Gage. Ele sobreviveu, conversou com o médico minutos depois... e virou outra pessoa. Neste episódio da série E se fosse a sua cabeça?, você vive a história de dentro e entende o que a barra levou do cérebro dele, e o que isso diz sobre o seu.\n\nCAPÍTULOS\n0:00 Abertura\n0:29 O melhor capataz da ferrovia\n1:22 Quatro e meia da tarde\n2:39 Ele não passa desta noite\n3:26 Gage não é mais Gage\n4:27 Você e a sua barra\n5:51 E a sua cabeça?\n6:42 Próximo episódio\n\nFONTES\n- Harlow, J. M. (1848). Passage of an iron rod through the head. Boston Medical and Surgical Journal.\n- Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head. Publications of the Massachusetts Medical Society.\n- Macmillan, M. (2000). An Odd Kind of Fame: Stories of Phineas Gage. MIT Press.\n- Macmillan, M. e Lena, M. L. (2010). Rehabilitating Phineas Gage. Neuropsychological Rehabilitation.\n- Damasio, H. e colegas (1994). The return of Phineas Gage. Science.\n- Van Horn, J. D. e colegas (2012). Mapping connectivity damage in the case of Phineas Gage. PLoS ONE.\n- Warren Anatomical Museum, Harvard Medical School.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário",
+   "descricao": "Em 1848, uma barra de ferro de 6 quilos atravessou a cabeça de Phineas Gage. Ele sobreviveu, conversou com o médico minutos depois... e virou outra pessoa. Neste episódio da série E se fosse a sua cabeça?, você vive a história de dentro: o acidente, o médico que salvou a sua vida, os mitos que inventaram sobre você por cem anos, os anos no Chile, o retrato descoberto em 2009 e o que a barra revelou sobre o seu próprio cérebro.\n\nCAPÍTULOS\n0:00 Abertura\n0:33 O melhor capataz da ferrovia\n2:13 Quatro e meia da tarde\n4:04 Ele não passa desta noite\n5:49 Gage não é mais Gage\n7:32 O que inventaram sobre você\n8:24 Você e a sua barra\n10:59 E a sua cabeça?\n12:43 Próximo episódio\n\nFONTES\n- Harlow, J. M. (1848). Passage of an iron rod through the head. Boston Medical and Surgical Journal.\n- Bigelow, H. J. (1850). Dr. Harlow's case of recovery from the passage of an iron bar through the head. American Journal of the Medical Sciences.\n- Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head. Publications of the Massachusetts Medical Society.\n- Macmillan, M. (2000). An Odd Kind of Fame: Stories of Phineas Gage. MIT Press.\n- Macmillan, M. e Lena, M. L. (2010). Rehabilitating Phineas Gage. Neuropsychological Rehabilitation.\n- Wilgus, J. e Wilgus, B. (2009). Face to face with Phineas Gage. Journal of the History of the Neurosciences.\n- Damasio, H. e colegas (1994). The return of Phineas Gage. Science.\n- Damasio, A. (1994). O Erro de Descartes.\n- Van Horn, J. D. e colegas (2012). Mapping connectivity damage in the case of Phineas Gage. PLoS ONE.\n- Warren Anatomical Museum, Harvard Medical School.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Lightless Dawn\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "Phineas Gage",
     "barra de ferro na cabeça",
@@ -141,10 +145,10 @@
    },
    "tema": "E se você fosse Phineas Gage?",
    "duracao_s": 418,
-   "run": "46584888915",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584888915",
+   "run": "46590289860",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46590289860",
    "status": "rascunho",
-   "youtube_id": "wNyq3F5eZpc"
+   "youtube_id": "i3l-e1W7cz8"
   },
   {
    "id": "s54",
@@ -2853,5 +2857,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:52:53+00:00"
+ "atualizado": "2026-12-01T06:36:29+00:00"
 }
