@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s58",
+   "criado": "2026-12-01T05:48:53+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:48:58+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Fila do Lado Não Anda Mais Rápido (Seu Cérebro Mente) #shorts",
+   "descricao": "Redelmeier e Tibshirani (Nature, 1999): no trânsito, motoristas passam mais tempo sendo ultrapassados e lembram mais disso, e por isso acham que a outra faixa anda mais rápido.\n\nVídeo completo: https://youtu.be/qY0j5kTWY48\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "fila",
+    "viés",
+    "ilusão",
+    "cérebro",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Fila do lado",
+   "duracao_s": 17,
+   "run": "46584971173",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584971173",
+   "status": "rascunho",
+   "youtube_id": "YNqKa30FgoU"
+  },
+  {
    "id": "c01",
    "criado": "2026-11-25T20:40:20+00:00",
    "notas": [],
@@ -2522,5 +2553,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:00:22+00:00"
+ "atualizado": "2026-12-01T05:48:58+00:00"
 }
