@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s132",
+   "criado": "2026-12-01T08:05:39+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:45+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Teste: Você Sente a Dor Dos Outros? #shorts",
+   "descricao": "Neurônios-espelho (Rizzolatti et al., 1992); empatia e simulação (Keysers, 2011).\n\nVídeo completo: https://youtu.be/xWEw_W4kamc\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "teste",
+    "empatia",
+    "neurônios-espelho",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Espelho: teste da topada",
+   "duracao_s": 22,
+   "run": "46601252141",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601252141",
+   "status": "agendado",
+   "youtube_id": "Lt5JCiBl8R8",
+   "agendado_para": "2026-12-31T11:00:00Z"
+  },
+  {
    "id": "s127",
    "criado": "2026-12-01T08:05:34+00:00",
    "notas": [],
@@ -5359,5 +5391,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:44+00:00"
+ "atualizado": "2026-12-01T08:05:46+00:00"
 }
