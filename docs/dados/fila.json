@@ -33,6 +33,38 @@
    "agendado_para": "2026-12-30T11:00:00Z"
   },
   {
+   "id": "s130",
+   "criado": "2026-12-01T08:05:19+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:28+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ele Sente a Dor Dos Pacientes no Próprio Corpo #shorts",
+   "descricao": "Sinestesia de toque espelhado (Blakemore et al., 2005; Banissy & Ward, 2007); Salinas, Mirror Touch (2017).\n\nVídeo completo: https://youtu.be/xWEw_W4kamc\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "sinestesia",
+    "toque espelhado",
+    "empatia",
+    "caso real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dor dos outros",
+   "duracao_s": 29,
+   "run": "46601235881",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601235881",
+   "status": "agendado",
+   "youtube_id": "zrH6jTSJCxQ",
+   "agendado_para": "2026-12-30T16:00:00Z"
+  },
+  {
    "id": "s124",
    "criado": "2026-12-01T08:05:15+00:00",
    "notas": [],
@@ -5202,5 +5234,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:32+00:00"
+ "atualizado": "2026-12-01T08:05:34+00:00"
 }
