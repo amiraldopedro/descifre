@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s93",
+   "criado": "2026-12-01T08:04:11+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:16+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Acordou de Madrugada? Não Olhe as Horas #shorts",
+   "descricao": "Vigilância e monitoramento do relógio na insônia (Tang et al., 2007).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "madrugada",
+    "insônia",
+    "sono",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Olhar o relógio às 3h",
+   "duracao_s": 19,
+   "run": "46600923085",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600923085",
+   "status": "agendado",
+   "youtube_id": "krFvLoO1Q_A",
+   "agendado_para": "2026-12-18T11:00:00Z"
+  },
+  {
    "id": "s108",
    "criado": "2026-12-01T08:04:05+00:00",
    "notas": [],
@@ -4597,5 +4629,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:13+00:00"
+ "atualizado": "2026-12-01T08:04:16+00:00"
 }
