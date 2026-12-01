@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s70",
+   "criado": "2026-12-01T07:58:44+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:58:51+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Roubaram o Cérebro de Einstein #shorts",
+   "descricao": "Thomas Harvey remove o cérebro de Einstein em 1955 sem autorização prévia (Paterniti, Driving Mr. Albert, 2000; Diamond et al., 1985).\n\nVídeo completo: https://youtu.be/WIfVz88Rdkk\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "einstein",
+    "cérebro de einstein",
+    "história real",
+    "neurociência",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Einstein: o roubo",
+   "duracao_s": 36,
+   "run": "46600736250",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600736250",
+   "status": "agendado",
+   "youtube_id": "zgV92b6kO_Q",
+   "agendado_para": "2026-12-10T16:00:00Z"
+  },
+  {
    "id": "s61",
    "criado": "2026-12-01T07:57:33+00:00",
    "notas": [],
@@ -3734,5 +3766,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:57:39+00:00"
+ "atualizado": "2026-12-01T07:58:52+00:00"
 }
