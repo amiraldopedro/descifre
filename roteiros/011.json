@@ -1,48 +1,154 @@
 {
  "id": "011",
  "titulo": "E se você fosse Nikola Tesla?",
- "trilha": "misterio",
+ "trilha": "suspense2",
  "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
  "serie": "E se fosse a sua cabeça?",
  "cenas": [
   {
    "texto": "Você fecha os olhos e vê uma máquina.",
    "capitulo": "Abertura",
-   "id": 1,
-   "previa": 11,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1
   },
   {
    "texto": "Ela gira, esquenta, faz barulho. Você troca as peças sem encostar em nada.",
-   "id": 2,
-   "previa": 22,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "objeto": "raios",
+       "quando": 0.1,
+       "cor": "ciano",
+       "fase": "raios"
+      },
+      "ate": 0.6
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios"
+     }
+    ]
+   },
+   "id": 2
   },
   {
    "texto": "E, quando abre os olhos, sabe exatamente como construir.",
-   "id": 3,
-   "previa": 28,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 3
   },
   {
    "texto": "Mas a mesma cabeça que inventou o mundo moderno ia te deixar sozinho num quarto de hotel... conversando com um pombo.",
-   "id": 4,
-   "previa": 48,
    "animacao": {
-    "tipo": "nenhuma"
-   }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 5
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "fundo": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 4
   },
   {
    "texto": "Esta é a história de como funcionava a cabeça de Nikola Tesla. O homem que via o futuro de olhos fechados. Com o dom, e com o preço.",
    "animacao": {
-    "tipo": "titulo",
-    "texto": "E se você fosse Nikola Tesla?"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "lampiao",
+      "camera": "pull",
+      "ate": 0.35
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "pombo",
+      "camera": "push",
+      "ate": 0.65
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ FOSSE",
+      "sub": "NIKOLA TESLA?"
+     }
+    ]
    },
    "id": 5
   },
@@ -70,93 +176,346 @@
     "ano": 1856
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "vila-medieval",
-     "hora": "noite",
-     "luz": true
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.55
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "objeto": "raios",
+       "quando": 0.1,
+       "cor": "ciano",
+       "flash": true,
+       "fase": "raios"
+      }
+     }
+    ]
    },
    "id": 8
   },
   {
    "texto": "O seu pai é padre e quer que você também seja. A sua mãe nunca foi à escola, mas inventa ferramentas para a casa, tece como ninguém e recita poemas inteiros de cor. Você vai dizer, a vida toda, que puxou a ela.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "vila-medieval",
-     "hora": "dourado",
-     "figuras": [
-      {
-       "traje": "camponesa",
-       "x": 800,
-       "pose": "falando",
-       "rosto": "feliz",
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cheia",
+       "cabeloCor": "#2A1D16",
+       "pele": "#E3B48E",
+       "idade": 0.55,
+       "seed": 15
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MILUTIN TESLA · PADRE",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#E3B48E",
+       "idade": 0.5,
        "seed": 14
       },
-      {
-       "traje": "anos30",
-       "x": 1150,
-       "pose": "ouvindo",
-       "rosto": "neutro",
-       "seed": 5,
-       "escala": 0.7
-      }
-     ]
-    }
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DJUKA TESLA",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "camponesa",
+        "x": 800,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 14
+       },
+       {
+        "traje": "estudante",
+        "x": 1150,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 5,
+        "escala": 0.7
+       }
+      ]
+     }
+    ]
    },
    "id": 9
   },
   {
    "texto": "Quando você tem uns sete anos, o seu irmão mais velho, Dane, morre depois de cair de um cavalo. Ele era o filho brilhante, o preferido. A família nunca se recupera. E você passa a infância tentando estar à altura de um irmão morto.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "A MORTE DE DANE"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "campones",
+        "x": 700,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 70
+       },
+       {
+        "traje": "camponesa",
+        "x": 1000,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 14
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#E3B48E",
+       "idade": 0.5,
+       "seed": 14
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.4,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
    },
-   "lofi": "forte",
    "id": 10
   },
   {
    "texto": "É nessa época que uma coisa começa a te assustar: clarões de luz na frente dos olhos. Imagens tão fortes que você não sabe se são reais. Alguém fala uma palavra, e o objeto aparece inteiro na sua frente, sólido, com sombra.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cabeca/regiao",
-    "props": {
-     "regiao": "visual",
-     "objeto": "raios",
-     "quando": 0.25,
-     "rotulo": "CÓRTEX VISUAL",
-     "cor": "ciano",
-     "fase": "raios"
-    }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "flash": true,
+      "para": "medo",
+      "quando": 0.3,
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "objeto": "raios",
+       "quando": 0.25,
+       "rotulo": "CÓRTEX VISUAL",
+       "cor": "ciano",
+       "fase": "raios"
+      }
+     }
+    ]
    },
    "id": 11
   },
   {
    "texto": "Para fugir delas, você aprende a viajar com a mente. Toda noite, visita cidades que nunca viu, mora em casas imaginárias e conversa com pessoas que não existem. Você escreveu que elas eram tão queridas quanto as reais.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "olho"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.35
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "pessoa": "andando",
+      "ate": 0.7
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "tunel"
+     }
+    ]
    },
    "id": 12
   },
   {
    "texto": "Muitos pesquisadores acham que hoje isso teria um nome: uma imaginação visual tão forte que parece realidade. A maioria das pessoas mal consegue ver uma maçã de olhos fechados. Você via fábricas.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Hiperfantasia",
-    "frase": "Imaginar como se fosse real",
-    "rotulo": "O NOME DE HOJE"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "HIPERFANTASIA",
+      "sub": "imaginar como se fosse real",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pull",
+      "luz": false
+     }
+    ]
    },
    "id": 13
   },
   {
    "texto": "Aos dezessete anos, você pega cólera e passa nove meses de cama, quase morrendo. Num dia de febre, faz uma proposta ao seu pai: se ele deixar você estudar engenharia, você vai melhorar. O pai promete. E você melhora.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "coracao"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.5,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cheia",
+       "cabeloCor": "#2A1D16",
+       "pele": "#E3B48E",
+       "idade": 0.55,
+       "seed": 15
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 14
   },
@@ -177,21 +536,92 @@
     "ano": 1875
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "universidade",
-     "hora": "noite",
-     "pessoa": "parada"
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "noite",
+      "camera": "grua",
+      "pessoa": "parada",
+      "ate": 0.35
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.6
+     }
+    ]
    },
    "id": 16
   },
   {
    "texto": "Depois, vem o outro lado. Você se vicia em jogos de cartas e de bilhar. Perde a bolsa, larga os estudos e some sem avisar a família.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "LARGOU TUDO"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 5
+       },
+       {
+        "traje": "anos30",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "riso",
+        "seed": 31
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 5
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 17
   },
@@ -202,20 +632,98 @@
     "ano": 1881
    },
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "cabeca"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5,
+       "suor": true
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "forca": 1.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "forca": 1.6,
+      "ate": 0.7
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.1,
+       "cor": "vermelho"
+      }
+     }
+    ]
    },
    "id": 18
   },
   {
    "texto": "Uma mosca pousando na mesa soava como um trovão no seu ouvido. Uma carroça passando a quilômetros fazia o seu corpo inteiro tremer. A luz do sol batia como um soco na cabeça. Os médicos desistem de você.",
    "animacao": {
-    "tipo": "lista",
-    "itens": [
-     "Relógio a 3 cômodos",
-     "Mosca como trovão",
-     "Carroça longe faz tremer",
-     "Sol como soco"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5,
+       "suor": true
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "forca": 1.6,
+      "flash": true,
+      "para": "grito",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "push",
+      "forca": 1.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5,
+       "suor": true
+      },
+      "expressao": "fechado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "direita"
+     }
     ]
    },
    "id": 19
@@ -224,8 +732,14 @@
    "texto": "Aqui eu entro um minuto. O seu cérebro está o tempo todo filtrando o mundo, jogando fora quase tudo o que os sentidos captam. Quando esse filtro falha, tudo chega ao mesmo tempo e no volume máximo. É exaustivo.",
    "quem": "cifrinho",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "E se o filtro falhar?"
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.2,
+     "rotulo": "O FILTRO",
+     "cor": "amarelo"
+    }
    },
    "id": 20
   },
@@ -242,44 +756,131 @@
   {
    "texto": "Fevereiro de mil oitocentos e oitenta e dois. Já recuperado, você caminha num parque de Budapeste ao pôr do sol, com um amigo, recitando um poema de Goethe. E, de repente, a ideia chega inteira: um motor que funciona com corrente alternada.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "universidade",
-     "hora": "dourado",
-     "figuras": [
-      {
-       "traje": "anos30",
-       "x": 860,
-       "pose": "andando",
-       "rosto": "neutro",
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 860,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 5
+       },
+       {
+        "traje": "anos30",
+        "x": 1160,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 31
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
        "seed": 5
       },
-      {
-       "traje": "comum",
-       "x": 1160,
-       "pose": "andando",
-       "rosto": "neutro",
-       "seed": 31
-      }
-     ]
-    }
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": false,
+      "para": "surpresa",
+      "quando": 0.6
+     }
+    ]
    },
    "id": 22
   },
   {
    "texto": "Você pega um graveto e desenha o motor na terra, para o amigo. Seis anos depois, patenteia exatamente aquele desenho.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "lampada"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "graveto",
+      "camera": "push",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 31,
+       "chapeu": "fedora"
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
    },
    "id": 23
   },
   {
    "texto": "É assim que você trabalha. Quase sem papel. Você monta a máquina na cabeça, liga, deixa rodar e depois volta para ver que peça gastou. Você escreveu que as máquinas sempre funcionavam do jeito que tinha imaginado.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "engrenagens"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.35
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "fechado",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 24
   },
@@ -290,63 +891,340 @@
     "ano": 1884
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "cidade",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 16
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "THOMAS EDISON",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
    },
    "id": 25
   },
   {
    "texto": "Edison te contrata. Segundo a sua versão, ele promete cinquenta mil dólares se você melhorar os geradores dele. Você trabalha meses, quase sem dormir, e consegue. Quando cobra, ele ri: Tesla, você não entende o nosso humor americano.",
    "animacao": {
-    "tipo": "citacao",
-    "texto": "Você não entende o nosso humor americano",
-    "autor": "Edison, segundo o relato de Tesla"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 700,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 5
+       },
+       {
+        "traje": "anos30",
+        "x": 1100,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 16
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 16
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.8
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.4
+     }
+    ]
    },
    "id": 26
   },
   {
    "texto": "Você pede demissão. Abre a sua própria empresa, e os sócios te passam a perna. Em mil oitocentos e oitenta e seis, o homem que vai iluminar o mundo está cavando valas em Nova York por dois dólares por dia.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "CAVANDO VALAS"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 5
+       },
+       {
+        "traje": "campones",
+        "x": 600,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 72,
+        "fundo": 0.2
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "US$ 2 POR DIA",
+        "x": 62,
+        "y": 30
+       }
+      ]
+     }
+    ]
    },
-   "lofi": "forte",
    "id": 27
   },
   {
-   "texto": "Mas a sorte vira. O empresário George Westinghouse compra as suas patentes. E começa a Guerra das Correntes: Edison com a contínua, você com a alternada. Você vence. A sua corrente ilumina a Feira Mundial de Chicago e leva a força das Cataratas do Niágara até a cidade de Buffalo.",
+   "texto": "Mas a sorte vira. O empresário George Westinghouse compra as suas patentes. E começa a Guerra das Correntes: Edison com a contínua, você com a alternada.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "cidade",
-     "hora": "noite",
-     "luz": true
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 17
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "GEORGE WESTINGHOUSE",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "A GUERRA DAS CORRENTES",
+      "sub": "Edison × Tesla"
+     }
+    ]
    },
    "id": 28
   },
   {
-   "texto": "Conta-se que, quando a empresa de Westinghouse estava quase quebrando, você rasgou o contrato que te pagaria royalties por cada cavalo de força vendido. Abriu mão de uma fortuna. Os historiadores discutem os detalhes. O dinheiro, você nunca viu.",
+   "texto": "Você vence. A sua corrente ilumina a Feira Mundial de Chicago e leva a força das Cataratas do Niágara até a cidade de Buffalo.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "balanca"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "forca": 1.3,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 29
   },
   {
-   "texto": "A energia que chega hoje na sua tomada, onde você carrega o celular, funciona do jeito que você imaginou naquele parque.",
+   "texto": "Conta-se que, quando a empresa de Westinghouse estava quase quebrando, você rasgou o contrato que te pagaria royalties por cada cavalo de força vendido. Abriu mão de uma fortuna. Os historiadores discutem os detalhes. O dinheiro, você nunca viu.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Corrente alternada",
-    "frase": "A energia da sua tomada",
-    "rotulo": "VOCÊ VENCEU"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "costeleta",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 17
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
    },
    "id": 30
+  },
+  {
+   "texto": "A energia que chega hoje na sua tomada, onde você carrega o celular, funciona do jeito que você imaginou naquele parque.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pull",
+      "luz": true,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "CORRENTE ALTERNADA",
+      "sub": "a energia da sua tomada"
+     }
+    ]
+   },
+   "id": 31
   },
   {
    "texto": "",
@@ -356,87 +1234,288 @@
     "titulo": "O número três"
    },
    "capitulo": "O número três",
-   "id": 31
+   "id": 32
   },
   {
    "texto": "Você vira uma celebridade. Faz demonstrações em que raios atravessam o seu corpo sem te ferir, e a plateia grita. Janta todas as noites no mesmo restaurante, na mesma mesa, na mesma hora.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "cidade",
-     "hora": "noite",
-     "figuras": [
-      {
-       "traje": "anos30",
-       "x": 960,
-       "pose": "apontando",
-       "rosto": "feliz",
-       "seed": 5
-      }
-     ],
-     "luz": true
-    }
-   },
-   "id": 32
-  },
-  {
-   "texto": "Mas a cabeça que via demais também não te deixa em paz. Você conta os passos quando anda. Dá três voltas no quarteirão antes de entrar num prédio.",
-   "animacao": {
-    "tipo": "ilustracao",
-    "nome": "ampulheta",
-    "texto": "3 VOLTAS"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "objeto": "raios",
+       "quando": 0.1,
+       "cor": "ciano",
+       "flash": true,
+       "fase": "raios"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 5
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 600,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 90,
+        "fundo": 0.3
+       },
+       {
+        "traje": "anos30",
+        "x": 1300,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 91,
+        "fundo": 0.3
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push"
+     }
+    ]
    },
    "id": 33
   },
   {
-   "texto": "No restaurante, limpa os talheres com dezoito guardanapos. Dezoito: divisível por três. Calcula o volume da sopa e da xícara de café antes de comer, ou não sente prazer na comida. O número do quarto de hotel também precisa ser divisível por três.",
+   "texto": "Mas a cabeça que via demais também não te deixa em paz. Você conta os passos quando anda. Dá três voltas no quarteirão antes de entrar num prédio.",
    "animacao": {
-    "tipo": "lista",
-    "itens": [
-     "Passos contados",
-     "3 voltas no quarteirão",
-     "18 guardanapos",
-     "Volume da sopa",
-     "Quarto divisível por 3"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 5
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "1 · 2 · 3",
+        "x": 62,
+        "y": 30
+       }
+      ]
+     }
     ]
    },
    "id": 34
   },
   {
-   "texto": "Você tem pavor de germes e evita apertar a mão das pessoas. E sente um nojo enorme de brincos de pérola. Segundo uma secretária, você mandou uma funcionária para casa por usar um.",
+   "texto": "No restaurante, limpa os talheres com dezoito guardanapos. Dezoito: divisível por três. Calcula o volume da sopa e da xícara de café antes de comer, ou não sente prazer na comida. O número do quarto de hotel também precisa ser divisível por três.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "PÉROLAS, NÃO"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "guardanapos",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "18",
+      "sub": "divisível por 3"
+     }
+    ]
    },
    "id": 35
   },
   {
-   "texto": "Você diz que dorme duas horas por noite. Nunca se casa. Diz que um inventor precisa de solidão, e que o casamento roubaria a sua energia.",
+   "texto": "Você tem pavor de germes e evita apertar a mão das pessoas. E sente um nojo enorme de brincos de pérola. Segundo uma secretária, você mandou uma funcionária para casa por usar um.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "tunel"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 19
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 36
+  },
+  {
+   "texto": "Você diz que dorme duas horas por noite. Nunca se casa. Diz que um inventor precisa de solidão, e que o casamento roubaria a sua energia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "fundo": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite"
+     }
+    ]
+   },
+   "id": 37
   },
   {
    "texto": "Aqui eu preciso ser honesto com você. Muitos especialistas dizem que Tesla, hoje, talvez recebesse um diagnóstico de transtorno obsessivo-compulsivo. Mas ninguém consegue diagnosticar alguém que morreu há oitenta anos.",
    "quem": "cifrinho",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "Dá pra diagnosticar?"
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "rotulo": "DÁ PRA DIAGNOSTICAR?",
+     "cor": "amarelo",
+     "giro": 0.6
+    }
    },
-   "id": 37
+   "id": 38
   },
   {
    "texto": "O que dá para dizer é: a mesma mente que via tudo também não conseguia desligar. O dom e o preço vinham juntos.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Mente que não desliga",
-    "frase": "O dom e o preço vêm juntos",
-    "rotulo": "O QUE DÁ PRA DIZER"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "NÃO DESLIGA"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 38
+   "id": 39
   },
   {
    "texto": "",
@@ -446,21 +1525,45 @@
     "titulo": "A queda"
    },
    "capitulo": "A queda",
-   "id": 39
+   "id": 40
   },
   {
    "texto": "Em mil oitocentos e noventa e cinco, o seu laboratório pega fogo. Anos de anotações, máquinas e testes viram cinza numa noite.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "cidade",
-     "hora": "noite",
-     "pessoa": "parada"
-    }
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "mao",
+      "luz": true,
+      "pessoa": "parada",
+      "forca": 1.4,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "para": "triste",
+      "quando": 0.4
+     }
+    ]
    },
-   "lofi": "forte",
-   "id": 40
+   "id": 41
   },
   {
    "texto": "Você se muda para Colorado Springs, no alto das montanhas, e constrói um laboratório gigante. Lá, cria raios artificiais de dezenas de metros, com estrondos ouvidos a quilômetros. E anuncia que captou sinais vindos de outro planeta.",
@@ -469,56 +1572,237 @@
     "ano": 1899
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cabeca/regiao",
-    "props": {
-     "regiao": "tudo",
-     "objeto": "raios",
-     "quando": 0.3,
-     "cor": "ciano",
-     "rotulo": "RAIOS ARTIFICIAIS",
-     "fase": "raios"
-    }
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "acampamento",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.35
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "objeto": "raios",
+       "quando": 0.1,
+       "cor": "ciano",
+       "rotulo": "RAIOS ARTIFICIAIS",
+       "flash": true,
+       "fase": "raios"
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
    },
-   "id": 41
+   "id": 42
   },
   {
    "texto": "Numa das experiências, você puxa tanta energia que queima o gerador da companhia elétrica da cidade. Colorado Springs fica no escuro, e você tem que pagar o conserto.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "cidade",
-     "hora": "noite",
-     "pessoa": "parada"
-    }
-   },
-   "lofi": "forte",
-   "id": 42
-  },
-  {
-   "texto": "Depois, sonha mais alto: uma torre enorme em Long Island, para mandar energia e mensagens sem fio para o mundo inteiro. O banqueiro J. P. Morgan para de financiar. A torre nunca funciona e acaba demolida.",
-   "animacao": {
-    "tipo": "ilustracao",
-    "nome": "raio"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "ate": 0.5
+     },
+     {
+      "tiro": "preto",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "cansado",
+      "quando": 0.4
+     }
+    ]
    },
    "id": 43
   },
   {
-   "texto": "Enquanto isso, o italiano Guglielmo Marconi manda um sinal de rádio pelo Atlântico e leva a fama, usando ideias que você tinha patenteado antes. Você assiste ao mundo celebrar outro homem.",
+   "texto": "Depois, sonha mais alto: uma torre enorme em Long Island, para mandar energia e mensagens sem fio para o mundo inteiro. O banqueiro J. P. Morgan para de financiar. A torre nunca funciona e acaba demolida.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "A FAMA FOI PRO OUTRO"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.75,
+       "seed": 18
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "J. P. MORGAN",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "raiva",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.4
+     }
+    ]
    },
    "id": 44
   },
   {
-   "texto": "Você segue anunciando invenções: um raio da morte, máquinas de terremoto, conversas com outros planetas. Os jornais adoram. Mas ninguém mais te dá dinheiro. Você troca de hotel em hotel, deixando contas para trás.",
+   "texto": "Enquanto isso, o italiano Guglielmo Marconi manda um sinal de rádio pelo Atlântico e leva a fama, usando ideias que você tinha patenteado antes. Você assiste ao mundo celebrar outro homem.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "SEM DINHEIRO"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 700,
+        "pose": "dancando",
+        "rosto": "riso",
+        "seed": 93
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1000,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 94
+       },
+       {
+        "traje": "anos30",
+        "x": 1400,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 5
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
    },
    "id": 45
+  },
+  {
+   "texto": "Você segue anunciando invenções: um raio da morte, máquinas de terremoto, conversas com outros planetas. Os jornais adoram. Mas ninguém mais te dá dinheiro. Você troca de hotel em hotel, deixando contas para trás.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 5
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 46
   },
   {
    "texto": "Em mil novecentos e trinta e um, no seu aniversário de setenta e cinco anos, você aparece na capa da revista Time. A partir daí, todo aniversário vira uma entrevista coletiva. Você recebe jornalistas no hotel e anuncia, a cada ano, uma invenção mais impossível que a outra.",
@@ -527,47 +1811,159 @@
     "titulo": "TIME",
     "autor": "Capa de 20 de julho de 1931",
     "ano": 1931,
-    "trecho": "Nikola Tesla, aos 75 anos: \"All the world's his power house.\""
-   },
-   "id": 46
-  },
-  {
-   "texto": "Os repórteres anotam tudo e saem rindo. O gênio virou personagem. E você parece não perceber, ou finge que não percebe.",
-   "animacao": {
-    "tipo": "mascote",
-    "texto": "Gênio ou personagem?"
+    "trecho": "Nikola Tesla, aos 75 anos: \"All the world's his power house.\"",
+    "destaque": "All the world's his power house."
    },
    "id": 47
   },
   {
-   "texto": "E você passa a cuidar de quem está sempre por perto: os pombos de Nova York. Alimenta centenas deles no parque, leva os doentes para o quarto e cuida de cada um.",
+   "texto": "Os repórteres anotam tudo e saem rindo. O gênio virou personagem. E você parece não perceber, ou finge que não percebe.",
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "quarto-hotel",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 31,
+       "chapeu": "fedora"
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 5
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
    },
    "id": 48
   },
   {
-   "texto": "Sobre uma pomba branca, você disse uma frase estranha: que a amava como um homem ama uma mulher.",
+   "texto": "E você passa a cuidar de quem está sempre por perto: os pombos de Nova York. Alimenta centenas deles no parque, leva os doentes para o quarto e cuida de cada um.",
    "animacao": {
-    "tipo": "citacao",
-    "texto": "Eu amava aquela pomba",
-    "autor": "Nikola Tesla, em relato ao jornalista John O'Neill"
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 5
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "pombo",
+      "camera": "push"
+     }
+    ]
    },
    "id": 49
   },
   {
+   "texto": "Sobre uma pomba branca, você disse uma frase estranha: que a amava como um homem ama uma mulher.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "“EU AMAVA AQUELA POMBA”",
+      "sub": "Tesla, ao jornalista John O'Neill"
+     }
+    ]
+   },
+   "id": 50
+  },
+  {
    "texto": "Quando ela morre, você conta que viu uma luz forte saindo dos olhos dela, mais forte que qualquer lâmpada do seu laboratório. E que, naquele momento, soube que o seu trabalho tinha acabado.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "tunel"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "pombo",
+      "camera": "push",
+      "flash": true,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 5
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.4
+     }
+    ]
    },
-   "lofi": "forte",
-   "id": 50
+   "id": 51
   },
   {
    "texto": "",
@@ -577,7 +1973,7 @@
     "titulo": "Quarto 3327"
    },
    "capitulo": "Quarto 3327",
-   "id": 51
+   "id": 52
   },
   {
    "texto": "Janeiro de mil novecentos e quarenta e três. Você tem oitenta e seis anos e mora sozinho no quarto 3327 do Hotel New Yorker. Três mil trezentos e vinte e sete: divisível por três. Quem paga o aluguel, há anos, é a empresa Westinghouse.",
@@ -586,31 +1982,95 @@
     "ano": 1943
    },
    "animacao": {
-    "tipo": "sobmedida",
-    "nome": "cenario/lugar",
-    "props": {
-     "lugar": "quarto-hotel",
-     "hora": "noite"
-    }
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.3
+     },
+     {
+      "tiro": "texto",
+      "texto": "3327",
+      "sub": "divisível por 3",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push"
+     }
+    ]
    },
-   "id": 52
+   "id": 53
   },
   {
    "texto": "No dia oito, uma camareira entra mesmo com o aviso de não perturbe na porta. Você está morto na cama. Morreu sozinho, devendo dinheiro, no dia anterior.",
    "animacao": {
-    "tipo": "carimbo",
-    "texto": "7 DE JANEIRO DE 1943"
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 20,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push",
+      "forca": 1.4,
+      "ate": 0.8
+     },
+     {
+      "tiro": "preto",
+      "texto": "7 DE JANEIRO DE 1943"
+     }
+    ]
    },
-   "lofi": "forte",
-   "id": 53
+   "id": 54
   },
   {
    "texto": "Dias depois, agentes do governo levam todos os seus papéis. É a Segunda Guerra, e ninguém sabe o que tem neles. Um engenheiro analisa tudo e diz que não há nada perigoso. Isso só alimenta as teorias.",
    "animacao": {
-    "tipo": "ilustracao",
-    "nome": "cadeado"
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "pull"
+     }
+    ]
    },
-   "id": 54
+   "id": 55
   },
   {
    "texto": "E, cinco meses depois da sua morte, a Suprema Corte dos Estados Unidos derruba uma patente importante de Marconi, em parte porque você tinha chegado antes. Você não estava lá para ver.",
@@ -619,9 +2079,10 @@
     "titulo": "Marconi Wireless Telegraph Co. v. United States",
     "autor": "Suprema Corte dos EUA",
     "ano": 1943,
-    "trecho": "The Marconi patent was invalid because it was anticipated by prior work, including that of Tesla."
+    "trecho": "The Marconi patent was invalid because it was anticipated by prior work, including that of Tesla.",
+    "destaque": "anticipated by prior work, including that of Tesla"
    },
-   "id": 55
+   "id": 56
   },
   {
    "texto": "",
@@ -631,15 +2092,39 @@
     "titulo": "E a sua cabeça?"
    },
    "capitulo": "E a sua cabeça?",
-   "id": 56
+   "id": 57
   },
   {
    "texto": "Você não era um mago. Era um homem com uma cabeça que funcionava diferente. E isso vale para muita gente ao seu redor, que vê o mundo de um jeito que você nem imagina.",
    "animacao": {
-    "tipo": "cena3d",
-    "nome": "cabeca"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca"
+     }
+    ]
    },
-   "id": 57
+   "id": 58
   },
   {
    "texto": "Faz o teste agora. Feche os olhos e imagine uma maçã.",
@@ -652,32 +2137,75 @@
     "a": "Nítida, com cor",
     "b": "Não vejo nada"
    },
-   "id": 58
+   "id": 59
   },
   {
    "texto": "Imagina.",
    "animacao": {
     "tipo": "contagem"
    },
-   "id": 59
+   "id": 60
   },
   {
    "texto": "Se você não viu nada, isso também tem nome: afantasia. Estudos estimam que algumas pessoas em cada cem são assim, e muitas só descobrem adultas. E se você viu uma maçã brilhando, com cor e sombra, você está mais perto da cabeça de Tesla do que imagina.",
    "animacao": {
-    "tipo": "conceito",
-    "nome": "Afantasia",
-    "frase": "A mente sem imagens",
-    "rotulo": "O OUTRO LADO"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "AFANTASIA",
+      "sub": "a mente sem imagens",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "HIPERFANTASIA"
+      }
+     }
+    ]
    },
-   "id": 60
+   "id": 61
   },
   {
    "texto": "Comenta aqui: de um a cinco, o quanto você viu a maçã?",
    "animacao": {
-    "tipo": "mascote",
-    "texto": "De 1 a 5?"
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#1A1A22",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 5
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "DE 1 A 5?",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.4
+     }
+    ]
    },
-   "id": 61
+   "id": 62
   },
   {
    "texto": "No próximo episódio: e se tirassem a parte da frente do seu cérebro... de propósito? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
@@ -685,7 +2213,7 @@
     "tipo": "encerramento"
    },
    "capitulo": "Próximo episódio",
-   "id": 62
+   "id": 63
   }
  ]
 }
