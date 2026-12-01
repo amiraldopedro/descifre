@@ -1,0 +1,68 @@
+{
+ "id": "s52",
+ "titulo": "Barra na cabeça",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "suspense1",
+ "cenas": [
+  {
+   "texto": "E se uma barra de ferro de seis quilos atravessasse a sua cabeça?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal-esq",
+     "objeto": "barra",
+     "quando": 0.55,
+     "fase": "barra"
+    }
+   },
+   "pausa": 0.3,
+   "id": 1
+  },
+  {
+   "texto": "Aconteceu com Phineas Gage, em mil oitocentos e quarenta e oito. A barra entrou embaixo do olho e saiu pelo topo da cabeça.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal-esq",
+     "quando": 0.4,
+     "rotulo": "LOBO FRONTAL"
+    }
+   },
+   "lofi": "forte",
+   "id": 2
+  },
+  {
+   "texto": "Minutos depois, ele estava sentado numa carroça, conversando. E disse ao médico: aqui tem trabalho suficiente pro senhor.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "ACORDADO",
+    "frase": "e conversando",
+    "rotulo": "MINUTOS DEPOIS"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Ele sobreviveu. Mas os amigos diziam que ele tinha virado outra pessoa: impaciente, grosso, sem freio nenhum.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "marionete",
+    "texto": "OUTRA PESSOA"
+   },
+   "id": 4
+  },
+  {
+   "texto": "O que a barra levou do cérebro dele? Tá no documentário completo do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ SOBREVIVERIA?"
+   },
+   "id": 5
+  }
+ ]
+}

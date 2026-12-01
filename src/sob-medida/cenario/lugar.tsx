@@ -11,7 +11,7 @@
  *   x em pixels (0..1920), fundo 0 (perto) .. 1 (longe), entra = proporção da fala em que aparece
  * props.multidao: {"n":14,"traje":"camponesa","pose":"dancando","rosto":"riso","entra":0.3,"intensidade":0.8,"contagio":true}
  *   (contagio: as pessoas começam a dançar uma de cada vez, da esquerda para a direita)
- * lugares extras: vila-medieval | vila-puritana | sala-radio | escola
+ * lugares extras: vila-medieval | vila-puritana | sala-radio | escola | ferrovia (1848) | quarto-hotel (NY 1943) | sala-cirurgia (anos 40)
  * As camadas andam em velocidades diferentes (o fundo mais devagar), então a cena nunca fica parada.
  */
 import React from "react";
@@ -344,6 +344,111 @@ const SalaRadio: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+
+/* ferrovia de 1848: corte na rocha, trilhos, pedras, fumaça da pólvora */
+const Ferrovia: React.FC<{ c: [string, string, string]; jan: string; f: number }> = ({ c, f }) => (
+  <g>
+    {/* paredão de rocha cortada à direita */}
+    <path d={`M1180 ${CHAO} L1240 420 L1340 360 L1460 300 L1620 330 L1760 280 L1960 300 L1960 ${CHAO} Z`} fill={c[1]} />
+    {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${1260 + i * 130} ${420 - i * 20} L${1300 + i * 130} ${CHAO}`} stroke={c[0]} strokeWidth={6} opacity={0.6} />)}
+    {/* furo de pólvora com a barra apoiada */}
+    <rect x={1300} y={CHAO - 60} width={26} height={60} fill="#05081C" />
+    <rect x={1310} y={CHAO - 210} width={8} height={170} fill="#8E97AA" transform="rotate(-8 1314 760)" />
+    {/* trilhos em perspectiva */}
+    <g stroke="#3A2A1E" strokeWidth={10}>
+      {Array.from({ length: 14 }).map((_, i) => <path key={i} d={`M${-100 + i * 150} ${CHAO + 40} L${-40 + i * 150} ${CHAO + 40}`} />)}
+    </g>
+    <path d={`M-300 ${CHAO + 30} L1260 ${CHAO + 30}`} stroke="#8E97AA" strokeWidth={6} />
+    <path d={`M-300 ${CHAO + 52} L1260 ${CHAO + 52}`} stroke="#8E97AA" strokeWidth={6} />
+    {/* pedras soltas */}
+    {Array.from({ length: 9 }).map((_, i) => <ellipse key={i} cx={200 + i * 120 + rnd(`fp${i}`) * 60} cy={CHAO + 8} rx={26 + rnd(`fr${i}`) * 30} ry={14 + rnd(`fs${i}`) * 10} fill={c[1]} />)}
+    {/* fumaça subindo do furo */}
+    {Array.from({ length: 6 }).map((_, i) => {
+      const t = ((f + i * 22) % 130) / 130;
+      return <circle key={i} cx={1314 + Math.sin(t * 6 + i) * 30} cy={CHAO - 80 - t * 360} r={30 + t * 70} fill="#C9C2B0" opacity={(1 - t) * 0.28} />;
+    })}
+    {/* carroça de bois parada */}
+    <g transform="translate(260 650)" fill={c[1]}>
+      <rect x={0} y={60} width={260} height={70} rx={6} />
+      <circle cx={50} cy={150} r={40} fill="none" stroke={c[1]} strokeWidth={12} />
+      <circle cx={210} cy={150} r={40} fill="none" stroke={c[1]} strokeWidth={12} />
+      <path d="M260 100 L360 110" stroke={c[1]} strokeWidth={10} />
+      <ellipse cx={420} cy={110} rx={70} ry={40} />
+      <circle cx={490} cy={95} r={24} />
+    </g>
+  </g>
+);
+
+/* quarto de hotel em Nova York, 1943: janela com prédios, cama, pombo no parapeito */
+const QuartoHotel: React.FC<{ f: number }> = ({ f }) => {
+  const fundo = "#141C46", parede = "#22306B", chao = "#3A2A1E";
+  return (
+    <g>
+      <rect width={W} height={H} fill={fundo} />
+      <rect x={0} y={0} width={W} height={CHAO - 60} fill={parede} />
+      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <rect key={i} x={i * 250} y={0} width={4} height={CHAO - 60} fill="#1C2860" />)}
+      <rect x={0} y={CHAO - 60} width={W} height={H - CHAO + 60} fill={chao} />
+      {/* janela grande */}
+      <rect x={1080} y={150} width={600} height={500} fill="#0A1030" />
+      <g>
+        {[0, 1, 2, 3, 4, 5].map((i) => (
+          <g key={i}>
+            <rect x={1090 + i * 100} y={330 - (i % 3) * 70} width={86} height={330} fill="#16205A" />
+            <Janelas x={1100 + i * 100} y={350 - (i % 3) * 70} cols={4} lins={9} dx={18} dy={30} w={10} h={14} cor="#FFD27A" seed={`h${i}`} f={f} acesas={0.4} />
+          </g>
+        ))}
+      </g>
+      <path d="M1380 150 V650 M1080 400 H1680" stroke="#3A2A1E" strokeWidth={14} />
+      <rect x={1060} y={140} width={640} height={16} fill="#3A2A1E" />
+      <rect x={1060} y={644} width={640} height={22} fill="#4A3424" />
+      {/* pombo branco no parapeito */}
+      <g transform={`translate(1520 ${618 + Math.abs(Math.sin(f / 18)) * -4})`} fill="#F4F2EA">
+        <ellipse cx={0} cy={0} rx={34} ry={20} />
+        <circle cx={30} cy={-16} r={12} />
+        <path d="M40 -16 L54 -12 L40 -10 Z" fill="#E0A040" />
+        <path d="M-30 -4 L-62 6 L-30 10 Z" />
+      </g>
+      {/* cama de solteiro e criado-mudo */}
+      <rect x={180} y={640} width={720} height={170} rx={12} fill="#E8E4D8" />
+      <rect x={180} y={600} width={720} height={70} rx={10} fill="#7A2E3A" />
+      <rect x={150} y={480} width={50} height={360} rx={8} fill="#4A3424" />
+      <rect x={210} y={560} width={180} height={60} rx={20} fill="#FFFFFF" />
+      <rect x={940} y={640} width={110} height={180} fill="#4A3424" />
+      <circle cx={995} cy={600} r={30} fill="#FFE7B0" opacity={0.85} />
+      <circle cx={995} cy={600} r={160} fill="url(#brilho)" opacity={0.5} />
+    </g>
+  );
+};
+
+/* sala de cirurgia dos anos 1940: azulejos, foco cirúrgico, maca e bandeja */
+const SalaCirurgia: React.FC<{ f: number }> = ({ f }) => {
+  const parede = "#1E3A5A", azulejo = "#24476B";
+  return (
+    <g>
+      <rect width={W} height={H} fill="#0E1C34" />
+      <rect x={0} y={0} width={W} height={CHAO - 40} fill={parede} />
+      {Array.from({ length: 24 }).map((_, i) => <path key={`v${i}`} d={`M${i * 82} 0 V${CHAO - 40}`} stroke={azulejo} strokeWidth={3} />)}
+      {Array.from({ length: 10 }).map((_, i) => <path key={`h${i}`} d={`M0 ${i * 82} H${W}`} stroke={azulejo} strokeWidth={3} />)}
+      <rect x={0} y={CHAO - 40} width={W} height={H} fill="#0B1528" />
+      {/* maca */}
+      <rect x={560} y={640} width={800} height={50} rx={10} fill="#C9D3E0" />
+      <rect x={600} y={690} width={20} height={160} fill="#6E7B92" />
+      <rect x={1300} y={690} width={20} height={160} fill="#6E7B92" />
+      <rect x={600} y={600} width={200} height={50} rx={22} fill="#F2F4F8" />
+      {/* bandeja com instrumentos */}
+      <rect x={1430} y={560} width={260} height={18} fill="#9AA6BA" />
+      <rect x={1550} y={578} width={14} height={270} fill="#6E7B92" />
+      {[0, 1, 2, 3].map((i) => <rect key={i} x={1450 + i * 58} y={548} width={40} height={6} rx={3} fill="#E6ECF4" />)}
+      <rect x={1460} y={540} width={8} height={10} fill="#3A2A1E" />
+      {/* foco cirúrgico redondo */}
+      <rect x={958} y={0} width={6} height={150} fill="#05081C" />
+      <ellipse cx={960} cy={190} rx={150} ry={50} fill="#2A3550" />
+      <ellipse cx={960} cy={205} rx={120} ry={30} fill="#FFF6DA" opacity={0.9 + 0.1 * Math.sin(f / 7)} />
+      <polygon points={`850,215 1070,215 ${1400},${H} ${520},${H}`} fill="url(#cone)" />
+    </g>
+  );
+};
+
 /* interiores: parede, chão em perspectiva, luz pendurada */
 const Interior: React.FC<{ tipo: "laboratorio" | "corredor"; hora: Hora; f: number }> = ({ tipo, f }) => {
   const balanco = Math.sin(f / 28) * 4;
@@ -417,7 +522,7 @@ const Lugar: React.FC<PropsSobMedida> = ({ dur, fala, props }) => {
   const t = f / Math.max(1, dur);
   // parallax: perto anda mais que longe
   const px = (k: number) => -t * 120 * k;
-  const interno = lugar === "laboratorio" || lugar === "corredor" || lugar === "sala-radio";
+  const interno = ["laboratorio", "corredor", "sala-radio", "quarto-hotel", "sala-cirurgia"].includes(lugar);
   const pessoa = props.pessoa as string | undefined;
   const xPessoa = pessoa === "andando" ? interpolate(t, [0, 1], [-120, W + 120]) : 1460;
   return (
@@ -453,7 +558,7 @@ const Lugar: React.FC<PropsSobMedida> = ({ dur, fala, props }) => {
         </defs>
         {interno ? (
           <g transform={`translate(${px(0.4)} 0) scale(${1.08 + t * 0.05})`} style={{ transformOrigin: "960px 540px" }}>
-            {lugar === "sala-radio" ? <SalaRadio f={f} /> : <Interior tipo={lugar as "laboratorio" | "corredor"} hora={hora} f={f} />}
+            {lugar === "sala-radio" ? <SalaRadio f={f} /> : lugar === "quarto-hotel" ? <QuartoHotel f={f} /> : lugar === "sala-cirurgia" ? <SalaCirurgia f={f} /> : <Interior tipo={lugar as "laboratorio" | "corredor"} hora={hora} f={f} />}
           </g>
         ) : (
           <>
@@ -466,7 +571,7 @@ const Lugar: React.FC<PropsSobMedida> = ({ dur, fala, props }) => {
             </g>
             <g transform={`translate(${px(0.35)} 0)`}>
               <Morros y={760} amp={70} cor={c[0]} seed="meio" />
-              {!["cidade", "acampamento", "vila-medieval", "vila-puritana"].includes(lugar) && Array.from({ length: 16 }).map((_, i) => <Arvore key={i} x={i * 140 - 40} base={CHAO - 10} h={110 + rnd(`ar${i}`) * 70} cor={c[0]} />)}
+              {!["cidade", "acampamento", "vila-medieval", "vila-puritana", "ferrovia"].includes(lugar) && Array.from({ length: 16 }).map((_, i) => <Arvore key={i} x={i * 140 - 40} base={CHAO - 10} h={110 + rnd(`ar${i}`) * 70} cor={c[0]} />)}
             </g>
             <g transform={`translate(${px(0.6)} 0)`}>
               {lugar === "universidade" && <Universidade c={c} jan={jan} f={f} />}
@@ -477,6 +582,7 @@ const Lugar: React.FC<PropsSobMedida> = ({ dur, fala, props }) => {
               {lugar === "vila-medieval" && <VilaMedieval c={c} jan={jan} f={f} />}
               {lugar === "vila-puritana" && <VilaPuritana c={c} jan={jan} f={f} />}
               {lugar === "escola" && <Escola c={c} jan={jan} f={f} />}
+              {lugar === "ferrovia" && <Ferrovia c={c} jan={jan} f={f} />}
             </g>
             <g transform={`translate(${px(1)} 0)`}>
               <rect x={-300} y={CHAO} width={W + 900} height={H - CHAO} fill={c[2]} />

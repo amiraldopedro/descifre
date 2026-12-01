@@ -1,0 +1,83 @@
+{
+ "id": "s55",
+ "titulo": "Acordar às 3 da manhã",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você acorda às três da manhã e não consegue mais dormir?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "efeito": "alerta",
+     "camera": "aproxima",
+     "entra": 0.5
+    }
+   },
+   "pausa": 0.3,
+   "id": 1
+  },
+  {
+   "texto": "Na segunda metade da noite, o seu sono fica mais leve. Qualquer barulho ou pensamento te puxa pra fora.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "SONO LEVE",
+    "frase": "segunda metade da noite",
+    "rotulo": "MOTIVO 1"
+   },
+   "id": 2
+  },
+  {
+   "texto": "E perto do amanhecer, o corpo começa a liberar cortisol, o hormônio que te prepara pra acordar. Às vezes, ele chega cedo demais.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "rotulo": "CORTISOL ↑",
+     "cor_rotulo": "vermelho",
+     "camera": "rosto",
+     "entra": 0.3
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "O pior erro é olhar o relógio. Fazer a conta de quanto falta deixa o cérebro em alerta. Vira o relógio pra parede.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "celular",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "efeito": "raio",
+     "camera": "rosto",
+     "entra": 0.2
+    }
+   },
+   "id": 4
+  },
+  {
+   "texto": "Comenta que horas você acorda. E o que dormir só seis horas faz com o seu cérebro tá no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUE HORAS VOCÊ ACORDA?"
+   },
+   "id": 5
+  }
+ ]
+}

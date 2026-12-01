@@ -1,0 +1,383 @@
+{
+ "id": "012",
+ "titulo": "E se fizessem uma lobotomia em você?",
+ "trilha": "tenso",
+ "voz": "pt-BR-AntonioNeural",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você está deitado numa sala. Um médico encosta dois eletrodos na sua testa.",
+   "capitulo": "Abertura",
+   "id": 1,
+   "previa": 13,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "O choque te apaga. Ele levanta a sua pálpebra e encosta um instrumento fino, parecido com um picador de gelo, em cima do seu olho.",
+   "lofi": "forte",
+   "id": 2,
+   "previa": 14,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Dez minutos depois, você está liberado. Mas não volta para casa inteiro.",
+   "id": 3,
+   "previa": 24,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Esta é a história real da cirurgia que ganhou um Prêmio Nobel e destruiu milhares de vidas.",
+   "animacao": {
+    "tipo": "titulo",
+    "texto": "E se fizessem uma lobotomia em você?"
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "Uma ideia premiada"
+   },
+   "capitulo": "Uma ideia premiada",
+   "id": 6
+  },
+  {
+   "texto": "Mil novecentos e trinta e cinco. O neurologista português Egas Moniz ouve, num congresso, o relato de uma experiência com chimpanzés. Depois de perderem parte da frente do cérebro, os animais pareciam mais calmos.",
+   "local": {
+    "texto": "Lisboa, Portugal",
+    "ano": 1935
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "hospital",
+     "hora": "dourado"
+    }
+   },
+   "id": 7
+  },
+  {
+   "texto": "Ele decide tentar em pessoas. Um cirurgião faz furos no crânio de pacientes de um hospital psiquiátrico e injeta álcool para destruir as ligações da parte da frente do cérebro. Depois, passam a cortar com um instrumento próprio.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "acao": "apagar",
+     "quando": 0.45,
+     "rotulo": "LIGAÇÕES CORTADAS"
+    }
+   },
+   "id": 8
+  },
+  {
+   "texto": "Moniz chama a operação de leucotomia. E, em mil novecentos e quarenta e nove, ganha o Prêmio Nobel de Medicina por ela.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "PRÊMIO NOBEL, 1949"
+   },
+   "id": 9
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "O médico do picador"
+   },
+   "capitulo": "O médico do picador",
+   "id": 10
+  },
+  {
+   "texto": "Do outro lado do oceano, um médico americano lê o trabalho e fica fascinado. O nome dele é Walter Freeman.",
+   "local": {
+    "texto": "Washington, Estados Unidos",
+    "ano": 1936
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "governo",
+     "hora": "noite"
+    }
+   },
+   "id": 11
+  },
+  {
+   "texto": "Ele e o neurocirurgião James Watts começam a operar nos Estados Unidos e rebatizam a cirurgia de lobotomia. Mas abrir o crânio exige cirurgião, sala de cirurgia e tempo. Freeman quer algo mais rápido.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "engrenagens"
+   },
+   "id": 12
+  },
+  {
+   "texto": "Em mil novecentos e quarenta e seis, ele cria a lobotomia pelo olho. Segundo o filho dele, os primeiros testes foram feitos com um picador de gelo da cozinha da família.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "sala-cirurgia",
+     "hora": "noite"
+    }
+   },
+   "id": 13
+  },
+  {
+   "texto": "Funciona assim: um choque elétrico para apagar o paciente. A ponta encostada em cima do olho. Uma martelada para atravessar o osso fino. Um movimento para os lados. Depois, o outro olho.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "objeto": "picador",
+     "acao": "apagar",
+     "quando": 0.35,
+     "rotulo": "LOBOTOMIA TRANSORBITAL",
+     "fase": "picador"
+    }
+   },
+   "id": 14
+  },
+  {
+   "texto": "Freeman faz isso no consultório, sem cirurgião, às vezes em menos de dez minutos. O parceiro dele, Watts, fica horrorizado e rompe a parceria.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "10 MINUTOS"
+   },
+   "lofi": "forte",
+   "id": 15
+  },
+  {
+   "texto": "Freeman então pega a estrada. Dirige de hospital em hospital pelo país, ensinando e operando. Em alguns dias, faz dezenas de lobotomias seguidas.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "hospital",
+     "hora": "noite",
+     "pessoa": "andando"
+    }
+   },
+   "id": 16
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "Quem estava na maca"
+   },
+   "capitulo": "Quem estava na maca",
+   "id": 17
+  },
+  {
+   "texto": "Quem recebia a cirurgia? Pacientes com esquizofrenia e depressão grave, sim. Mas também gente considerada difícil. Pessoas agressivas, teimosas, mulheres vistas como rebeldes demais. Até crianças.",
+   "animacao": {
+    "tipo": "lista",
+    "itens": [
+     "Esquizofrenia",
+     "Depressão grave",
+     "Gente \"difícil\"",
+     "Mulheres \"rebeldes\"",
+     "Crianças"
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Rosemary Kennedy, irmã do futuro presidente John Kennedy, tinha vinte e três anos quando o pai autorizou a cirurgia, em mil novecentos e quarenta e um. Ela saiu sem conseguir andar nem falar direito. Viveu o resto da vida numa instituição.",
+   "local": {
+    "texto": "Washington",
+    "ano": 1941
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "hospital",
+     "hora": "noite",
+     "figuras": [
+      {
+       "traje": "anos30mulher",
+       "x": 960,
+       "pose": "parado",
+       "rosto": "preocupado",
+       "seed": 8
+      }
+     ]
+    }
+   },
+   "id": 19
+  },
+  {
+   "texto": "E há um menino que sobreviveu para contar. Em mil novecentos e sessenta, Howard Dully tinha doze anos. A madrasta dizia que ele era desobediente e vivia sonhando acordado. Freeman o operou.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "sala-cirurgia",
+     "hora": "noite"
+    }
+   },
+   "id": 20
+  },
+  {
+   "texto": "Décadas depois, já adulto, Howard encontrou a própria ficha médica e escreveu um livro. Contou que passou a vida se sentindo diferente, como se faltasse alguma coisa, sem saber o quê.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Howard Dully",
+    "frase": "Operado aos 12 anos",
+    "rotulo": "O QUE ELE CONTOU"
+   },
+   "id": 21
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "O que a cirurgia levava"
+   },
+   "capitulo": "O que a cirurgia levava",
+   "id": 22
+  },
+  {
+   "texto": "Aqui eu explico. A lobotomia cortava as ligações entre a frente do cérebro e o resto. A pessoa parava de se agitar, sim. Mas também parava de planejar, de se importar, de sentir as coisas com profundidade.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "O que ela cortava?"
+   },
+   "id": 23
+  },
+  {
+   "texto": "É o mesmo freio que a barra de ferro tirou de Phineas Gage, no primeiro episódio da série. Só que, desta vez, de propósito.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "acao": "apagar",
+     "quando": 0.2,
+     "rotulo": "O FREIO DESLIGADO"
+    }
+   },
+   "id": 24
+  },
+  {
+   "texto": "Os hospícios estavam lotados, não existiam remédios, e muitas famílias estavam desesperadas. Por isso tanta gente aplaudiu. Freeman dizia que os pacientes ficavam mais tranquilos. E ficavam. Muitos, para sempre.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Calma não é cura",
+    "frase": "Quieto não quer dizer melhor",
+    "rotulo": "A ARMADILHA"
+   },
+   "id": 25
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O fim"
+   },
+   "capitulo": "O fim",
+   "id": 26
+  },
+  {
+   "texto": "Na década de cinquenta, chega um remédio, a clorpromazina, que acalma sem destruir. A lobotomia começa a desaparecer.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "balanca"
+   },
+   "id": 27
+  },
+  {
+   "texto": "Freeman continua operando até mil novecentos e sessenta e sete, quando uma paciente morre de hemorragia na terceira lobotomia que ele fez nela. Ele é proibido de operar.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "PROIBIDO"
+   },
+   "lofi": "forte",
+   "id": 28
+  },
+  {
+   "texto": "Ao todo, ele fez cerca de três mil e quinhentas lobotomias. Só nos Estados Unidos, foram por volta de quarenta mil.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "40 mil",
+    "frase": "Lobotomias nos Estados Unidos",
+    "rotulo": "O TAMANHO"
+   },
+   "id": 29
+  },
+  {
+   "texto": "Até hoje, há famílias pedindo que o Prêmio Nobel de Egas Moniz seja retirado. Ele nunca foi.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "cadeado"
+   },
+   "id": 30
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 31
+  },
+  {
+   "texto": "A lição não é só sobre um médico ruim. É sobre como uma ideia errada, com prêmio, manchete e aplauso, pode passar por ciência durante décadas.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao"
+   },
+   "id": 32
+  },
+  {
+   "texto": "E é sobre aquela parte da sua cabeça, logo atrás da testa. A parte que planeja, que se importa, que sente. A parte que faz você ser você. Agora você sabe o que acontece quando ela é desligada.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "cabeca"
+   },
+   "id": 33
+  },
+  {
+   "texto": "Me conta nos comentários: qual história te assustou mais, a barra de Gage ou o picador de Freeman?",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "Gage ou Freeman?"
+   },
+   "id": 34
+  },
+  {
+   "texto": "No próximo episódio: e se você nunca mais conseguisse guardar nenhuma lembrança nova? Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 35
+  }
+ ]
+}

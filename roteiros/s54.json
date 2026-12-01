@@ -1,0 +1,69 @@
+{
+ "id": "s54",
+ "titulo": "Lobotomia pelo olho",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "suspense1",
+ "cenas": [
+  {
+   "texto": "E se um médico enfiasse um picador em cima do seu olho... e chamasse isso de tratamento?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "objeto": "picador",
+     "quando": 0.45,
+     "fase": "picador"
+    }
+   },
+   "pausa": 0.3,
+   "id": 1
+  },
+  {
+   "texto": "Era a lobotomia pelo olho, de Walter Freeman. Um choque pra apagar, uma martelada pra furar o osso, e dez minutos depois você ia pra casa.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "acao": "apagar",
+     "quando": 0.3,
+     "rotulo": "10 MINUTOS"
+    }
+   },
+   "lofi": "forte",
+   "id": 2
+  },
+  {
+   "texto": "A versão original deu ao português Egas Moniz o Prêmio Nobel de Medicina, em mil novecentos e quarenta e nove.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "NOBEL 1949",
+    "frase": "e nunca foi retirado",
+    "rotulo": "ACREDITE"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Só nos Estados Unidos foram umas quarenta mil pessoas. Até um menino de doze anos.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao",
+    "texto": "40 MIL"
+   },
+   "id": 4
+  },
+  {
+   "texto": "O que essa cirurgia tirava de você? Tá no documentário completo do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ SABIA?"
+   },
+   "id": 5
+  }
+ ]
+}

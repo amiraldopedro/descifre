@@ -1,0 +1,72 @@
+{
+ "id": "s56",
+ "titulo": "Efeito da porta",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "curioso1",
+ "cenas": [
+  {
+   "texto": "Você vai até a cozinha, entra... e esquece o que foi buscar?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "acesa",
+     "pose": "andando",
+     "efeito": "pergunta",
+     "camera": "orbita",
+     "entra": 0.6
+    }
+   },
+   "pausa": 0.3,
+   "id": 1
+  },
+  {
+   "texto": "A culpa é da porta. Pesquisadores descobriram que passar por uma porta faz o cérebro fechar um capítulo.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "EFEITO DA PORTA",
+    "frase": "a porta fecha o capítulo",
+    "rotulo": "TEM NOME"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Num estudo de 2011, quem atravessava uma porta esquecia mais do que quem andava a mesma distância sem porta.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "cadeado",
+    "texto": "MEMÓRIA APAGADA"
+   },
+   "id": 3
+  },
+  {
+   "texto": "O truque: volta pro lugar onde você teve a ideia. O cérebro reabre o capítulo e a lembrança volta.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "acesa",
+     "pose": "em-pe",
+     "efeito": "brilho",
+     "camera": "rosto",
+     "entra": 0.4
+    }
+   },
+   "id": 4
+  },
+  {
+   "texto": "Marca aquele amigo que vive esquecendo. E as outras mentiras do seu cérebro tão no vídeo do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "ACONTECE COM VOCÊ?"
+   },
+   "id": 5
+  }
+ ]
+}

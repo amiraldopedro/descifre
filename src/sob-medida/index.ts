@@ -34,18 +34,19 @@ import * as m30 from "./008/monstro";
 import * as m31 from "./008/onda";
 import * as m32 from "./008/samaritano";
 import * as m33 from "./anima/quarto";
-import * as m34 from "./cenario/lugar";
-import * as m35 from "./criacao/estilos";
-import * as m36 from "./d02/elevador";
-import * as m37 from "./d02/linhas-asch";
-import * as m38 from "./d03/gerador";
-import * as m39 from "./ilusao/escolha";
-import * as m40 from "./ilusao/passos";
-import * as m41 from "./ilusao/vaso";
-import * as m42 from "./ilustra/galeria";
-import * as m43 from "./mapa/voo";
-import * as m44 from "./social/bateria";
-import * as m45 from "./sono/posicoes";
+import * as m34 from "./cabeca/regiao";
+import * as m35 from "./cenario/lugar";
+import * as m36 from "./criacao/estilos";
+import * as m37 from "./d02/elevador";
+import * as m38 from "./d02/linhas-asch";
+import * as m39 from "./d03/gerador";
+import * as m40 from "./ilusao/escolha";
+import * as m41 from "./ilusao/passos";
+import * as m42 from "./ilusao/vaso";
+import * as m43 from "./ilustra/galeria";
+import * as m44 from "./mapa/voo";
+import * as m45 from "./social/bateria";
+import * as m46 from "./sono/posicoes";
 export const SOB_MEDIDA: Record<string, ModuloSobMedida> = {
   "002/ancora": m0 as ModuloSobMedida,
   "002/gorila": m1 as ModuloSobMedida,
@@ -81,16 +82,17 @@ export const SOB_MEDIDA: Record<string, ModuloSobMedida> = {
   "008/onda": m31 as ModuloSobMedida,
   "008/samaritano": m32 as ModuloSobMedida,
   "anima/quarto": m33 as ModuloSobMedida,
-  "cenario/lugar": m34 as ModuloSobMedida,
-  "criacao/estilos": m35 as ModuloSobMedida,
-  "d02/elevador": m36 as ModuloSobMedida,
-  "d02/linhas-asch": m37 as ModuloSobMedida,
-  "d03/gerador": m38 as ModuloSobMedida,
-  "ilusao/escolha": m39 as ModuloSobMedida,
-  "ilusao/passos": m40 as ModuloSobMedida,
-  "ilusao/vaso": m41 as ModuloSobMedida,
-  "ilustra/galeria": m42 as ModuloSobMedida,
-  "mapa/voo": m43 as ModuloSobMedida,
-  "social/bateria": m44 as ModuloSobMedida,
-  "sono/posicoes": m45 as ModuloSobMedida,
+  "cabeca/regiao": m34 as ModuloSobMedida,
+  "cenario/lugar": m35 as ModuloSobMedida,
+  "criacao/estilos": m36 as ModuloSobMedida,
+  "d02/elevador": m37 as ModuloSobMedida,
+  "d02/linhas-asch": m38 as ModuloSobMedida,
+  "d03/gerador": m39 as ModuloSobMedida,
+  "ilusao/escolha": m40 as ModuloSobMedida,
+  "ilusao/passos": m41 as ModuloSobMedida,
+  "ilusao/vaso": m42 as ModuloSobMedida,
+  "ilustra/galeria": m43 as ModuloSobMedida,
+  "mapa/voo": m44 as ModuloSobMedida,
+  "social/bateria": m45 as ModuloSobMedida,
+  "sono/posicoes": m46 as ModuloSobMedida,
 };

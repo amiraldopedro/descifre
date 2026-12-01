@@ -1,0 +1,69 @@
+{
+ "id": "s57",
+ "titulo": "Arrepio com música",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você já se arrepiou inteiro ouvindo uma música?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "objeto": "raios",
+     "quando": 0.5,
+     "cor": "amarelo",
+     "fase": "raios"
+    }
+   },
+   "pausa": 0.3,
+   "id": 1
+  },
+  {
+   "texto": "Isso se chama frisson. E não acontece com todo mundo: entre metade e dois terços das pessoas sentem.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "FRISSON",
+    "frase": "o arrepio da música",
+    "rotulo": "TEM NOME"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Um estudo de 2011 viu o que acontece: o cérebro solta dopamina, a mesma da comida e da recompensa. E solta antes do refrão, só de esperar por ele.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "DOPAMINA"
+   },
+   "id": 3
+  },
+  {
+   "texto": "É por isso que a mesma parte da música te arrepia toda vez. O seu cérebro já sabe que ela tá chegando.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.2,
+     "cor": "amarelo",
+     "rotulo": "RECOMPENSA"
+    }
+   },
+   "id": 4
+  },
+  {
+   "texto": "Comenta a música que te arrepia. E por que a música gruda na cabeça tá no próximo vídeo.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUAL MÚSICA?"
+   },
+   "id": 5
+  }
+ ]
+}

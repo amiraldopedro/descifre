@@ -1,0 +1,31 @@
+{
+ "id": "s58",
+ "titulo": "Fila do lado",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "curioso1",
+ "cenas": [
+  {
+   "texto": "Você JURA que a fila do lado anda mais rápido. Não anda. Você só passa mais tempo sendo ultrapassado do que ultrapassando, e o cérebro guarda o que IRRITA.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 44100,
+    "reposts": 3300,
+    "reacao": "apontar",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "As outras mentiras que o seu cérebro te conta tão no vídeo do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "TE PEGOU?"
+   },
+   "id": 2
+  }
+ ]
+}

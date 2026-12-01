@@ -1258,6 +1258,36 @@
    "vol": 0.8
   }
  ],
+ "cabeca/regiao": [
+  {
+   "som": "whoosh_lento",
+   "p": 0.0,
+   "vol": 0.5
+  },
+  {
+   "som": "impacto",
+   "p": 0.35,
+   "vol": 0.9,
+   "fase": "barra"
+  },
+  {
+   "som": "zap",
+   "p": 0.35,
+   "vol": 0.8,
+   "fase": "raios"
+  },
+  {
+   "som": "mecanico",
+   "p": 0.35,
+   "vol": 0.6,
+   "fase": "picador"
+  },
+  {
+   "som": "brilho",
+   "p": 0.5,
+   "vol": 0.6
+  }
+ ],
  "cenario/lugar": [
   {
    "som": "whoosh",

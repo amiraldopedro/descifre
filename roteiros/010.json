@@ -1,0 +1,567 @@
+{
+ "id": "010",
+ "titulo": "E se você fosse Phineas Gage?",
+ "trilha": "tenso",
+ "voz": "pt-BR-AntonioNeural",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você está de pé numa pedreira, com uma barra de ferro na mão.",
+   "capitulo": "Abertura",
+   "id": 1,
+   "previa": 8,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Um segundo depois, essa barra atravessa a sua cabeça.",
+   "lofi": "forte",
+   "id": 2,
+   "previa": 15,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "E você continua acordado. Conversando.",
+   "id": 3,
+   "previa": 17,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Mas a pessoa que levantou daquele chão... já não era você.",
+   "id": 4,
+   "previa": 27,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Esta é a história real do homem que sobreviveu a uma barra de ferro no cérebro. E do que ela revelou sobre quem você é.",
+   "animacao": {
+    "tipo": "titulo",
+    "texto": "E se você fosse Phineas Gage?"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 6
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O melhor capataz da ferrovia"
+   },
+   "capitulo": "O melhor capataz da ferrovia",
+   "id": 7
+  },
+  {
+   "texto": "Volta um pouco. Você tem vinte e cinco anos. É o ano de mil oitocentos e quarenta e oito, em Cavendish, uma cidadezinha no estado de Vermont, nos Estados Unidos. Você chefia uma turma que abre caminho na rocha para uma estrada de ferro.",
+   "local": {
+    "texto": "Cavendish, Vermont",
+    "ano": 1848
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "ferrovia",
+     "hora": "dourado",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 1000,
+       "pose": "parado",
+       "rosto": "neutro",
+       "seed": 7
+      }
+     ]
+    }
+   },
+   "id": 8
+  },
+  {
+   "texto": "Os seus chefes dizem que você é o capataz mais eficiente e capaz da empresa. Você é calmo, educado, sabe lidar com gente. Os homens da sua turma te respeitam.",
+   "animacao": {
+    "tipo": "citacao",
+    "texto": "O mais eficiente e capaz",
+    "autor": "Seus chefes, segundo o médico John Harlow"
+   },
+   "id": 9
+  },
+  {
+   "texto": "O trabalho é perigoso. Você faz um furo na rocha, enche de pólvora, cobre com areia e soca tudo com uma barra de ferro. Depois acende o pavio e corre.",
+   "animacao": {
+    "tipo": "lista",
+    "itens": [
+     "Furar a rocha",
+     "Encher de pólvora",
+     "Cobrir com areia",
+     "Socar com a barra",
+     "Acender e correr"
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "A sua barra foi feita sob medida: um metro e dez de comprimento, três centímetros de grossura e seis quilos. Numa das pontas, ela afina como uma lança.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "1,10 m · 6 kg",
+    "frase": "A sua barra de socar",
+    "rotulo": "A FERRAMENTA"
+   },
+   "id": 11
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "Quatro e meia da tarde"
+   },
+   "capitulo": "Quatro e meia da tarde",
+   "id": 12
+  },
+  {
+   "texto": "Treze de setembro de mil oitocentos e quarenta e oito, quatro e meia da tarde. Você está socando a pólvora de mais um furo. Alguém te chama. Você vira a cabeça por um segundo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "ferrovia",
+     "hora": "dourado",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 1180,
+       "pose": "ouvindo",
+       "rosto": "neutro",
+       "seed": 7
+      },
+      {
+       "traje": "campones",
+       "x": 520,
+       "pose": "apontando",
+       "rosto": "neutro",
+       "seed": 12,
+       "fundo": 0.4
+      }
+     ]
+    }
+   },
+   "id": 13
+  },
+  {
+   "texto": "A areia ainda não estava no furo. O ferro raspa na pedra, solta uma faísca... e a pólvora explode.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "raio"
+   },
+   "lofi": "forte",
+   "sons": [
+    {
+     "som": "boom_forte",
+     "t": 2.6
+    }
+   ],
+   "id": 14
+  },
+  {
+   "texto": "A barra entra embaixo do seu olho esquerdo, atravessa a parte da frente do seu cérebro e sai pelo topo da cabeça. Ela cai a mais de vinte metros dali, suja de sangue e de cérebro.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal-esq",
+     "objeto": "barra",
+     "quando": 0.3,
+     "rotulo": "LOBO FRONTAL",
+     "fase": "barra"
+    }
+   },
+   "id": 15
+  },
+  {
+   "texto": "Você cai de costas. O corpo treme. E, em poucos minutos... você fala.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "olho"
+   },
+   "id": 16
+  },
+  {
+   "texto": "Seus homens te colocam numa carroça de bois. Você vai sentado, conversando, até a pensão onde mora, mais de um quilômetro dali. E sobe os degraus da varanda quase sozinho.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "ferrovia",
+     "hora": "noite",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 400,
+       "pose": "sentado",
+       "rosto": "preocupado",
+       "seed": 7,
+       "fundo": 0.25
+      },
+      {
+       "traje": "campones",
+       "x": 820,
+       "pose": "andando",
+       "rosto": "preocupado",
+       "seed": 21,
+       "fundo": 0.1
+      }
+     ]
+    }
+   },
+   "id": 17
+  },
+  {
+   "texto": "O primeiro médico chega e não acredita no que vê. Você mostra a cabeça e diz, com calma: doutor, aqui tem trabalho suficiente para o senhor.",
+   "animacao": {
+    "tipo": "citacao",
+    "texto": "Aqui tem trabalho suficiente para o senhor",
+    "autor": "Phineas Gage, ao médico Edward Williams"
+   },
+   "id": 18
+  },
+  {
+   "texto": "O médico contou depois que dava para ver o seu cérebro pulsando pelo buraco no alto da cabeça. Você vomita, e o esforço empurra pedaços de cérebro para fora.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "RELATO REAL"
+   },
+   "lofi": "forte",
+   "id": 19
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "Ele não passa desta noite"
+   },
+   "capitulo": "Ele não passa desta noite",
+   "id": 20
+  },
+  {
+   "texto": "Quem cuida de você é o médico John Harlow. Ele limpa a ferida, tira lascas de osso e fecha o que dá. Na cidade, um marceneiro já tira as suas medidas para o caixão.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "hospital",
+     "hora": "noite"
+    }
+   },
+   "id": 21
+  },
+  {
+   "texto": "Nos dias seguintes, a ferida infecciona. Você delira, entra em coma. Harlow abre um abscesso embaixo do seu olho e drena o pus. E, contra tudo, você melhora.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "coracao"
+   },
+   "id": 22
+  },
+  {
+   "texto": "Dez semanas depois, você volta para a casa dos seus pais, em New Hampshire. Perdeu a visão do olho esquerdo. O resto funciona: você anda, fala, lembra das pessoas, faz contas.",
+   "animacao": {
+    "tipo": "lista",
+    "itens": [
+     "Anda",
+     "Fala",
+     "Lembra das pessoas",
+     "Faz contas"
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "Parece um milagre. Mas é aqui que a história fica estranha.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "MAS..."
+   },
+   "lofi": "forte",
+   "id": 24
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Gage não é mais Gage"
+   },
+   "capitulo": "Gage não é mais Gage",
+   "id": 25
+  },
+  {
+   "texto": "Você tenta voltar para o seu posto de capataz. E a empresa não te aceita de volta.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "ferrovia",
+     "hora": "dia",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 960,
+       "pose": "parado",
+       "rosto": "fechado",
+       "seed": 7
+      }
+     ]
+    }
+   },
+   "id": 26
+  },
+  {
+   "texto": "Os seus amigos dizem que você agora é impaciente, teimoso, solta palavrões o tempo todo. Faz mil planos e abandona todos. Que virou uma criança no corpo de um homem forte.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "vila-puritana",
+     "hora": "dourado",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 640,
+       "pose": "falando",
+       "rosto": "preocupado",
+       "seed": 21
+      },
+      {
+       "traje": "puritana",
+       "x": 900,
+       "pose": "ouvindo",
+       "rosto": "preocupado",
+       "seed": 33
+      },
+      {
+       "traje": "campones",
+       "x": 1360,
+       "pose": "apontando",
+       "rosto": "fechado",
+       "seed": 7
+      }
+     ]
+    }
+   },
+   "id": 27
+  },
+  {
+   "texto": "O doutor Harlow escreveu a frase que ficou famosa. Segundo os seus amigos, você não era mais o Gage.",
+   "animacao": {
+    "tipo": "citacao",
+    "texto": "Ele não era mais o Gage",
+    "autor": "John Harlow, 1868"
+   },
+   "id": 28
+  },
+  {
+   "texto": "A sua memória continuava ali. A sua inteligência também. O que a barra levou foi outra coisa: o freio.",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "O que a barra levou?"
+   },
+   "id": 29
+  },
+  {
+   "texto": "E é aqui que eu entro. A parte da frente do seu cérebro, atrás da testa, funciona como o freio de um carro. Ela segura o impulso, pensa no amanhã e pesa o que os outros vão sentir.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.2,
+     "rotulo": "CÓRTEX PRÉ-FRONTAL",
+     "cor": "amarelo"
+    }
+   },
+   "id": 30
+  },
+  {
+   "texto": "Sem esse freio, a vontade sai direto pela boca. Você continua sabendo o que é certo. Só não consegue mais esperar.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Córtex pré-frontal",
+    "frase": "O freio entre a vontade e a ação",
+    "rotulo": "O QUE A BARRA LEVOU"
+   },
+   "id": 31
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "Você e a sua barra"
+   },
+   "capitulo": "Você e a sua barra",
+   "id": 32
+  },
+  {
+   "texto": "Sem emprego, você faz o que dá. Por um tempo, conta a sua história em cidades da Nova Inglaterra, mostrando a cicatriz e a barra, que agora vai com você para todo lugar. Depois, trabalha num estábulo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "vila-puritana",
+     "hora": "dourado",
+     "figuras": [
+      {
+       "traje": "campones",
+       "x": 960,
+       "pose": "falando",
+       "rosto": "neutro",
+       "seed": 7
+      }
+     ]
+    }
+   },
+   "id": 33
+  },
+  {
+   "texto": "Em mil oitocentos e cinquenta e dois, você faz algo que ninguém espera. Vai para o Chile, e passa sete anos dirigindo diligências de seis cavalos na estrada entre Valparaíso e Santiago.",
+   "local": {
+    "texto": "Valparaíso, Chile",
+    "ano": 1852
+   },
+   "broll": "horse carriage mountain road",
+   "animacao": {
+    "tipo": "nenhuma"
+   },
+   "id": 34
+  },
+  {
+   "texto": "Pensa no que isso exige: acordar cedo, cuidar dos cavalos, decorar a estrada, ser educado com os passageiros. Muitos pesquisadores hoje acham que você reaprendeu parte do que perdeu. Que o cérebro, aos poucos, montou outro freio.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "PLASTICIDADE"
+   },
+   "id": 35
+  },
+  {
+   "texto": "Mas a saúde não aguenta. Em mil oitocentos e cinquenta e nove, doente, você vai morar com a sua mãe, em San Francisco.",
+   "local": {
+    "texto": "San Francisco, Califórnia",
+    "ano": 1859
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "vila-puritana",
+     "hora": "noite"
+    }
+   },
+   "id": 36
+  },
+  {
+   "texto": "Em maio de mil oitocentos e sessenta começam as convulsões. Uma atrás da outra. No dia vinte e um, você morre. Tem trinta e seis anos.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "21 DE MAIO DE 1860"
+   },
+   "lofi": "forte",
+   "id": 37
+  },
+  {
+   "texto": "Sete anos depois, o doutor Harlow pede à sua família uma coisa macabra: o seu crânio. O corpo é desenterrado, e o crânio e a barra vão parar nas mãos dele.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "DESENTERRADO"
+   },
+   "lofi": "forte",
+   "id": 38
+  },
+  {
+   "texto": "Hoje, os dois estão lado a lado num museu da Universidade Harvard. Qualquer pessoa pode ir lá e ver o buraco.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "universidade",
+     "hora": "dia"
+    }
+   },
+   "id": 39
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 40
+  },
+  {
+   "texto": "A sua história virou a mais famosa da neurociência. Ela ajudou a mostrar que o cérebro não é uma peça só. Cada parte tem um papel. E a personalidade mora em algum lugar.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "cerebro"
+   },
+   "id": 41
+  },
+  {
+   "texto": "Em mil novecentos e noventa e quatro, a neurocientista Hanna Damásio usou o seu crânio para refazer no computador o caminho da barra. Ela atingiu justamente a área que nos ajuda a tomar decisões sobre outras pessoas.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.4,
+     "rotulo": "DECISÕES SOCIAIS",
+     "cor": "ciano"
+    }
+   },
+   "id": 42
+  },
+  {
+   "texto": "Hoje se sabe que pessoas com lesão nessa área podem ir bem em testes de inteligência e, mesmo assim, destruir a própria vida com decisões ruins.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Inteligência não basta",
+    "frase": "Sem freio, a vida desanda",
+    "rotulo": "O QUE SE SABE HOJE"
+   },
+   "id": 43
+  },
+  {
+   "texto": "Então, da próxima vez que você engolir uma resposta atravessada, ou esperar em vez de explodir, lembra: é essa parte da sua cabeça trabalhando. A parte que uma barra de ferro tirou de Phineas Gage.",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "Seu freio está funcionando?"
+   },
+   "id": 44
+  },
+  {
+   "texto": "No próximo episódio: e se você fosse Nikola Tesla, e visse máquinas inteiras funcionando dentro da sua cabeça? Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 45
+  }
+ ]
+}

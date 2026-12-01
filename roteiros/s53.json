@@ -1,0 +1,31 @@
+{
+ "id": "s53",
+ "titulo": "Tesla e o 3",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "curioso1",
+ "cenas": [
+  {
+   "texto": "Nikola Tesla limpava os talheres com DEZOITO guardanapos. Dava TRÊS voltas no quarteirão antes de entrar. E morreu sozinho no quarto 3327. Divisível por três.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 72400,
+    "reposts": 8100,
+    "reacao": "surpreso",
+    "titulo": "CASO REAL"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Como funcionava a cabeça de Tesla? O documentário completo tá no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ SABIA?"
+   },
+   "id": 2
+  }
+ ]
+}

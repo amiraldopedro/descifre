@@ -1,0 +1,444 @@
+{
+ "id": "011",
+ "titulo": "E se você fosse Nikola Tesla?",
+ "trilha": "misterio",
+ "voz": "pt-BR-AntonioNeural",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você fecha os olhos e vê uma máquina.",
+   "capitulo": "Abertura",
+   "id": 1,
+   "previa": 9,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Ela gira, esquenta, faz barulho. Você troca as peças sem encostar em nada.",
+   "id": 2,
+   "previa": 13,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "E, quando abre os olhos, sabe exatamente como construir.",
+   "id": 3,
+   "previa": 17,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Mas a mesma cabeça que inventou o mundo moderno ia te deixar sozinho num quarto de hotel... conversando com um pombo.",
+   "id": 4,
+   "previa": 29,
+   "animacao": {
+    "tipo": "nenhuma"
+   }
+  },
+  {
+   "texto": "Esta é a história de como funcionava a cabeça de Nikola Tesla. Com o dom, e com o preço.",
+   "animacao": {
+    "tipo": "titulo",
+    "texto": "E se você fosse Nikola Tesla?"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 6
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "A cabeça que via demais"
+   },
+   "capitulo": "A cabeça que via demais",
+   "id": 7
+  },
+  {
+   "texto": "Você nasce em mil oitocentos e cinquenta e seis, numa vila chamada Smiljan, onde hoje fica a Croácia. O seu pai é padre. A sua mãe nunca foi à escola, mas inventa ferramentas para a casa e recita poemas inteiros de cor.",
+   "local": {
+    "texto": "Smiljan, Império Austríaco",
+    "ano": 1856
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "vila-medieval",
+     "hora": "noite",
+     "luz": false
+    }
+   },
+   "id": 8
+  },
+  {
+   "texto": "Desde criança, uma coisa te assusta: clarões de luz na frente dos olhos. Imagens tão fortes que você não sabe se são reais. Alguém fala uma palavra, e o objeto aparece inteiro na sua frente.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "objeto": "raios",
+     "quando": 0.25,
+     "rotulo": "CÓRTEX VISUAL",
+     "cor": "ciano",
+     "fase": "raios"
+    }
+   },
+   "id": 9
+  },
+  {
+   "texto": "Para fugir delas, você aprende a viajar com a mente. Toda noite, visita cidades que nunca viu e conversa com pessoas que não existem.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "olho"
+   },
+   "id": 10
+  },
+  {
+   "texto": "Muitos pesquisadores acham que hoje isso teria um nome: uma imaginação visual tão forte que parece realidade. A maioria das pessoas mal consegue ver uma maçã de olhos fechados. Você via fábricas.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Hiperfantasia",
+    "frase": "Imaginar como se fosse real",
+    "rotulo": "O NOME DE HOJE"
+   },
+   "id": 11
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "O motor no parque"
+   },
+   "capitulo": "O motor no parque",
+   "id": 12
+  },
+  {
+   "texto": "Mil oitocentos e oitenta e dois, Budapeste. Você caminha num parque ao pôr do sol, recitando um poema de Goethe. E, de repente, a ideia chega inteira: um motor que funciona com corrente alternada.",
+   "local": {
+    "texto": "Budapeste, Hungria",
+    "ano": 1882
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "universidade",
+     "hora": "dourado",
+     "figuras": [
+      {
+       "traje": "anos30",
+       "x": 960,
+       "pose": "andando",
+       "rosto": "neutro",
+       "seed": 5
+      }
+     ]
+    }
+   },
+   "id": 13
+  },
+  {
+   "texto": "Você pega um graveto e desenha o motor na terra, para o amigo que estava com você. Seis anos depois, patenteia exatamente aquele desenho.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "lampada"
+   },
+   "id": 14
+  },
+  {
+   "texto": "É assim que você trabalha. Quase sem papel. Você monta a máquina na cabeça, liga, deixa rodar e depois volta para ver que peça gastou.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "engrenagens"
+   },
+   "id": 15
+  },
+  {
+   "texto": "Em mil oitocentos e oitenta e quatro, você chega a Nova York com quase nada no bolso e vai trabalhar para Thomas Edison. Não dura um ano.",
+   "local": {
+    "texto": "Nova York",
+    "ano": 1884
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "cidade",
+     "hora": "noite"
+    }
+   },
+   "id": 16
+  },
+  {
+   "texto": "Edison aposta na corrente contínua. Você, na alternada. Começa a Guerra das Correntes. E você vence: a sua corrente ilumina a Feira Mundial de Chicago e, depois, leva a força das Cataratas do Niágara até a cidade de Buffalo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "cidade",
+     "hora": "noite",
+     "luz": true
+    }
+   },
+   "id": 17
+  },
+  {
+   "texto": "A energia que chega hoje na sua tomada, onde você carrega o celular, funciona do jeito que você imaginou naquele parque.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Corrente alternada",
+    "frase": "A energia da sua tomada",
+    "rotulo": "VOCÊ VENCEU"
+   },
+   "id": 18
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O número três"
+   },
+   "capitulo": "O número três",
+   "id": 19
+  },
+  {
+   "texto": "Mas a cabeça que via demais também não te deixa em paz. Você conta os passos quando anda. Dá três voltas no quarteirão antes de entrar num prédio.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "ampulheta",
+    "texto": "3 VOLTAS"
+   },
+   "id": 20
+  },
+  {
+   "texto": "No restaurante, limpa os talheres com dezoito guardanapos. Dezoito: divisível por três. O número do quarto de hotel também precisa ser.",
+   "animacao": {
+    "tipo": "lista",
+    "itens": [
+     "Passos contados",
+     "3 voltas no quarteirão",
+     "18 guardanapos",
+     "Quarto divisível por 3"
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "Você tem pavor de germes e evita apertar a mão das pessoas. E sente um nojo enorme de brincos de pérola. Segundo uma secretária, você mandou uma funcionária para casa por usar um.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "PÉROLAS, NÃO"
+   },
+   "id": 22
+  },
+  {
+   "texto": "Aqui eu preciso ser honesto com você. Muitos especialistas dizem que Tesla, hoje, talvez recebesse um diagnóstico de transtorno obsessivo-compulsivo. Mas ninguém consegue diagnosticar alguém que morreu há oitenta anos.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "Dá pra diagnosticar?"
+   },
+   "id": 23
+  },
+  {
+   "texto": "O que dá para dizer é: a mesma mente que via tudo também não conseguia desligar. O dom e o preço vinham juntos.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Mente que não desliga",
+    "frase": "O dom e o preço vêm juntos",
+    "rotulo": "O QUE DÁ PRA DIZER"
+   },
+   "id": 24
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "A queda"
+   },
+   "capitulo": "A queda",
+   "id": 25
+  },
+  {
+   "texto": "Em mil oitocentos e noventa e cinco, o seu laboratório pega fogo. Anos de anotações, máquinas e testes viram cinza numa noite.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "cidade",
+     "hora": "noite",
+     "pessoa": "parada"
+    }
+   },
+   "lofi": "forte",
+   "id": 26
+  },
+  {
+   "texto": "Você sonha mais alto: uma torre gigante em Long Island, para mandar energia e mensagens sem fio para o mundo inteiro. O banqueiro J. P. Morgan para de financiar. A torre nunca funciona e acaba demolida.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "raio"
+   },
+   "id": 27
+  },
+  {
+   "texto": "Você segue anunciando invenções: um raio da morte, máquinas de terremoto, conversas com outros planetas. Os jornais adoram. Mas ninguém mais te dá dinheiro.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "SEM DINHEIRO"
+   },
+   "id": 28
+  },
+  {
+   "texto": "E você passa a cuidar de quem está sempre por perto: os pombos de Nova York. Alimenta centenas deles, leva os doentes para o quarto e cuida de cada um.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "quarto-hotel",
+     "hora": "noite"
+    }
+   },
+   "id": 29
+  },
+  {
+   "texto": "Sobre uma pomba branca, você disse uma frase estranha: que a amava como um homem ama uma mulher.",
+   "animacao": {
+    "tipo": "citacao",
+    "texto": "Eu amava aquela pomba",
+    "autor": "Nikola Tesla, em relato ao jornalista John O'Neill"
+   },
+   "id": 30
+  },
+  {
+   "texto": "Quando ela morre, você conta que viu uma luz forte saindo dos olhos dela. E que, naquele momento, soube que o seu trabalho tinha acabado.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "tunel"
+   },
+   "lofi": "forte",
+   "id": 31
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "Quarto 3327"
+   },
+   "capitulo": "Quarto 3327",
+   "id": 32
+  },
+  {
+   "texto": "Janeiro de mil novecentos e quarenta e três. Você tem oitenta e seis anos e mora sozinho no quarto 3327 do Hotel New Yorker. Três mil trezentos e vinte e sete: divisível por três.",
+   "local": {
+    "texto": "Hotel New Yorker, Nova York",
+    "ano": 1943
+   },
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cenario/lugar",
+    "props": {
+     "lugar": "quarto-hotel",
+     "hora": "noite"
+    }
+   },
+   "id": 33
+  },
+  {
+   "texto": "No dia oito, uma camareira entra mesmo com o aviso de não perturbe na porta. Você está morto na cama. Morreu sozinho, devendo dinheiro.",
+   "animacao": {
+    "tipo": "carimbo",
+    "texto": "7 DE JANEIRO DE 1943"
+   },
+   "lofi": "forte",
+   "id": 34
+  },
+  {
+   "texto": "Dias depois, agentes do governo levam todos os seus papéis. É a Segunda Guerra, e ninguém sabe o que tem neles. Um engenheiro analisa tudo e diz que não há nada perigoso. Isso só alimenta as teorias.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "cadeado"
+   },
+   "id": 35
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 36
+  },
+  {
+   "texto": "Você não era um mago. Era um homem com uma cabeça que funcionava diferente. E isso vale para muita gente ao seu redor, que vê o mundo de um jeito que você nem imagina.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "cabeca"
+   },
+   "id": 37
+  },
+  {
+   "texto": "Faz o teste agora. Feche os olhos e imagine uma maçã.",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Você vê a maçã?",
+    "a": "Nítida, com cor",
+    "b": "Não vejo nada"
+   },
+   "id": 38
+  },
+  {
+   "texto": "Imagina.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 39
+  },
+  {
+   "texto": "Se você não viu nada, isso também tem nome: afantasia. Estudos estimam que algumas pessoas em cada cem são assim. E se você viu uma maçã brilhando, com cor e sombra, você está mais perto da cabeça de Tesla do que imagina.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "Afantasia",
+    "frase": "A mente sem imagens",
+    "rotulo": "O OUTRO LADO"
+   },
+   "id": 40
+  },
+  {
+   "texto": "Comenta aqui: de um a cinco, o quanto você viu a maçã?",
+   "animacao": {
+    "tipo": "mascote",
+    "texto": "De 1 a 5?"
+   },
+   "id": 41
+  },
+  {
+   "texto": "No próximo episódio: e se tirassem a parte da frente do seu cérebro... de propósito? Se inscreve pra não perder. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 42
+  }
+ ]
+}
