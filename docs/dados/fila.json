@@ -1,6 +1,31 @@
 {
  "itens": [
   {
+   "id": "s72",
+   "criado": "2026-12-01T08:07:14+00:00",
+   "notas": [],
+   "historico": [],
+   "tipo": "short",
+   "titulo": "O Cérebro de Einstein Era Menor Que a Média #shorts",
+   "descricao": "Massa de 1.230 g (Witelson et al., Lancet, 1999); diferenças no lobo parietal.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "einstein",
+    "cérebro",
+    "gênio",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Einstein: a genialidade pesa?",
+   "duracao_s": 19,
+   "run": "46602893429",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602893429",
+   "status": "renderizado"
+  },
+  {
    "id": "s123",
    "criado": "2026-12-01T08:06:41+00:00",
    "notas": [],
@@ -5576,5 +5601,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:06:42+00:00"
+ "atualizado": "2026-12-01T08:07:15+00:00"
 }
