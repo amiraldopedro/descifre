@@ -1,0 +1,1460 @@
+{
+ "id": "021",
+ "titulo": "E se a sua família fosse trocada por impostores?",
+ "trilha": "suspense4",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você volta do hospital. A sua mãe abre a porta, te abraça, chora de alegria. Você olha para ela. Ela é igualzinha. O mesmo rosto, a mesma voz, o mesmo cheiro.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 1001
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1150,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 1003
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.55,
+       "seed": 1003
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "E você tem certeza absoluta de uma coisa: aquela mulher não é a sua mãe.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "É uma cópia. Uma impostora perfeita. Alguém trocou a sua mãe por outra pessoa idêntica. E você não consegue provar, mas sabe.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.55,
+       "seed": 1003
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.4
+     },
+     {
+      "tiro": "preto",
+      "ate": 0.55
+     },
+     {
+      "tiro": "texto",
+      "texto": "IMPOSTORA",
+      "sub": "idêntica em tudo"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real de uma das condições mais estranhas da mente humana. E do que ela revela sobre como você sabe que as pessoas que ama são elas mesmas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "vermelho"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE A SUA FAMÍLIA FOSSE",
+      "sub": "TROCADA POR IMPOSTORES?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "Madame M."
+   },
+   "capitulo": "Madame M.",
+   "id": 6
+  },
+  {
+   "texto": "Paris, mil novecentos e dezoito. Uma mulher de cinquenta e três anos chega a um hospital psiquiátrico com uma história elaborada. Diz que o marido foi substituído por um sósia. E que não foi só uma vez: foram oitenta sósias diferentes, ao longo de dez anos.",
+   "local": {
+    "texto": "Paris",
+    "ano": 1918
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 1006
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MADAME M.",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "53 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "80 SÓSIAS",
+      "sub": "em dez anos"
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Os filhos, diz ela, também foram trocados. E os vizinhos. E a polícia. Ela afirma que os verdadeiros estão presos num porão sob a cidade, e que ela mesma é descendente de reis e vítima de uma conspiração para roubar a sua fortuna.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 1006
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "noite",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "O psiquiatra que a atende, Joseph Capgras, escreve o caso em mil novecentos e vinte e três. Chama de ilusão dos sósias. Hoje, o nome dele batiza a condição: síndrome de Capgras.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.55,
+       "seed": 1005
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JOSEPH CAPGRAS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PSIQUIATRA · 1923",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Por setenta anos, a explicação foi psicológica. Freud estava na moda, então diziam: a paciente tem sentimentos proibidos pelo marido, e para não lidar com eles, inventa que ele é outro. Ninguém olhou para o cérebro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1010
+       },
+       {
+        "traje": "anos30",
+        "x": 1200,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 1011
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“SENTIMENTOS PROIBIDOS”",
+      "sub": "a explicação por 70 anos"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Madame M. foi internada e viveu anos no hospital, convencida até o fim. Nos registros, Capgras anotou que ela era lúcida em tudo o mais: fazia contas, lembrava de datas, conversava com educação. A loucura dela tinha um endereço exato: os rostos de quem amava.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1006
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 1006
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "David"
+   },
+   "capitulo": "David",
+   "id": 12
+  },
+  {
+   "texto": "San Diego, anos noventa. Você se chama David. Tem trinta anos. Sofre um acidente de carro grave e passa semanas em coma. Quando acorda, parece recuperado: fala, anda, lembra de tudo. Até voltar para casa.",
+   "local": {
+    "texto": "San Diego, Califórnia",
+    "ano": 1993
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "mao",
+      "luz": true,
+      "forca": 1.3,
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001,
+       "sangue": true
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "DAVID",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "30 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 1001
+       }
+      ]
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "Você olha para os seus pais e diz, com calma: esse homem é idêntico ao meu pai. Mas não é ele. É um impostor. A sua mãe também. Você é educado com eles. Até gosta deles. Só não são os seus pais.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#C98E63",
+       "idade": 0.6,
+       "seed": 1002
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "“IDÊNTICO AO MEU PAI. MAS NÃO É ELE.”",
+      "sub": "David"
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "Os seus pais te levam a um neurocientista da universidade chamado Vilayanur Ramachandran. E ele percebe uma coisa curiosa: quando o seu pai telefona, você o reconhece na hora. Conversa normalmente. Pai, tudo bem? Só quando ele entra na sala, vira impostor.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "V. S. RAMACHANDRAN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · UCSD",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Pela voz, pai. Pelo rosto, impostor. Ramachandran tem uma ideia. E monta um experimento.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1004
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1001
+       }
+      ]
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Antes do experimento, ele descarta o óbvio. Você não tem esquizofrenia. Não tem outros delírios. Reconhece rostos normalmente: sabe que aquele homem é idêntico ao seu pai, e consegue dizer quem é cada ator na televisão. O problema não é reconhecer. É outra coisa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     },
+     {
+      "tiro": "texto",
+      "texto": "NÃO É RECONHECER",
+      "sub": "é outra coisa"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O fio que liga o rosto ao coração"
+   },
+   "capitulo": "O fio que liga o rosto ao coração",
+   "id": 18
+  },
+  {
+   "texto": "Ele coloca sensores nos seus dedos, que medem o suor da pele. É assim que se mede emoção sem perguntar: quando você vê algo que te toca, a pele sua um pouquinho. Depois, mostra fotos. Estranhos. Depois, a sua mãe.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1001
+       },
+       {
+        "traje": "jaleco",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 1004
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "Em qualquer pessoa, a foto da mãe dispara o sensor. O corpo reage antes do pensamento. Em você, nada. A foto da sua mãe e a foto de uma desconhecida produzem exatamente a mesma linha reta.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.55,
+       "seed": 1003
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.35
+     },
+     {
+      "tiro": "texto",
+      "texto": "LINHA RETA",
+      "sub": "a mãe e uma estranha: iguais",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "Agora eu explico. Quando você vê um rosto conhecido, duas coisas acontecem ao mesmo tempo. Uma parte do cérebro reconhece: é a minha mãe. Outra parte, ligada à emoção, acende: aquele calor de familiaridade. As duas chegam juntas, e você nem percebe que são duas.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.2,
+     "rotulo": "RECONHECER + SENTIR",
+     "cor": "amarelo"
+    }
+   },
+   "id": 21
+  },
+  {
+   "texto": "No acidente de David, o fio entre essas duas partes se rompeu. O rosto chega perfeito. O calor não chega. E o cérebro, que odeia contradição, inventa a única explicação que fecha a conta: se parece a minha mãe mas não sinto que é ela, então não é ela. É uma cópia.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "acao": "apagar",
+     "quando": 0.3,
+     "rotulo": "O FIO ROMPIDO",
+     "cor": "vermelho"
+    }
+   },
+   "id": 22
+  },
+  {
+   "texto": "Pela voz, o caminho é outro, e o fio está inteiro. Por isso, ao telefone, o pai é o pai. Ramachandran publica o caso em mil novecentos e noventa e sete. Pela primeira vez, a síndrome de Capgras tem uma explicação no cérebro, não na alma.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "DOIS CAMINHOS",
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "Na mesma época, na Inglaterra, o psicólogo Hadyn Ellis e colegas chegam à mesma conclusão por outro caminho, testando cinco pacientes. A ideia é a mesma: Capgras é o espelho da prosopagnosia do episódio passado. Lá, a pessoa não reconhece, mas sente. Aqui, reconhece, mas não sente.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 1007,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "HADYN ELLIS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PSICÓLOGO · CARDIFF",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "O ESPELHO DA PROSOPAGNOSIA",
+      "sub": "reconhece, mas não sente"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Ramachandran faz mais um teste, que ele conta nos livros com gosto. Pergunta a David: e o senhor mesmo, quando se olha no espelho? David responde que é ele. Mas, ao olhar fotos antigas, fica em dúvida: aquele rapaz é parecido comigo, mas não tenho certeza de que sou eu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Viver com impostores"
+   },
+   "capitulo": "Viver com impostores",
+   "id": 26
+  },
+  {
+   "texto": "Agora pensa no que é viver assim. Você janta com duas pessoas que são iguais aos seus pais, que te amam, que choram por você. E, para você, são atores. Educados. Bem treinados. Mas atores.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 800,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 1002
+       },
+       {
+        "traje": "comum",
+        "x": 1000,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1001
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 1003
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "David perguntava à mãe onde estava a mãe de verdade. Dizia que a cópia era até mais simpática. Uma vez, perguntou ao pai: por que o senhor finge ser o meu pai? O pai não sabia o que responder.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#C98E63",
+       "idade": 0.6,
+       "seed": 1002
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Em alguns casos, a história fica perigosa. Há relatos de pacientes que atacaram o impostor para libertar a pessoa verdadeira. Em mil novecentos e noventa e um, nos Estados Unidos, um homem matou o pai, convencido de que era um robô. Não é a regra. Mas é um risco que os médicos levam a sério.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "corredor",
+      "hora": "noite",
+      "camera": "mao",
+      "forca": 1.3,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "UM RISCO REAL",
+      "sub": "quando o delírio vira ação"
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "E a síndrome não ataca só pessoas. Há quem ache que o próprio cachorro foi trocado. Que a casa é uma réplica. Um paciente dizia que o seu violão tinha sido substituído por uma cópia barata. Tudo o que tinha um laço emocional vira falso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 1008
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "O CACHORRO · A CASA · O VIOLÃO",
+      "sub": "tudo o que tinha um laço"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "David, com o tempo e com a cicatrização do cérebro, melhorou. Em alguns meses, os pais voltaram a ser os pais. Ele nunca soube explicar o que mudou. Só que, um dia, olhou para a mãe e ela estava de volta.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.55,
+       "seed": 1003
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "Existem casos ainda mais estranhos, da mesma família. Na síndrome de Fregoli, a pessoa acha que um único perseguidor se disfarça de todas as pessoas que ela encontra. Na de Cotard, a pessoa tem certeza de que está morta, de que os órgãos apodreceram, e às vezes para de comer porque, afinal, mortos não comem. Em todos, o mesmo mecanismo: um sentimento que falha, e uma história inventada para explicar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "mao",
+      "multidao": {
+       "n": 10,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "forca": 1.2,
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "FREGOLI · COTARD",
+      "sub": "a mesma família de delírios",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 1007,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "Quando o impostor é você"
+   },
+   "capitulo": "Quando o impostor é você",
+   "id": 33
+  },
+  {
+   "texto": "Mas a maioria dos casos hoje não vem de acidente. Vem de demência. Em pessoas com Alzheimer ou demência com corpos de Lewy, a síndrome é comum: até uma em cada seis pode passar por isso. E, nesses casos, não melhora.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "grua",
+      "multidao": {
+       "n": 8,
+       "traje": "comum",
+       "pose": "sentado",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "1 EM CADA 6",
+      "sub": "em algumas demências"
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "Imagina o outro lado. Você cuida da sua esposa há cinquenta anos. Ela tem Alzheimer. E, um dia, ela te olha com medo e pergunta quem é você e o que fez com o marido dela. Você é o impostor da história. E não tem como provar que é você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 1009
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 1008
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "“O QUE VOCÊ FEZ COM O MEU MARIDO?”"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "Os médicos orientam: não discuta. Não tente provar. Saia da sala, volte alguns minutos depois, às vezes de outra roupa, falando pelo telefone antes de entrar. Porque, pela voz, o fio pode estar inteiro. E o marido volta. Por um tempo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1004
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 1008
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 1009
+       }
+      ]
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "A síndrome também aparece, de forma passageira, em quem usa certas drogas, em quem tem enxaqueca grave, e até em pessoas saudáveis muito privadas de sono. Por algumas horas, o fio falha. E a pessoa mais amada do mundo vira uma estranha com o rosto certo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "anima/quarto",
+      "props": {
+       "cenario": "quarto",
+       "luz": "apagada",
+       "pose": "deitado",
+       "olhos": "abertos",
+       "efeito": "alerta",
+       "camera": "rosto"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 1009
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 38
+  },
+  {
+   "texto": "Agora pensa na sua. Toda vez que você olha para alguém que ama, duas coisas acontecem: você reconhece, e você sente. Você nunca percebeu que são duas, porque nunca falharam separadas. Capgras mostra que a certeza de que a sua mãe é a sua mãe não vem dos olhos. Vem do calor.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "A CERTEZA VEM DO CALOR"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.55,
+       "seed": 1003
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 39
+  },
+  {
+   "texto": "E mostra outra coisa, mais inquietante: quando os fatos e os sentimentos não batem, o seu cérebro não fica em dúvida. Ele inventa uma história. Rápido, com convicção, sem pedir licença. Isso acontece com David. E acontece, em escala menor, com você, todos os dias.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.2,
+       "seed": 1001
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 40
+  },
+  {
+   "texto": "Me conta nos comentários: você já teve a sensação estranha de que alguém próximo estava diferente, sem conseguir dizer o quê?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Já sentiu que alguém estava “diferente”?",
+    "a": "Já",
+    "b": "Nunca"
+   },
+   "id": 41
+  },
+  {
+   "texto": "No próximo episódio: e se você começasse a dançar e não conseguisse parar, por dias, até cair? Aconteceu com uma cidade inteira. Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 42
+  }
+ ]
+}
