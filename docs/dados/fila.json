@@ -1,6 +1,45 @@
 {
  "itens": [
   {
+   "id": "021",
+   "criado": "2026-12-01T07:39:36+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:39:43+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Achasse Que Sua Família Foi Trocada por Impostores? (Síndrome de Capgras)",
+   "descricao": "Depois de um acidente de carro, David passou a ter certeza de que os pais tinham sido trocados por sósias idênticos. Ao telefone, reconhecia o pai; pessoalmente, era um impostor. Neste episódio da série E se fosse a sua cabeça?, você vive a síndrome de Capgras e descobre que a certeza de que a sua mãe é a sua mãe não vem dos olhos, vem de um fio entre o rosto e a emoção.\n\nCAPÍTULOS\n0:00 Abertura\n0:43 Madame M.\n2:07 David\n3:36 O fio que liga o rosto ao coração\n5:49 Viver com impostores\n7:44 Quando o impostor é você\n8:58 E a sua cabeça?\n9:51 Próximo episódio\n\nFONTES\n- Capgras, J. e Reboul-Lachaux, J. (1923). L'illusion des sosies dans un délire systématisé chronique. Bulletin de la Société Clinique de Médecine Mentale.\n- Hirstein, W. e Ramachandran, V. S. (1997). Capgras syndrome: a novel probe for understanding the neural representation of the identity and familiarity of persons. Proceedings of the Royal Society B.\n- Ellis, H. D., Young, A. W., Quayle, A. H. e De Pauw, K. W. (1997). Reduced autonomic responses to faces in Capgras delusion. Proceedings of the Royal Society B.\n- Ramachandran, V. S. e Blakeslee, S. (1998). Phantoms in the Brain.\n- Josephs, K. A. (2007). Capgras syndrome and its relationship to neurodegenerative disease. Archives of Neurology.\n- Harciarek, M. e Kertesz, A. (2008). The prevalence of misidentification syndromes in neurodegenerative diseases.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Darkest Child\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "síndrome de Capgras",
+    "impostores",
+    "delírio de sósias",
+    "Ramachandran",
+    "reconhecimento de rostos",
+    "Alzheimer",
+    "neurociência",
+    "casos reais",
+    "e se você",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "Minha mãe foi",
+    "destaque": "trocada por uma cópia",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se a sua família fosse trocada por impostores?",
+   "duracao_s": 610,
+   "run": "46597595454",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46597595454",
+   "status": "agendado",
+   "youtube_id": "7nCiogLNQWw",
+   "agendado_para": "2026-12-24T21:00:00Z"
+  },
+  {
    "id": "019",
    "criado": "2026-12-01T07:37:38+00:00",
    "notas": [],
@@ -3195,5 +3234,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:37:46+00:00"
+ "atualizado": "2026-12-01T07:39:43+00:00"
 }
