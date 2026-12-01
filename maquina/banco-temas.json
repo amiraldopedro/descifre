@@ -21,8 +21,8 @@
    "formato": "short",
    "cena_sugerida": "anima/quarto luz=apagada efeito=relogio",
    "video_relacionado": "002",
-   "status": "livre",
-   "id": null
+   "status": "feito",
+   "id": "s55"
   },
   {
    "eixo": "sono",
@@ -109,8 +109,8 @@
    "formato": "short",
    "cena_sugerida": "cena3d neuronios",
    "video_relacionado": "002",
-   "status": "livre",
-   "id": null
+   "status": "feito",
+   "id": "s57"
   },
   {
    "eixo": "corpo",
@@ -142,8 +142,8 @@
    "formato": "short",
    "cena_sugerida": "criacao/estilos reaproveitar sala + porta",
    "video_relacionado": "002",
-   "status": "livre",
-   "id": null
+   "status": "feito",
+   "id": "s56"
   },
   {
    "eixo": "cerebro",
@@ -186,8 +186,8 @@
    "formato": "tweet",
    "cena_sugerida": "",
    "video_relacionado": "002",
-   "status": "livre",
-   "id": null
+   "status": "feito",
+   "id": "s58"
   },
   {
    "eixo": "cerebro",
