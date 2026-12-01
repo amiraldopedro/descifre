@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s63",
+   "criado": "2026-12-01T07:52:50+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:52:56+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Dorme Mal em Lugar Novo #shorts",
+   "descricao": "Efeito da primeira noite: assimetria inter-hemisférica (Tamaki et al., Current Biology, 2016).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "efeito da primeira noite",
+    "sono",
+    "hotel",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Cama de hotel",
+   "duracao_s": 22,
+   "run": "46600680333",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600680333",
+   "status": "agendado",
+   "youtube_id": "GgK8K01ZJec",
+   "agendado_para": "2026-12-08T11:00:00Z"
+  },
+  {
    "id": "s59",
    "criado": "2026-12-01T07:52:00+00:00",
    "notas": [],
@@ -3536,5 +3568,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:52:12+00:00"
+ "atualizado": "2026-12-01T07:52:56+00:00"
 }
