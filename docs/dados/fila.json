@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s133",
+   "criado": "2026-12-01T08:05:49+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:53+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Gente Inteligente Cai em Golpe #shorts",
+   "descricao": "Urgência e tomada de decisão sob estresse (Starcke & Brand, 2012).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "golpe",
+    "manipulação",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Cair em golpe",
+   "duracao_s": 24,
+   "run": "46601260238",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601260238",
+   "status": "agendado",
+   "youtube_id": "D-mVhcWoMLg",
+   "agendado_para": "2026-12-31T16:00:00Z"
+  },
+  {
    "id": "s131",
    "criado": "2026-12-01T08:05:40+00:00",
    "notas": [],
@@ -5455,5 +5487,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:52+00:00"
+ "atualizado": "2026-12-01T08:05:54+00:00"
 }
