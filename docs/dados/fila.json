@@ -1,6 +1,45 @@
 {
  "itens": [
   {
+   "id": "015",
+   "criado": "2026-12-01T07:17:44+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:17:53+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Fosse Criado no Escuro Até os 16 Anos? (Kaspar Hauser)",
+   "descricao": "Em 1828, um rapaz de 16 anos apareceu numa praça de Nuremberg com uma carta na mão. Só sabia dizer uma frase, não sabia comer pão e dizia ter passado a vida inteira trancado num buraco escuro. Virou o enigma da Europa: príncipe trocado no berço ou impostor? Foi esfaqueado por um desconhecido aos 21 anos. Neste episódio da série E se fosse a sua cabeça?, você vive a história de Kaspar Hauser e descobre o que acontece com um cérebro que cresce sem o mundo.\n\nCAPÍTULOS\n0:00 Abertura\n0:37 O menino da praça\n2:01 O buraco\n3:45 O menino que virou experimento\n5:18 O príncipe perdido\n7:36 O jardim do palácio\n8:46 Príncipe ou impostor?\n10:14 E a sua cabeça?\n11:11 Próximo episódio\n\nFONTES\n- Feuerbach, A. von (1832). Kaspar Hauser: Beispiel eines Verbrechens am Seelenleben des Menschen.\n- Daumer, G. F. (1832). Mittheilungen über Kaspar Hauser.\n- Kitchen, M. (2001). Kaspar Hauser: Europe's Child.\n- Weichhold, G. M. e colegas (1998). DNA analysis in the case of Kaspar Hauser. International Journal of Legal Medicine.\n- Parson, W. e colegas (2024). Kaspar Hauser's alleged noble origin: new molecular genetic analyses. iScience.\n- Curtiss, S. (1977). Genie: A Psycholinguistic Study of a Modern-Day Wild Child.\n- Rymer, R. (1993). Genie: A Scientific Tragedy.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Mesmerize\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "Kaspar Hauser",
+    "menino selvagem",
+    "privação",
+    "desenvolvimento do cérebro",
+    "Genie",
+    "mistério histórico",
+    "casos reais",
+    "e se você",
+    "psicologia",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "16 anos trancado",
+    "destaque": "no escuro",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você fosse criado no escuro até os 16?",
+   "duracao_s": 688,
+   "run": "46595668711",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46595668711",
+   "status": "agendado",
+   "youtube_id": "rUEnzaAeeVk",
+   "agendado_para": "2026-12-12T21:00:00Z"
+  },
+  {
    "id": "014",
    "criado": "2026-12-01T07:17:13+00:00",
    "notas": [],
@@ -2959,5 +2998,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:17:25+00:00"
+ "atualizado": "2026-12-01T07:17:54+00:00"
 }
