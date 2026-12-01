@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s127",
+   "criado": "2026-12-01T08:05:34+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:43+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Choro de Bebê Incomoda Tanto #shorts",
+   "descricao": "Resposta rápida do cérebro ao choro infantil (Young et al., 2016).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "choro de bebê",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Choro do bebê",
+   "duracao_s": 24,
+   "run": "46601211789",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601211789",
+   "status": "agendado",
+   "youtube_id": "WMg2zv5R1Dk",
+   "agendado_para": "2026-12-29T16:00:00Z"
+  },
+  {
    "id": "s122",
    "criado": "2026-12-01T08:05:33+00:00",
    "notas": [],
@@ -5328,5 +5359,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:42+00:00"
+ "atualizado": "2026-12-01T08:05:44+00:00"
 }
