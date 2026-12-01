@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s53",
+   "criado": "2026-12-01T05:48:59+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:49:03+00:00",
+     "status": "rascunho"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Tesla e a Obsessão Pelo Número 3 #shorts",
+   "descricao": "Relatos de Tesla e de biógrafos (O'Neill, 1944; Carlson, 2013): passos contados, 18 guardanapos, quartos com número divisível por 3. Morreu em 7/1/1943 no quarto 3327 do Hotel New Yorker.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "Nikola Tesla",
+    "número 3",
+    "Tesla curiosidades",
+    "gênios",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Tesla e o 3",
+   "duracao_s": 20,
+   "run": "46584926008",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584926008",
+   "status": "rascunho",
+   "youtube_id": "Z1uz4PTtNs4"
+  },
+  {
    "id": "s58",
    "criado": "2026-12-01T05:48:53+00:00",
    "notas": [],
@@ -2553,5 +2584,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T05:48:58+00:00"
+ "atualizado": "2026-12-01T05:49:03+00:00"
 }
