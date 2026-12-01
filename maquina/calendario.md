@@ -54,3 +54,90 @@ trilha de drama/suspense (`drama1`, `drama2`, `suspense2`...), voz pt-BR-Antonio
 7. Testar 12 a 15 quadros espalhados antes do push (closes, lugares novos, 3D).
 
 Pendentes de conversão para este molde: 011 (Tesla) e 012 (lobotomia), já escritos em formato antigo.
+
+
+## Status 01/12 — tudo produzido e agendado
+
+Documentários 010–024: disparados com `publicar=privado` + `agendar` 21:00Z (18h BRT) nas datas do calendário (010 via painel). Formato cinema, 8–12 min.
+
+### Shorts s59–s134 (76), 06/12 19:30 → 31/12 19:30 (BRT)
+| Quando | ID | Tema | Tipo | Status |
+|---|---|---|---|---|
+| 06/12 19:30 | s59 | Treme antes de dormir | tema | agendado (privado→público no horário) |
+| 07/12 08:00 | s60 | Lobotomia: quem sobrava | chamada → 012 | agendado (privado→público no horário) |
+| 07/12 13:00 | s61 | Sonho esquecido | tema | agendado (privado→público no horário) |
+| 07/12 19:30 | s62 | TV ligada | tema | agendado (privado→público no horário) |
+| 08/12 08:00 | s63 | Cama de hotel | tema | agendado (privado→público no horário) |
+| 08/12 13:00 | s64 | H.M.: 1953 | chamada → 013 | agendado (privado→público no horário) |
+| 08/12 19:30 | s65 | Cochilo | tema | agendado (privado→público no horário) |
+| 09/12 08:00 | s66 | H.M.: a estrela | chamada → 013 | agendado (privado→público no horário) |
+| 09/12 13:00 | s67 | Bocejo | tema | agendado (privado→público no horário) |
+| 09/12 19:30 | s68 | Estômago ronca | tema | agendado (privado→público no horário) |
+| 10/12 08:00 | s69 | Cócegas | tema | agendado (privado→público no horário) |
+| 10/12 13:00 | s70 | Einstein: o roubo | chamada → 014 | agendado (privado→público no horário) |
+| 10/12 19:30 | s71 | Voz gravada | tema | agendado (privado→público no horário) |
+| 11/12 08:00 | s72 | Einstein: a genialidade pesa? | chamada → 014 | agendado (privado→público no horário) |
+| 11/12 13:00 | s73 | Earworm | tema | agendado (privado→público no horário) |
+| 11/12 19:30 | s74 | Stroop | tema | agendado (privado→público no horário) |
+| 12/12 08:00 | s75 | Tempo passa rápido | tema | agendado (privado→público no horário) |
+| 12/12 13:00 | s76 | Kaspar: o escuro | chamada → 015 | agendado (privado→público no horário) |
+| 12/12 19:30 | s77 | Rolar o feed | tema | agendado (privado→público no horário) |
+| 13/12 08:00 | s78 | Kaspar: janela fechada | chamada → 015 | agendado (privado→público no horário) |
+| 13/12 13:00 | s79 | Demora pra responder | tema | agendado (privado→público no horário) |
+| 13/12 19:30 | s80 | Chora em filme | tema | agendado (privado→público no horário) |
+| 14/12 08:00 | s81 | Conta os F | tema | agendado (privado→público no horário) |
+| 14/12 13:00 | s82 | Insônia fatal: a família | chamada → 016 | agendado (privado→público no horário) |
+| 14/12 19:30 | s83 | Número de 1 a 10 | tema | agendado (privado→público no horário) |
+| 15/12 08:00 | s84 | Insônia: o que o sono faz | chamada → 016 | agendado (privado→público no horário) |
+| 15/12 13:00 | s85 | Arrepio ao lembrar | tema | agendado (privado→público no horário) |
+| 15/12 19:30 | s86 | Esquece o nome | tema | agendado (privado→público no horário) |
+| 16/12 08:00 | s87 | Déjà vu | tema | agendado (privado→público no horário) |
+| 16/12 13:00 | s88 | Metade do cérebro: a menina | chamada → 017 | agendado (privado→público no horário) |
+| 16/12 19:30 | s89 | Rir sozinho | tema | agendado (privado→público no horário) |
+| 17/12 08:00 | s90 | Metade: lado esquerdo e direito | chamada → 017 | agendado (privado→público no horário) |
+| 17/12 13:00 | s91 | Mão dormente | tema | agendado (privado→público no horário) |
+| 17/12 19:30 | s92 | Esquece na porta | tema | agendado (privado→público no horário) |
+| 18/12 08:00 | s93 | Olhar o relógio às 3h | tema | agendado (privado→público no horário) |
+| 18/12 13:00 | s94 | Clive: 7 segundos | chamada → 018 | agendado (privado→público no horário) |
+| 18/12 19:30 | s95 | Lembrança falsa | tema | agendado (privado→público no horário) |
+| 19/12 08:00 | s96 | Clive: o diário | chamada → 018 | agendado (privado→público no horário) |
+| 19/12 13:00 | s97 | Perfume de alguém | tema | agendado (privado→público no horário) |
+| 19/12 19:30 | s98 | Mão no fogo | tema | agendado (privado→público no horário) |
+| 20/12 08:00 | s99 | Multidão olha pra cima | tema | agendado (privado→público no horário) |
+| 20/12 13:00 | s100 | Dor: a menina que não sente | chamada → 019 | agendado (privado→público no horário) |
+| 20/12 19:30 | s101 | Ansiedade de domingo | tema | agendado (privado→público no horário) |
+| 21/12 08:00 | s102 | Dor: por que dói | chamada → 019 | agendado (privado→público no horário) |
+| 21/12 13:00 | s103 | Fala interna | tema | agendado (privado→público no horário) |
+| 21/12 19:30 | s104 | Piscar | tema | agendado (privado→público no horário) |
+| 22/12 08:00 | s105 | Nariz na visão | tema | agendado (privado→público no horário) |
+| 22/12 13:00 | s106 | Rostos: o neurologista | chamada → 020 | agendado (privado→público no horário) |
+| 22/12 19:30 | s107 | Vergonha alheia | tema | agendado (privado→público no horário) |
+| 23/12 08:00 | s108 | Rostos: teste | chamada → 020 | agendado (privado→público no horário) |
+| 23/12 13:00 | s109 | Celular no bolso | tema | agendado (privado→público no horário) |
+| 23/12 19:30 | s110 | Holofote em cena | tema | agendado (privado→público no horário) |
+| 24/12 08:00 | s111 | Música triste | tema | agendado (privado→público no horário) |
+| 24/12 13:00 | s112 | Capgras: impostores | chamada → 021 | agendado (privado→público no horário) |
+| 24/12 19:30 | s113 | Nostalgia de Natal | tema | agendado (privado→público no horário) |
+| 25/12 08:00 | s114 | Capgras: o fio da emoção | chamada → 021 | agendado (privado→público no horário) |
+| 25/12 13:00 | s115 | Dedos enrugados | tema | agendado (privado→público no horário) |
+| 25/12 19:30 | s116 | Dizer o próprio nome | tema | agendado (privado→público no horário) |
+| 26/12 08:00 | s117 | Mentir pra si mesmo | tema | agendado (privado→público no horário) |
+| 26/12 13:00 | s118 | Dança: 1518 | chamada → 022 | agendado (privado→público no horário) |
+| 26/12 19:30 | s119 | Esquece o que ia dizer | tema | agendado (privado→público no horário) |
+| 27/12 08:00 | s120 | Dança: contágio hoje | chamada → 022 | agendado (privado→público no horário) |
+| 27/12 13:00 | s121 | Procrastinar | tema | agendado (privado→público no horário) |
+| 27/12 19:30 | s122 | Beliscar antes de dormir | tema | agendado (privado→público no horário) |
+| 28/12 08:00 | s123 | Comer sem fome | tema | agendado (privado→público no horário) |
+| 28/12 13:00 | s124 | Mão alheia | chamada → 023 | agendado (privado→público no horário) |
+| 28/12 19:30 | s125 | Pé balança | tema | agendado (privado→público no horário) |
+| 29/12 08:00 | s126 | Cérebro dividido | chamada → 023 | agendado (privado→público no horário) |
+| 29/12 13:00 | s127 | Choro do bebê | tema | agendado (privado→público no horário) |
+| 29/12 19:30 | s128 | Lembra onde estava | tema | agendado (privado→público no horário) |
+| 30/12 08:00 | s129 | Frio dá gripe? | tema | agendado (privado→público no horário) |
+| 30/12 13:00 | s130 | Dor dos outros | chamada → 024 | agendado (privado→público no horário) |
+| 30/12 19:30 | s131 | Sorriso falso | tema | agendado (privado→público no horário) |
+| 31/12 08:00 | s132 | Espelho: teste da topada | chamada → 024 | agendado (privado→público no horário) |
+| 31/12 13:00 | s133 | Cair em golpe | tema | agendado (privado→público no horário) |
+| 31/12 19:30 | s134 | Ano novo | tema | agendado (privado→público no horário) |
+
+Gerador: `maquina/shorts_dez.py` (roteiros + meta + `maquina/shorts_dez.json` com os slots).
