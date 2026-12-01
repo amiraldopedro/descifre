@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s102",
+   "criado": "2026-12-01T08:04:16+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:26+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Dor Não Está no Seu Dedo #shorts",
+   "descricao": "Dor como construção cerebral; analgesia de estresse (Beecher, 1946; Melzack & Wall, 1965).\n\nVídeo completo: https://youtu.be/FqWHjQ94YTw\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "dor",
+    "cérebro",
+    "neurociência",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dor: por que dói",
+   "duracao_s": 26,
+   "run": "46601007783",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601007783",
+   "status": "agendado",
+   "youtube_id": "Zq7NZgG3nOQ",
+   "agendado_para": "2026-12-21T11:00:00Z"
+  },
+  {
    "id": "s91",
    "criado": "2026-12-01T08:04:12+00:00",
    "notas": [],
@@ -4660,5 +4692,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:22+00:00"
+ "atualizado": "2026-12-01T08:04:26+00:00"
 }
