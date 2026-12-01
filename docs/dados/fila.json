@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s108",
+   "criado": "2026-12-01T08:04:05+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:12+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Teste: Você Tem Cegueira Para Rostos? #shorts",
+   "descricao": "Prosopagnosia do desenvolvimento, ~2% (Kennerknecht et al., 2006).\n\nVídeo completo: https://youtu.be/hGkjT2cL4IQ\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "teste",
+    "prosopagnosia",
+    "rostos",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Rostos: teste",
+   "duracao_s": 26,
+   "run": "46601059599",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601059599",
+   "status": "agendado",
+   "youtube_id": "3xVYLCGPZyg",
+   "agendado_para": "2026-12-23T11:00:00Z"
+  },
+  {
    "id": "s98",
    "criado": "2026-12-01T08:03:58+00:00",
    "notas": [],
@@ -4565,5 +4597,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:08+00:00"
+ "atualizado": "2026-12-01T08:04:13+00:00"
 }
