@@ -1,6 +1,31 @@
 {
  "itens": [
   {
+   "id": "s96",
+   "criado": "2026-12-01T08:09:16+00:00",
+   "notas": [],
+   "historico": [],
+   "tipo": "short",
+   "titulo": "O Diário Mais Triste do Mundo #shorts",
+   "descricao": "Diário de Clive Wearing descrito em Wearing, Forever Today (2005).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "clive wearing",
+    "diário",
+    "amnésia",
+    "história real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Clive: o diário",
+   "duracao_s": 26,
+   "run": "46602909320",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602909320",
+   "status": "renderizado"
+  },
+  {
    "id": "s119",
    "criado": "2026-12-01T08:08:11+00:00",
    "notas": [],
@@ -5713,5 +5738,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:08:12+00:00"
+ "atualizado": "2026-12-01T08:09:17+00:00"
 }
