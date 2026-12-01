@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s114",
+   "criado": "2026-12-01T08:08:06+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:08:09+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Alguém Acha Que a Mãe É Uma Impostora #shorts",
+   "descricao": "Capgras e via emocional de reconhecimento (Hirstein & Ramachandran, 1997).\n\nVídeo completo: https://youtu.be/7nCiogLNQWw\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "capgras",
+    "reconhecimento",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Capgras: o fio da emoção",
+   "duracao_s": 17,
+   "run": "46602916710",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602916710",
+   "status": "agendado",
+   "youtube_id": "oKjpv5QWaOA",
+   "agendado_para": "2026-12-25T11:00:00Z"
+  },
+  {
    "id": "s79",
    "criado": "2026-12-01T08:08:01+00:00",
    "notas": [],
@@ -5657,5 +5689,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:08:02+00:00"
+ "atualizado": "2026-12-01T08:08:09+00:00"
 }
