@@ -1,0 +1,1374 @@
+{
+ "id": "019",
+ "titulo": "E se você não sentisse dor nenhuma?",
+ "trilha": "suspense2",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você tem dois anos. Está sentada no chão da cozinha, brincando. A sua mãe olha e grita. A sua boca está cheia de sangue.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 801,
+        "escala": 0.65
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 802
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "para": "grito",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801,
+       "sangue": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você mordeu a própria língua até rasgar. E não parou de brincar. Porque não sentiu nada.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801,
+       "sangue": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "SEM DOR"
+      }
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Você nunca vai sentir. Nem queimadura, nem osso quebrado, nem apendicite. Parece um superpoder. É uma das condições mais perigosas que existem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "lampiao",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "PARECE UM SUPERPODER",
+      "sub": "é uma sentença",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.25,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real das pessoas que nasceram sem dor. E do que elas ensinam sobre a coisa que você mais odeia sentir.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ NÃO SENTISSE",
+      "sub": "DOR NENHUMA?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "A menina que não chorava"
+   },
+   "capitulo": "A menina que não chorava",
+   "id": 6
+  },
+  {
+   "texto": "Você se chama Ashlyn. Nasce em dois mil, numa cidade pequena da Geórgia, nos Estados Unidos. Nos primeiros dias, os seus pais acham que ganharam na loteria: o bebê mais calmo do mundo. Você não chora quando tem fome. Não chora na vacina. Não chora nunca.",
+   "local": {
+    "texto": "Patterson, Geórgia",
+    "ano": 2000
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 802
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "TARA BLOCKER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "A MÃE",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ASHLYN",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Aos oito meses, o seu olho fica vermelho e inchado. O médico descobre um arranhão enorme na córnea. Você tinha coçado o próprio olho até ferir. Sem reclamar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.45,
+       "seed": 804,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Depois vem a língua. Depois, a fralda que sai com os dedos em carne viva, porque você mordeu enquanto os dentes nasciam. Os pais passam a te vigiar como quem vigia uma criança à beira de um precipício. O precipício é o seu próprio corpo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 803
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 801,
+        "escala": 0.65
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 802
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F7DCC8",
+       "idade": 0.4,
+       "seed": 802
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "O diagnóstico, raro entre os raros: insensibilidade congênita à dor. Você sente toque, pressão, frio, cócegas. Mas o sinal de dor nunca chega ao cérebro. Não existe. No mundo inteiro, são conhecidas poucas centenas de pessoas como você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.45,
+       "seed": 804,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "INSENSIBILIDADE CONGÊNITA À DOR"
+      }
+     },
+     {
+      "tiro": "texto",
+      "texto": "POUCAS CENTENAS",
+      "sub": "no mundo inteiro"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Os médicos explicam aos seus pais que não existe tratamento. Não há remédio que crie dor. Só existe vigilância. A sua mãe passa a dormir no seu quarto. O seu pai tranca o fogão. A casa inteira vira um lugar à prova de uma criança que não tem medo de nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.45,
+       "seed": 804,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 802
+       },
+       {
+        "traje": "estudante",
+        "x": 1150,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 801,
+        "escala": 0.65
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 803
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "Na escola, as professoras recebem uma lista: olhar os joelhos depois do recreio, não deixar correr em piso molhado, mandar para a enfermaria qualquer vermelhidão. As outras crianças acham que você é durona. Você só não sabe quando se machucou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 800,
+        "pose": "dancando",
+        "rosto": "feliz",
+        "seed": 801,
+        "escala": 0.65
+       },
+       {
+        "traje": "estudante",
+        "x": 1050,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 830,
+        "escala": 0.65
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1350,
+        "pose": "apontando",
+        "rosto": "preocupado",
+        "seed": 831
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "A vida sem alarme"
+   },
+   "capitulo": "A vida sem alarme",
+   "id": 13
+  },
+  {
+   "texto": "Deixa eu explicar o que é a dor, antes de continuar. Ela não é o machucado. É um alarme. Sensores na pele, nos ossos e nos órgãos mandam um sinal elétrico pela medula até o cérebro, e o cérebro cria a sensação para você parar o que está fazendo. É um sistema de segurança. O mais importante que você tem.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "objeto": "raios",
+     "fase": "raios",
+     "quando": 0.2,
+     "rotulo": "A DOR É UM ALARME",
+     "cor": "amarelo"
+    }
+   },
+   "id": 14
+  },
+  {
+   "texto": "Em quem nasce sem dor, o defeito costuma estar num gene que fabrica um canal minúsculo nos nervos da dor. Sem esse canal, o sinal não sai do lugar. Os cientistas descobriram isso em dois mil e seis, estudando uma família no Paquistão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "UM CANAL QUE NÃO ABRE",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua"
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Nessa família, havia um menino de dez anos que ganhava dinheiro nas ruas de Lahore andando sobre brasas e enfiando facas nos braços, para plateias. Os cientistas quiseram conhecê-lo. Chegaram tarde: no aniversário de catorze anos, para impressionar os amigos, ele pulou de um telhado. Morreu.",
+   "local": {
+    "texto": "Lahore, Paquistão",
+    "ano": 2006
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "multidao": {
+       "n": 8,
+       "traje": "campones",
+       "pose": "apontando",
+       "rosto": "assustado"
+      },
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "dancando",
+        "rosto": "feliz",
+        "seed": 807,
+        "escala": 0.7
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#1A1A22",
+       "pele": "#9A6440",
+       "idade": 0.1,
+       "seed": 807
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "idade",
+        "txt": "10 ANOS",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "preto",
+      "texto": "MORREU AOS 14"
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Essa é a regra cruel da condição: a maioria das crianças não passa dos vinte e cinco anos. Não por causa da doença. Por causa de tudo o que a dor teria evitado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "A MAIORIA NÃO PASSA DOS 25",
+      "sub": "por tudo o que a dor teria evitado"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "Você, Ashlyn, cresce com regras que nenhuma outra criança tem. Não pode brincar no recreio sem um adulto olhando. Tem que checar os pés todo dia, à procura de cortes. Tem que tomar banho com termômetro, porque água fervendo e água morna são iguais para você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 801,
+        "escala": 0.65
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "preocupado",
+        "seed": 802
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Aos quatro anos, você quebra o tornozelo e anda nele por dois dias. Aos oito, mete a mão numa panela quente e só percebe pelo cheiro. Nos verões, você desenvolve febre de quarenta graus, porque quem não sente dor também, muitas vezes, não sua.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "lampiao",
+      "camera": "push",
+      "flash": true,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801,
+       "suor": false
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "E tem a parte que ninguém pensa: a apendicite. A infecção no dente. O ataque do coração. Todas as doenças que avisam pela dor, para você, chegam em silêncio. Você pode estar morrendo e não saber.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "quando": 0.2,
+       "cor": "vermelho"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.25,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "Existe um lado que poucos contam: a solidão. Ashlyn diz que as pessoas não acreditam nela. Que, no hospital, com um osso quebrado e sem chorar, já ouviu que estava fingindo. E que a coisa mais difícil não é se machucar. É ver os outros sentindo algo que ela nunca vai entender.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.25,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 801,
+        "escala": 0.8
+       },
+       {
+        "traje": "medico",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "preocupado",
+        "seed": 804
+       }
+      ]
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O outro lado"
+   },
+   "capitulo": "O outro lado",
+   "id": 22
+  },
+  {
+   "texto": "Agora vem o outro lado da moeda. Em dois mil e treze, na Escócia, uma mulher de sessenta e seis anos chamada Jo Cameron vai ao hospital para uma cirurgia na mão, dessas que doem por semanas. Depois da operação, ela recusa os analgésicos. Diz que não precisa.",
+   "local": {
+    "texto": "Inverness, Escócia",
+    "ano": 2013
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 806
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JO CAMERON",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "idade",
+        "txt": "66 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 820
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "O anestesista acha estranho e começa a perguntar. Jo conta que nunca sentiu dor na vida. Que deu à luz sem sentir nada. Que percebe que se queimou no fogão pelo cheiro de carne. E que tem umas cicatrizes nos braços que não sabe de onde vieram.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 806
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 820
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Jo também nunca sente ansiedade. Nem medo. Num acidente de carro, saiu do veículo capotado e foi consolar o outro motorista. Num teste de ansiedade, tirou zero em cem. E esquece as coisas com facilidade. Ela ri muito.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 900,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 806
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "ANSIEDADE: 0 DE 100",
+      "sub": "medo: nenhum"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Geneticistas de Londres descobrem, em dois mil e dezenove, que Jo tem duas mutações raras num gene até então desconhecido, ligado aos canabinoides que o próprio corpo produz. Ela vive, o tempo todo, com um nível alto da molécula que dá a sensação de calma. Nasceu assim.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 805
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JAMES COX",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "GENETICISTA · UCL",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "GENE FAAH-OUT"
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "Ao contrário de Ashlyn, Jo chegou aos setenta e tantos bem de saúde. A diferença: ela sente um pouco de desconforto, o suficiente para tirar a mão do fogo. E a mutação dela também faz as feridas cicatrizarem mais rápido. Hoje, laboratórios estudam o gene dela para criar um analgésico novo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 806
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 821
+       }
+      ]
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "E há um terceiro tipo de pessoa: a que perde a dor no meio da vida. Na hanseníase, doença que ainda existe no Brasil, a bactéria destrói os nervos da pele. A pessoa deixa de sentir as mãos e os pés. E, sem perceber, se queima, se corta, se fere, até perder dedos. Não é a doença que tira os dedos. É a falta do aviso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 840
+       },
+       {
+        "traje": "medico",
+        "x": 1200,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 841
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "nenhuma",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "HANSENÍASE · O AVISO QUE SOME"
+      }
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "A dor que falta e a dor que sobra"
+   },
+   "capitulo": "A dor que falta e a dor que sobra",
+   "id": 29
+  },
+  {
+   "texto": "Agora o espelho. Para cada pessoa que nasce sem dor, existem milhões que vivem com dor demais. No Brasil, pesquisas estimam que uma em cada três pessoas adultas tem dor crônica: dor que dura meses ou anos, muitas vezes sem machucado nenhum. O alarme disparado sem incêndio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "parado",
+       "rosto": "preocupado"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "1 EM CADA 3",
+      "sub": "brasileiros adultos com dor crônica"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "E é aí que Ashlyn e Jo viram esperança. Se um gene desligado tira toda a dor, um remédio que desligue só um pouco desse gene pode tirar a dor que sobra, sem viciar como a morfina. Dezenas de laboratórios tentam isso desde dois mil e seis. Em dois mil e vinte e cinco, o primeiro analgésico desse tipo foi aprovado nos Estados Unidos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "O CANAL NAV1.7",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 850,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 822
+       },
+       {
+        "traje": "jaleco",
+        "x": 1150,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 823
+       }
+      ]
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "Ashlyn, hoje adulta, participa de pesquisas. Diz que gostaria de sentir dor uma vez, só para saber como é. E que a pergunta que mais ouve é: você não tem sorte? A resposta dela: a dor existe por um motivo. Eu daria qualquer coisa para ter o aviso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.25,
+       "seed": 801
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "“EU DARIA QUALQUER COISA PARA TER O AVISO”",
+      "sub": "Ashlyn Blocker"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Em dois mil e dezenove, pesquisadores conseguiram criar, em laboratório, neurônios de dor a partir de células da pele de Ashlyn e de outras pessoas como ela. Pela primeira vez, puderam ver o defeito funcionando numa placa de vidro, e testar remédios nele. O corpo delas virou o mapa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 842
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "NEURÔNIOS NUMA PLACA"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 34
+  },
+  {
+   "texto": "Pensa na última vez que você sentiu dor. Uma topada, uma queimadura, uma dor de cabeça. Você xingou. Agora pensa no que ela fez: te fez parar, olhar, cuidar. Ela é a parte do seu cérebro que mais se importa com você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "A PARTE QUE SE IMPORTA"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "E a dor é fabricada na cabeça, não no machucado. Por isso um soldado ferido pode não sentir nada até o fim da batalha. Por isso um dedo amputado pode doer anos depois. Por isso medo e tristeza aumentam a dor, e uma mão amiga diminui. O alarme é inteligente. Às vezes, inteligente demais.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cabeca",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F7DCC8",
+       "idade": 0.7,
+       "seed": 806
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "Me conta nos comentários: se pudesse escolher, você viveria sem dor?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Você viveria sem dor?",
+    "a": "Sim, sem pensar",
+    "b": "Não, depois desse vídeo"
+   },
+   "id": 37
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 38
+  },
+  {
+   "texto": "No próximo episódio: e se você acordasse e não reconhecesse nenhum rosto, nem o da sua própria mãe? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 39
+  }
+ ]
+}
