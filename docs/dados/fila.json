@@ -222,6 +222,38 @@
    "agendado_para": "2026-12-27T16:00:00Z"
   },
   {
+   "id": "s118",
+   "criado": "2026-12-01T08:05:28+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:37+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "A Cidade Que Dançou Até Morrer (1518) #shorts",
+   "descricao": "Praga da dança de Estrasburgo, 1518 (Waller, A Time to Dance, a Time to Die, 2008).\n\nVídeo completo: https://youtu.be/e29XTwpjwpU\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "praga da dança",
+    "1518",
+    "histeria coletiva",
+    "história",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dança: 1518",
+   "duracao_s": 36,
+   "run": "46601141721",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601141721",
+   "status": "agendado",
+   "youtube_id": "Gzo0MVKG6JY",
+   "agendado_para": "2026-12-26T16:00:00Z"
+  },
+  {
    "id": "s129",
    "criado": "2026-12-01T08:05:22+00:00",
    "notas": [],
@@ -5519,5 +5551,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:05:59+00:00"
+ "atualizado": "2026-12-01T08:06:01+00:00"
 }
