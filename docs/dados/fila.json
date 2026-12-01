@@ -199,10 +199,15 @@
    "id": "s51",
    "criado": "2026-11-24T13:49:38+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T04:56:43+00:00",
+     "status": "rascunho"
+    }
+   ],
    "tipo": "short",
    "titulo": "93% Se Acham Acima da Média. Você Também? #shorts",
-   "descricao": "Superioridade ilusória: no estudo de Ola Svenson (1981), 93% dos motoristas americanos (e 69% dos suecos) se colocaram acima da mediana em habilidade ao dirigir.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Superioridade ilusória: no estudo de Ola Svenson (1981), 93% dos motoristas americanos (e 69% dos suecos) se colocaram acima da mediana em habilidade ao dirigir.\n\nVídeo completo: https://youtu.be/D3enVn9AkA0\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "superioridade ilusória",
     "viés",
@@ -215,9 +220,10 @@
    "thumb_texto": {},
    "tema": "Acima da média",
    "duracao_s": 21,
-   "run": "45406777439",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/45406777439",
-   "status": "renderizado"
+   "run": "46578964018",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578964018",
+   "status": "rascunho",
+   "youtube_id": "J_Y8nVs6LQ8"
   },
   {
    "id": "s50",
@@ -2492,5 +2498,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T04:56:43+00:00"
+ "atualizado": "2026-12-01T04:56:57+00:00"
 }
