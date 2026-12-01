@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s116",
+   "criado": "2026-12-01T08:04:54+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:05:04+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Ouve Seu Nome no Meio do Barulho #shorts",
+   "descricao": "Efeito coquetel (Cherry, 1953; Moray, 1959).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "efeito coquetel",
+    "atenção",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Dizer o próprio nome",
+   "duracao_s": 19,
+   "run": "46601125970",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601125970",
+   "status": "agendado",
+   "youtube_id": "xPPuXDv0c7M",
+   "agendado_para": "2026-12-25T22:30:00Z"
+  },
+  {
    "id": "s115",
    "criado": "2026-12-01T08:04:49+00:00",
    "notas": [],
@@ -4947,5 +4979,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:59+00:00"
+ "atualizado": "2026-12-01T08:05:04+00:00"
 }
