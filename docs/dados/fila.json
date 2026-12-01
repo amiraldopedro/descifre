@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s81",
+   "criado": "2026-12-01T08:02:51+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:00+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Conta Quantos F Tem Nesta Frase (90% Erram) #shorts",
+   "descricao": "Teste clássico de leitura fonológica.\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "teste",
+    "quantos f",
+    "cérebro",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Conta os F",
+   "duracao_s": 23,
+   "run": "46600825478",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600825478",
+   "status": "agendado",
+   "youtube_id": "C_O_C5aI_GQ",
+   "agendado_para": "2026-12-14T11:00:00Z"
+  },
+  {
    "id": "s75",
    "criado": "2026-12-01T08:02:50+00:00",
    "notas": [],
@@ -4022,5 +4054,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:02:57+00:00"
+ "atualizado": "2026-12-01T08:03:01+00:00"
 }
