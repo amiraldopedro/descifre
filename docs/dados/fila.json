@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s106",
+   "criado": "2026-12-01T08:04:38+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:43+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ele Não Reconhece o Próprio Rosto no Espelho #shorts",
+   "descricao": "Prosopagnosia; prevalência ~2% (Kennerknecht et al., 2006); Sacks, The Mind's Eye (2010).\n\nVídeo completo: https://youtu.be/hGkjT2cL4IQ\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "prosopagnosia",
+    "rostos",
+    "cérebro",
+    "caso real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Rostos: o neurologista",
+   "duracao_s": 32,
+   "run": "46601042692",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601042692",
+   "status": "agendado",
+   "youtube_id": "aqrlLBibEkk",
+   "agendado_para": "2026-12-22T16:00:00Z"
+  },
+  {
    "id": "s110",
    "criado": "2026-12-01T08:04:29+00:00",
    "notas": [],
@@ -4788,5 +4820,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:38+00:00"
+ "atualizado": "2026-12-01T08:04:44+00:00"
 }
