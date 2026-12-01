@@ -119,10 +119,15 @@
    "id": "s47",
    "criado": "2026-11-24T13:51:06+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T04:58:29+00:00",
+     "status": "rascunho"
+    }
+   ],
    "tipo": "short",
    "titulo": "Bateria Social Existe? O Que Acontece no Seu Cérebro na Festa #shorts",
-   "descricao": "Teoria da ativação cortical de Hans Eysenck (1967): introvertidos teriam um nível basal de ativação mais alto, por isso se saturam antes com estímulos. Leikas e Ilmarinen (2017) mostraram cansaço cerca de 3 horas depois de comportamento extrovertido, mesmo em extrovertidos.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Teoria da ativação cortical de Hans Eysenck (1967): introvertidos teriam um nível basal de ativação mais alto, por isso se saturam antes com estímulos. Leikas e Ilmarinen (2017) mostraram cansaço cerca de 3 horas depois de comportamento extrovertido, mesmo em extrovertidos.\n\nVídeo completo: https://youtu.be/nq2w988sRd8\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "bateria social",
     "introvertido",
@@ -136,9 +141,10 @@
    "thumb_texto": {},
    "tema": "Bateria social",
    "duracao_s": 41,
-   "run": "45406721667",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/45406721667",
-   "status": "renderizado"
+   "run": "46578928692",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578928692",
+   "status": "rascunho",
+   "youtube_id": "YMWlJYnL97I"
   },
   {
    "id": "s46",
@@ -2504,5 +2510,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T04:57:19+00:00"
+ "atualizado": "2026-12-01T04:58:30+00:00"
 }
