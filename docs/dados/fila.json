@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s71",
+   "criado": "2026-12-01T07:56:00+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:56:03+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Sua Voz Gravada Parece Estranha #shorts",
+   "descricao": "Condução óssea x aérea (Békésy, 1949).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "voz gravada",
+    "corpo",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Voz gravada",
+   "duracao_s": 18,
+   "run": "46600744158",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600744158",
+   "status": "agendado",
+   "youtube_id": "scO9WvWPDfE",
+   "agendado_para": "2026-12-10T22:30:00Z"
+  },
+  {
    "id": "024",
    "criado": "2026-12-01T07:55:32+00:00",
    "notas": [],
@@ -3639,5 +3670,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:55:42+00:00"
+ "atualizado": "2026-12-01T07:56:04+00:00"
 }
