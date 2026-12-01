@@ -1,0 +1,1717 @@
+{
+ "id": "014",
+ "titulo": "E se roubassem o seu cérebro depois de morto?",
+ "trilha": "misterio2",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você morre às uma e quinze da manhã, num hospital em Princeton. Pediu que o seu corpo fosse cremado e as cinzas espalhadas em segredo. Não queria virar relíquia.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.6
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Sete horas depois, um homem abre o seu crânio com uma serra e tira o seu cérebro. Pesa, fotografa, e leva para casa num pote.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "vermelho"
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Ninguém autorizou. E o seu cérebro vai passar os próximos quarenta anos viajando pelos Estados Unidos no porta-malas de um carro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.9,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real do que aconteceu com o cérebro de Albert Einstein. E do que ele diz, ou não diz, sobre a sua cabeça.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE ROUBASSEM",
+      "sub": "O SEU CÉREBRO?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O menino que demorou a falar"
+   },
+   "capitulo": "O menino que demorou a falar",
+   "id": 6
+  },
+  {
+   "texto": "Você nasce em mil oitocentos e setenta e nove, em Ulm, na Alemanha. A sua mãe se assusta com o tamanho da sua cabeça. Você demora a falar, e quando fala, repete as frases baixinho antes de dizer em voz alta. A empregada te chama de bobinho.",
+   "local": {
+    "texto": "Ulm, Alemanha",
+    "ano": 1879
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "grua",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.05,
+       "seed": 301
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "ALBERT EINSTEIN",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Aos cinco anos, doente na cama, você ganha do seu pai uma bússola. A agulha se mexe sozinha, sem ninguém tocar. Você conta, décadas depois, que tremeu de frio: alguma coisa invisível estava ali, por trás das coisas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.05,
+       "seed": 301
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.8
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ALGO INVISÍVEL POR TRÁS DAS COISAS”",
+      "sub": "Einstein, sobre a bússola"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Na escola, você odeia a disciplina militar. Um professor diz que você nunca vai dar em nada. Você larga o colégio aos quinze anos, sem diploma, e vai atrás da família na Itália.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 700,
+        "pose": "apontando",
+        "rosto": "fechado",
+        "seed": 310
+       },
+       {
+        "traje": "estudante",
+        "x": 1100,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 301,
+        "escala": 0.8
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 301
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Você é reprovado no vestibular da escola politécnica de Zurique. Passa na segunda tentativa. Depois de formado, nenhuma universidade te quer. Você acaba num escritório de patentes, em Berna, avaliando invenções dos outros.",
+   "local": {
+    "texto": "Berna, Suíça",
+    "ano": 1902
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "governo",
+      "hora": "dia",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 301
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "ESCRITÓRIO DE PATENTES",
+        "x": 62,
+        "y": 30
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "E é ali, entre um pedido de patente e outro, que você faz o impossível. Em mil novecentos e cinco, com vinte e seis anos, publica quatro artigos que mudam a física. Um deles explica que o tempo não passa igual para todo mundo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 301
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "idade",
+        "txt": "26 ANOS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "data",
+        "txt": "1905",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "surpresa",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "tunel"
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "Você conta que pensa em imagens, não em palavras. Que se imaginou cavalgando num raio de luz. Que sentia as ideias no corpo antes de conseguir escrevê-las.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 301
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "objeto": "raios",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "PENSAR EM IMAGENS",
+       "fase": "raios"
+      }
+     }
+    ]
+   },
+   "id": 12
+  },
+  {
+   "texto": "Você casa com Mileva, uma colega de faculdade, física como você. Tem dois filhos com ela. O casamento azeda, e anos depois você promete a ela o dinheiro de um futuro Prêmio Nobel como parte do divórcio. Você ainda não tinha ganhado. Ganhou. E pagou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 330
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MILEVA MARIĆ",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "FÍSICA · A PRIMEIRA ESPOSA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "O homem mais famoso do mundo"
+   },
+   "capitulo": "O homem mais famoso do mundo",
+   "id": 14
+  },
+  {
+   "texto": "Em mil novecentos e dezenove, um eclipse confirma a sua teoria: a luz das estrelas se curva perto do Sol. No dia seguinte, os jornais do mundo inteiro estampam o seu nome. Você vira o primeiro cientista celebridade.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 301
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Você ganha o Nobel em mil novecentos e vinte e um. Foge da Alemanha nazista em mil novecentos e trinta e três e se instala em Princeton, nos Estados Unidos, onde passa o resto da vida, com o cabelo desgrenhado, sem meias, andando de bicicleta.",
+   "local": {
+    "texto": "Princeton, Nova Jersey",
+    "ano": 1933
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "feliz",
+        "seed": 301
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Todo mundo quer saber: o que tem dentro dessa cabeça? Você mesmo acha a pergunta boba. Diz que não tem talento especial, só uma curiosidade apaixonada. E deixa escrito que não quer ser estudado nem venerado depois de morto.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“SÓ UMA CURIOSIDADE APAIXONADA”",
+      "sub": "Einstein, sobre si mesmo"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "Em Princeton, você passa os últimos vinte anos tentando uma teoria que una todas as forças da natureza. Não consegue. Os físicos mais jovens já te acham ultrapassado. Você continua, sozinho, com um lápis.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 301
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Na véspera da morte, você ainda pede os seus cálculos e os óculos. Até o fim, trabalha. Ao lado da cama, doze páginas de equações que nunca fecharam.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "O patologista com uma serra"
+   },
+   "capitulo": "O patologista com uma serra",
+   "id": 20
+  },
+  {
+   "texto": "Dezoito de abril de mil novecentos e cinquenta e cinco. Você tem setenta e seis anos e um aneurisma na barriga que estourou. Recusa a cirurgia: quer ir com elegância. Morre de madrugada, murmurando palavras em alemão que a enfermeira não entende.",
+   "local": {
+    "texto": "Hospital de Princeton",
+    "ano": 1955
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.35
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.6,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.4,
+       "seed": 308,
+       "chapeu": "touca"
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "O patologista de plantão se chama Thomas Harvey. Quarenta e dois anos. Ele faz a autópsia de rotina. E então, sem pedir a ninguém, serra o seu crânio, retira o cérebro e o coloca num pote de formol.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "THOMAS HARVEY",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PATOLOGISTA · 42 ANOS",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "flash": true
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "Ele também retira os seus olhos e os entrega ao seu oftalmologista, que os guarda num cofre de banco em Nova Jersey. Até onde se sabe, estão lá até hoje.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "direita",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "OS OLHOS",
+      "sub": "num cofre de banco, até hoje"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "No dia seguinte, o seu filho Hans Albert lê no jornal que o cérebro do pai foi removido. Ele fica furioso. Harvey o convence, por telefone, de que é pela ciência. Que vai estudar o órgão e publicar os resultados. Hans aceita, com uma condição: só para a ciência, nunca para o espetáculo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 303
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "HANS ALBERT EINSTEIN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "O FILHO",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "raiva",
+      "quando": 0.4,
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Harvey pesa o cérebro: um quilo e duzentos e trinta gramas. Menos que a média de um homem adulto. Fotografa de todos os ângulos. Depois, corta em duzentos e quarenta blocos, e manda fatiar em lâminas finíssimas, mais de mil.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro",
+      "ate": 0.4
+     },
+     {
+      "tiro": "texto",
+      "texto": "1.230 GRAMAS",
+      "sub": "abaixo da média",
+      "ate": 0.65
+     },
+     {
+      "tiro": "texto",
+      "texto": "240 BLOCOS",
+      "sub": "e mais de mil lâminas"
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Ele manda pedaços para alguns dos maiores neurologistas da época. E espera. Os relatórios voltam todos iguais: nada de especial. É um cérebro normal.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 800,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 320
+       },
+       {
+        "traje": "jaleco",
+        "x": 1150,
+        "pose": "apontando",
+        "rosto": "preocupado",
+        "seed": 321
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“NADA DE ESPECIAL”",
+      "sub": "os primeiros relatórios"
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Quarenta anos no porta-malas"
+   },
+   "capitulo": "Quarenta anos no porta-malas",
+   "id": 27
+  },
+  {
+   "texto": "Harvey não publica nada. É demitido do hospital. Perde a licença médica anos depois, por reprovar num exame. O casamento acaba. E ele carrega o cérebro com ele, de mudança em mudança: Filadélfia, Kansas, Missouri.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 960,
+        "pose": "andando",
+        "rosto": "preocupado",
+        "seed": 302
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Os potes ficam guardados numa caixa de cidra, debaixo de um refrigerador de cerveja. Por mais de vinte anos, quase ninguém sabe onde o cérebro de Einstein está.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "quarto-hotel",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "lampiao",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 29
+  },
+  {
+   "texto": "Em mil novecentos e setenta e oito, um jornalista iniciante chamado Steven Levy recebe uma missão: achar o cérebro. Ele encontra Harvey em Wichita, no Kansas. O médico abre uma caixa e mostra dois potes de vidro com pedaços boiando. O repórter conta que quase caiu da cadeira.",
+   "local": {
+    "texto": "Wichita, Kansas",
+    "ano": 1978
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 307
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "STEVEN LEVY",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "JORNALISTA",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 307
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "A reportagem sai e o mundo redescobre o cérebro. Cientistas começam a pedir amostras. Harvey, que tinha setenta anos e trabalhava numa fábrica de plástico, passa a mandar fatias pelo correio, em potes de maionese.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 322
+       }
+      ]
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "Em mil novecentos e noventa e sete, já com oitenta e quatro anos, Harvey atravessa os Estados Unidos de carro com um escritor, levando o cérebro no porta-malas, para entregar um pedaço à neta de Einstein, na Califórnia. Ela recusa. Não quer aquilo em casa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "pessoa": "andando",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.9,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 306
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "No ano seguinte, ele devolve o que restou ao hospital de Princeton, o mesmo de onde tirou. Diz que está aliviado. Morre em dois mil e sete, aos noventa e quatro anos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dourado",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.9,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "Harvey nunca ganhou dinheiro com o cérebro. Recusou ofertas. Dizia que só queria fazer a coisa certa. Para a família Einstein, ele era um ladrão. Para alguns cientistas, um guardião. Ele mesmo, perto do fim, disse que não sabia se faria tudo de novo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.9,
+       "seed": 302,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "LADRÃO OU GUARDIÃO?"
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O que acharam lá dentro"
+   },
+   "capitulo": "O que acharam lá dentro",
+   "id": 35
+  },
+  {
+   "texto": "E a ciência? Em mil novecentos e oitenta e cinco, a pesquisadora Marian Diamond, da Universidade da Califórnia, recebe quatro pedaços pelo correio. Ela conta as células.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 305
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "MARIAN DIAMOND",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROANATOMISTA · BERKELEY",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 305
+       }
+      ]
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "Ela encontra, numa região, mais células de apoio por neurônio do que em outros cérebros. São as células gliais, que alimentam e limpam os neurônios. A manchete sai no mundo todo: o segredo do gênio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "CÉLULAS GLIAIS",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“O SEGREDO DO GÊNIO”",
+      "sub": "manchetes de 1985"
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "Depois, vieram as críticas. Os cérebros de comparação eram de homens mais jovens, mortos em hospital de veteranos. A diferença podia ser só idade. O estudo não provava nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 305
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.6,
+       "seed": 304,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "OS CRÍTICOS",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "Em mil novecentos e noventa e nove, a neurocientista Sandra Witelson, no Canadá, analisa as fotos e os pedaços e descobre algo mais chamativo: a região do seu cérebro ligada ao raciocínio espacial e matemático é quinze por cento mais larga que o normal, e falta um sulco que quase todo mundo tem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 306
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "SANDRA WITELSON",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · CANADÁ",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.35
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "LOBO PARIETAL · +15%"
+      }
+     }
+    ]
+   },
+   "id": 39
+  },
+  {
+   "texto": "Em dois mil e treze, com fotos que Harvey tinha guardado e ninguém tinha visto, outro grupo descreve mais dobras do que o normal na parte da frente do cérebro. A imprensa adora de novo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "frontal",
+       "quando": 0.2,
+       "cor": "amarelo",
+       "rotulo": "MAIS DOBRAS"
+      }
+     }
+    ]
+   },
+   "id": 40
+  },
+  {
+   "texto": "Aqui eu entro. Todos esses estudos têm o mesmo problema: é um cérebro só, comparado depois de já se saber que era de um gênio. Quando você procura algo especial, acha. É como ler o futuro na borra do café: sempre aparece um desenho.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.2,
+     "rotulo": "UM CÉREBRO SÓ",
+     "cor": "amarelo"
+    }
+   },
+   "id": 41
+  },
+  {
+   "texto": "Um psicólogo chamado Terence Hines revisou tudo em dois mil e catorze e concluiu: nenhum estudo mostra, de forma convincente, qualquer coisa que explique a genialidade de Einstein. O cérebro mais famoso do mundo pode ser, simplesmente, um cérebro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.6,
+       "seed": 304,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“NADA CONVINCENTE”",
+      "sub": "Terence Hines, 2014"
+     }
+    ]
+   },
+   "id": 42
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 43
+  },
+  {
+   "texto": "Então, de onde veio Einstein? Provavelmente de uma mistura que não cabe num pote: a bússola aos cinco anos, a teimosia de largar a escola, dez anos pensando num só problema no escritório de patentes, e a liberdade de imaginar coisas que ninguém imaginava.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 301
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.65
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "tunel"
+     }
+    ]
+   },
+   "id": 44
+  },
+  {
+   "texto": "O seu cérebro muda com o que você faz com ele. Músicos têm regiões de audição maiores. Taxistas de Londres têm o hipocampo maior. A dobra a mais de Einstein pode ser causa da genialidade, ou consequência de sessenta anos pensando em física.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "PLASTICIDADE",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "O CÉREBRO MUDA"
+      }
+     }
+    ]
+   },
+   "id": 45
+  },
+  {
+   "texto": "Hoje, pedaços do cérebro estão num museu na Filadélfia, outros num museu de Londres, e as lâminas restantes foram doadas em dois mil e dez ao Museu Nacional de Saúde e Medicina, nos Estados Unidos. Você pode ir lá e ver fatias de Einstein numa vitrine. Ele não queria. Está lá mesmo assim.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 46
+  },
+  {
+   "texto": "E o que Einstein pediu, ninguém respeitou. Pensa nisso: você acha certo estudar o cérebro de alguém que disse que não queria?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Foi certo guardar o cérebro dele?",
+    "a": "Sim, pela ciência",
+    "b": "Não, ele não quis"
+   },
+   "id": 47
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 48
+  },
+  {
+   "texto": "Me conta nos comentários. E lembra: a próxima grande ideia não vai sair de um pote. Vai sair de uma cabeça como a sua, fazendo uma pergunta que ninguém fez.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 301
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.6
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 49
+  },
+  {
+   "texto": "No próximo episódio: e se você fosse criado trancado num porão, sem ver ninguém, até os dezesseis anos? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 50
+  }
+ ]
+}
