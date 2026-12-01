@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s110",
+   "criado": "2026-12-01T08:04:29+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:38+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Ninguém Reparou na Sua Camisa (Efeito Holofote) #shorts",
+   "descricao": "Efeito holofote (Gilovich et al., 2000).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "efeito holofote",
+    "ansiedade social",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Holofote em cena",
+   "duracao_s": 22,
+   "run": "46601076627",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601076627",
+   "status": "agendado",
+   "youtube_id": "ffVic5tw_a8",
+   "agendado_para": "2026-12-23T22:30:00Z"
+  },
+  {
    "id": "s107",
    "criado": "2026-12-01T08:04:27+00:00",
    "notas": [],
@@ -4756,5 +4788,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:36+00:00"
+ "atualizado": "2026-12-01T08:04:38+00:00"
 }
