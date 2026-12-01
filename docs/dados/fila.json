@@ -69,10 +69,15 @@
    "id": "s45",
    "criado": "2026-11-24T13:53:02+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T05:00:21+00:00",
+     "status": "rascunho"
+    }
+   ],
    "tipo": "short",
    "titulo": "Cada Tipo de Pai Cria Um Tipo de Filho (Baumrind) #shorts",
-   "descricao": "Os estilos de criação de Diana Baumrind (1966/1971): autoritário, permissivo e autoritativo (firme e afetuoso), mais o negligente acrescentado por Maccoby e Martin (1983). Filhos de pais autoritativos tendem a ter mais autoestima e autonomia.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Os estilos de criação de Diana Baumrind (1966/1971): autoritário, permissivo e autoritativo (firme e afetuoso), mais o negligente acrescentado por Maccoby e Martin (1983). Filhos de pais autoritativos tendem a ter mais autoestima e autonomia.\n\nVídeo completo: https://youtu.be/nq2w988sRd8\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Sneaky Snitch\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "estilos parentais",
     "Baumrind",
@@ -86,9 +91,10 @@
    "thumb_texto": {},
    "tema": "Cada tipo de pai",
    "duracao_s": 44,
-   "run": "45406692289",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/45406692289",
-   "status": "renderizado"
+   "run": "46578910763",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578910763",
+   "status": "rascunho",
+   "youtube_id": "CY7YT9hE3pM"
   },
   {
    "id": "s48",
@@ -2516,5 +2522,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T04:59:33+00:00"
+ "atualizado": "2026-12-01T05:00:22+00:00"
 }
