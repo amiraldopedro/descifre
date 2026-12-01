@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s64",
+   "criado": "2026-12-01T07:49:58+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:50:04+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "O Homem Que Não Guardou Uma Lembrança em 55 Anos #shorts",
+   "descricao": "Paciente H.M. (Henry Molaison), Scoville & Milner, 1957; Corkin, Permanent Present Tense, 2013.\n\nVídeo completo: https://youtu.be/SsHYlcIWBqY\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "paciente hm",
+    "hipocampo",
+    "memória",
+    "caso real",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "H.M.: 1953",
+   "duracao_s": 33,
+   "run": "46600688370",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600688370",
+   "status": "agendado",
+   "youtube_id": "frBYJMJn4io",
+   "agendado_para": "2026-12-08T16:00:00Z"
+  },
+  {
    "id": "s65",
    "criado": "2026-12-01T07:49:40+00:00",
    "notas": [],
@@ -3377,5 +3409,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:49:48+00:00"
+ "atualizado": "2026-12-01T07:50:04+00:00"
 }
