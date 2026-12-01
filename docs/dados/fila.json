@@ -1,6 +1,37 @@
 {
  "itens": [
   {
+   "id": "s91",
+   "criado": "2026-12-01T08:04:12+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:21+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que a Mão 'Morre' Quando Você Dorme em Cima #shorts",
+   "descricao": "Parestesia por compressão nervosa.\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "mão dormente",
+    "corpo",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Mão dormente",
+   "duracao_s": 19,
+   "run": "46600907276",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600907276",
+   "status": "agendado",
+   "youtube_id": "YrlpOjDja-w",
+   "agendado_para": "2026-12-17T16:00:00Z"
+  },
+  {
    "id": "s93",
    "criado": "2026-12-01T08:04:11+00:00",
    "notas": [],
@@ -4629,5 +4660,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:16+00:00"
+ "atualizado": "2026-12-01T08:04:22+00:00"
 }
