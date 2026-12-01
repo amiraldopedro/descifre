@@ -144,10 +144,15 @@
    "id": "s46",
    "criado": "2026-11-24T13:51:02+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T04:57:19+00:00",
+     "status": "rascunho"
+    }
+   ],
    "tipo": "short",
    "titulo": "Por Que Você Faz o Que Todo Mundo Faz (Experimento Real) #shorts",
-   "descricao": "O experimento de conformidade de Solomon Asch (1951): cerca de 75% dos participantes concordaram com a resposta errada do grupo pelo menos uma vez; no total, 37% das respostas seguiram a maioria. A cena do elevador vem do programa Candid Camera (1962).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "O experimento de conformidade de Solomon Asch (1951): cerca de 75% dos participantes concordaram com a resposta errada do grupo pelo menos uma vez; no total, 37% das respostas seguiram a maioria. A cena do elevador vem do programa Candid Camera (1962).\n\nVídeo completo: https://youtu.be/sZwWHfmSUzU\n\n#psicologia #curiosidades #shorts\n\nMúsica: \"Unseen Horrors\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tags": [
     "experimento de Asch",
     "conformidade",
@@ -161,9 +166,10 @@
    "thumb_texto": {},
    "tema": "Poder da má influência",
    "duracao_s": 48,
-   "run": "45406708518",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/45406708518",
-   "status": "renderizado"
+   "run": "46578946889",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578946889",
+   "status": "rascunho",
+   "youtube_id": "dsKsC1V9e5Y"
   },
   {
    "id": "s49",
@@ -2498,5 +2504,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T04:56:57+00:00"
+ "atualizado": "2026-12-01T04:57:19+00:00"
 }
