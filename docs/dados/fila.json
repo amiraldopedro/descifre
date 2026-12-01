@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s74",
+   "criado": "2026-12-01T07:59:51+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:59:56+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Diga a Cor, Não a Palavra (Você Vai Travar) #shorts",
+   "descricao": "Efeito Stroop (Stroop, 1935).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "efeito stroop",
+    "teste",
+    "cérebro",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Stroop",
+   "duracao_s": 21,
+   "run": "46600767726",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600767726",
+   "status": "agendado",
+   "youtube_id": "LQCb2KPnl10",
+   "agendado_para": "2026-12-11T22:30:00Z"
+  },
+  {
    "id": "s70",
    "criado": "2026-12-01T07:58:44+00:00",
    "notas": [],
@@ -3766,5 +3798,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:58:52+00:00"
+ "atualizado": "2026-12-01T07:59:56+00:00"
 }
