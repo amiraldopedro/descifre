@@ -318,6 +318,11 @@
     {
      "quando": "2026-12-01T05:48:58+00:00",
      "status": "rascunho"
+    },
+    {
+     "quando": "2026-12-01T06:48:46+00:00",
+     "status": "agendado",
+     "para": "2026-12-06T13:00:00-03:00"
     }
    ],
    "tipo": "short",
@@ -338,8 +343,9 @@
    "duracao_s": 17,
    "run": "46584971173",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46584971173",
-   "status": "rascunho",
-   "youtube_id": "YNqKa30FgoU"
+   "status": "agendado",
+   "youtube_id": "YNqKa30FgoU",
+   "agendado_para": "2026-12-06T13:00:00-03:00"
   },
   {
    "id": "c01",
@@ -2863,5 +2869,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T06:47:50+00:00"
+ "atualizado": "2026-12-01T06:48:48+00:00"
 }
