@@ -1,0 +1,1314 @@
+{
+ "id": "020",
+ "titulo": "E se você não reconhecesse nenhum rosto?",
+ "trilha": "misterio2",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você acorda num quarto de hospital. Uma mulher está sentada ao lado da cama, segurando a sua mão, chorando.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 901
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 902
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você olha bem. Olhos, nariz, boca. Não faz ideia de quem é. Ela diz: filho, sou eu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.6,
+       "seed": 902
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "É a sua mãe. Você a vê todos os dias há trinta anos. E, a partir de hoje, nunca mais vai reconhecer o rosto dela. Nem o de ninguém. Nem o seu.",
+   "lofi": "forte",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "acao": "apagar",
+       "quando": 0.2,
+       "cor": "vermelho"
+      },
+      "ate": 0.6
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real da cegueira para rostos: a condição que atinge uma pessoa em cada cinquenta, e que a maioria delas nem sabe que tem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ NÃO RECONHECESSE",
+      "sub": "NENHUM ROSTO?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O soldado que não via rostos"
+   },
+   "capitulo": "O soldado que não via rostos",
+   "id": 6
+  },
+  {
+   "texto": "Alemanha, mil novecentos e quarenta e quatro. Um soldado de vinte e quatro anos leva um tiro na cabeça. Sobrevive. Quando acorda, enxerga tudo: a cama, a janela, as mãos da enfermeira. Mas os rostos viraram uma mancha. Ele sabe que são rostos. Não sabe de quem.",
+   "local": {
+    "texto": "Alemanha",
+    "ano": 1944
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 905
+       },
+       {
+        "traje": "medico",
+        "x": 1200,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 904
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.2,
+       "seed": 905,
+       "sangue": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "idade",
+        "txt": "24 ANOS · SOLDADO",
+        "x": 8,
+        "y": 36
+       }
+      ],
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "O neurologista que o atende, Joachim Bodamer, nota que ele reconhece a mãe pela voz, a esposa pelo andar, um amigo por uma verruga. Só não pelo rosto. Bodamer inventa um nome para isso: prosopagnosia. Do grego: não conhecer a face.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 904
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "JOACHIM BODAMER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · 1947",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "PROSOPAGNOSIA",
+      "sub": "não conhecer a face"
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Durante cinquenta anos, a ciência achou que isso só acontecia depois de uma lesão: tiro, derrame, pancada. Um caso aqui, outro ali. Raríssimo. Estava errada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 904
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "O soldado de Bodamer voltou para casa. Aprendeu a reconhecer a esposa pelo vestido e pela voz. Uma vez, num almoço de família, conversou meia hora com a cunhada achando que era a mulher. Só percebeu quando ela riu de um jeito diferente.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-medieval",
+      "hora": "dourado",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 800,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 905
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1050,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 920
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1300,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 921
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.2,
+       "seed": 905
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "A máquina de rostos"
+   },
+   "capitulo": "A máquina de rostos",
+   "id": 11
+  },
+  {
+   "texto": "Deixa eu explicar como você reconhece um rosto. Existe uma região do seu cérebro, atrás e embaixo, do tamanho de um grão de feijão, que faz só isso. Ela compara distâncias: olhos, nariz, boca, a forma do todo. Em menos de duzentos milissegundos, ela diz quem é. Você não pensa. Só sabe.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.2,
+     "rotulo": "A ÁREA DOS ROSTOS",
+     "cor": "amarelo"
+    }
+   },
+   "id": 12
+  },
+  {
+   "texto": "Essa região foi mapeada em mil novecentos e noventa e sete por uma neurocientista chamada Nancy Kanwisher, usando ressonância magnética. Ela mostrou fotos de rostos e de objetos para voluntários. Um pontinho acendia só para rostos. Ela chamou de área fusiforme da face.",
+   "local": {
+    "texto": "MIT, Boston",
+    "ano": 1997
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 907
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "NANCY KANWISHER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIENTISTA · MIT",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 907
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "sentado",
+        "rosto": "neutro",
+        "seed": 910
+       }
+      ]
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "É por isso que você vê rostos em tomadas, em nuvens, na frente de carros. A máquina é tão sensível que dispara com qualquer coisa que tenha dois pontos e um traço. E é por isso que, quando ela quebra, nada mais substitui.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "ROSTOS EM TODO LUGAR"
+   },
+   "id": 14
+  },
+  {
+   "texto": "Em quem tem a condição de nascença, a área está lá, mas as ligações dela com o resto do cérebro são mais fracas. Como um aparelho de som ligado numa tomada ruim: funciona, mas falha. E parece ser genético: em muitas famílias, pai, filho e neto têm a mesma dificuldade, e nenhum deles sabia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "LIGAÇÕES FRACAS"
+      },
+      "ate": 0.55
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 800,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 922
+       },
+       {
+        "traje": "comum",
+        "x": 1000,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 923
+       },
+       {
+        "traje": "estudante",
+        "x": 1180,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 924,
+        "escala": 0.7
+       }
+      ]
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "Um em cada cinquenta"
+   },
+   "capitulo": "Um em cada cinquenta",
+   "id": 16
+  },
+  {
+   "texto": "Em dois mil e seis, pesquisadores na Alemanha e nos Estados Unidos fazem a pergunta que ninguém tinha feito: e se existisse gente que nasceu assim? Testam centenas de pessoas comuns. O resultado assusta: cerca de duas em cada cem têm dificuldade séria para reconhecer rostos. Desde sempre. Sem lesão nenhuma.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "parado",
+       "rosto": "neutro"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 908,
+       "oculos": true
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "BRAD DUCHAINE",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "PESQUISADOR · DARTMOUTH",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "determinado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "2 EM CADA 100",
+      "sub": "nasceram assim"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "A maioria nunca soube. Achava que era distraída, ou antipática, ou ruim com gente. Porque, quando você nunca reconheceu rostos, não tem como saber que os outros reconhecem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“EU ACHAVA QUE ERA DISTRAÍDO”"
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "O neurologista Oliver Sacks descobriu aos setenta anos que tinha a condição. Ele passou a vida pedindo desculpas a pessoas que não reconhecia. Uma vez, não reconheceu o próprio reflexo numa vitrine e começou a arrumar a barba de um estranho que estava do outro lado do vidro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 903,
+       "oculos": true
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "OLIVER SACKS",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROLOGISTA · TINHA A CONDIÇÃO",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 903
+       },
+       {
+        "traje": "anos30",
+        "x": 1020,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 911
+       }
+      ]
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "O ator Brad Pitt também disse, em entrevistas, que não reconhece rostos de gente que conheceu na véspera, e que por isso passa por arrogante. Nunca fez o teste formal. Mas a descrição é a mesma de milhares de pessoas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "luz": true,
+      "multidao": {
+       "n": 8,
+       "traje": "anos30mulher",
+       "pose": "apontando",
+       "rosto": "feliz"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.5,
+       "seed": 906
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "A artista americana Chuck Close, famoso por pintar retratos gigantes, tinha prosopagnosia severa. Ele dizia que pintava rostos justamente porque não conseguia guardá-los: na tela, achatados e divididos em quadradinhos, eles finalmente paravam quietos para ele olhar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 960,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 925
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "“NA TELA, OS ROSTOS PARAM QUIETOS”",
+      "sub": "Chuck Close, pintor de retratos"
+     }
+    ]
+   },
+   "id": 21
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Como se vive assim"
+   },
+   "capitulo": "Como se vive assim",
+   "id": 22
+  },
+  {
+   "texto": "Agora volta para você, no hospital, sem reconhecer a sua mãe. Você vai aprender truques. O cabelo dela. O cheiro do perfume. O jeito de andar. O brinco que ela sempre usa. Você monta a pessoa por fora, como quem resolve um quebra-cabeça sem a peça do meio.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "triste",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.6,
+       "seed": 902
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "medio",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "No trabalho, você aprende a cumprimentar todo mundo com o mesmo sorriso, para não errar. Evita reuniões grandes. Fica tenso em festas. E tem pavor de um lugar específico: a saída da escola dos filhos, com trinta crianças de uniforme igual.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "estudante",
+       "pose": "andando",
+       "rosto": "feliz"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Quem tem a condição desde o nascimento conta histórias parecidas. Passou pela própria mãe no supermercado. Cumprimentou um estranho achando que era o marido. Não reconheceu a filha quando ela mudou o corte de cabelo. Assistiu a um filme inteiro sem saber que dois personagens eram a mesma pessoa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "anos30mulher",
+        "x": 800,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 902
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 901
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 909
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "surpresa",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "E o espelho. Muitos contam que levam um susto com o próprio reflexo. Sabem que são eles por lógica. Não por reconhecimento.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "Não existe cura. Treinos ajudam um pouco. O que ajuda mais é contar para as pessoas. Quem sabe, não se ofende quando você passa reto. E começa a dizer o nome ao te cumprimentar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 908,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 880,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 901
+       },
+       {
+        "traje": "comum",
+        "x": 1100,
+        "pose": "ouvindo",
+        "rosto": "feliz",
+        "seed": 912
+       }
+      ]
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "Crianças com a condição sofrem em silêncio. Não acham os pais na saída da escola e choram sem saber explicar. Não reconhecem os amigos de um dia para o outro e são chamadas de esquisitas. Muitas só descobrem o que têm aos trinta, aos quarenta anos, lendo um texto como este.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "escola",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 926,
+        "escala": 0.7
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 500,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 927,
+        "fundo": 0.3
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1300,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 928,
+        "fundo": 0.3
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.05,
+       "seed": 901
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O contrário"
+   },
+   "capitulo": "O contrário",
+   "id": 29
+  },
+  {
+   "texto": "E existe o contrário. Em dois mil e nove, pesquisadores de Londres descreveram pessoas que nunca esquecem um rosto. Reconhecem o garçom de um restaurante de dez anos atrás. A figurante de um filme. O homem que passou na rua uma vez. Chamaram de super-reconhecedores.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 907
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "SUPER-RECONHECEDORES",
+      "sub": "quem nunca esquece um rosto"
+     }
+    ]
+   },
+   "id": 30
+  },
+  {
+   "texto": "A polícia de Londres montou uma unidade só com eles. Em dois mil e onze, depois de protestos violentos na cidade, um único policial identificou cento e noventa suspeitos em vídeos borrados de câmeras de segurança. O programa de computador identificou um.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "grua",
+      "luz": true,
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "190 SUSPEITOS",
+      "sub": "um policial · o computador: 1"
+     }
+    ]
+   },
+   "id": 31
+  },
+  {
+   "texto": "A capacidade de reconhecer rostos é uma escala, como altura. Numa ponta, quem não reconhece a mãe. Na outra, quem reconhece um estranho de dez anos atrás. Você está em algum lugar no meio. E provavelmente nunca pensou nisso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "UMA ESCALA",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Os super-reconhecedores também têm o seu preço. Muitos contam que cumprimentam pessoas que viram uma vez, anos atrás, e são tratados como esquisitos ou perseguidores. Aprenderam a fingir que não reconhecem. O oposto exato de quem finge que reconhece.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#E3B48E",
+       "idade": 0.3,
+       "seed": 909
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "serio",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "andando",
+        "rosto": "neutro",
+        "seed": 929
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1150,
+        "pose": "apontando",
+        "rosto": "feliz",
+        "seed": 909
+       }
+      ]
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 34
+  },
+  {
+   "texto": "Faz o teste agora. Pensa no rosto da pessoa que você mais ama. Consegue vê-lo? Agora pensa só no nariz dela. Difícil, né? O seu cérebro guarda o rosto inteiro, como uma coisa só. É assim que a máquina funciona.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.6,
+       "seed": 902
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "visual",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "O ROSTO INTEIRO"
+      }
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "E pensa no quanto da sua vida depende disso. Reconhecer um amigo no meio da multidão. Perceber que alguém está triste antes de falar. Saber que a pessoa que entrou é a sua mãe. Um grão de feijão de cérebro cuidando de tudo isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 12,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.3,
+       "seed": 901
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "Se você se reconheceu em alguma das histórias de hoje, existe um teste gratuito online, o teste de memória de rostos de Cambridge. Milhares de pessoas descobriram a condição assim. Me conta nos comentários: você é bom ou ruim com rostos?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "E VOCÊ?",
+    "texto": "Com rostos, você é...",
+    "a": "Bom",
+    "b": "Péssimo"
+   },
+   "id": 37
+  },
+  {
+   "texto": "No próximo episódio: e se você tivesse certeza de que a sua família foi trocada por impostores idênticos? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 38
+  }
+ ]
+}
