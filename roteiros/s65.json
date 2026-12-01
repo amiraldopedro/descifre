@@ -1,0 +1,50 @@
+{
+ "id": "s65",
+ "titulo": "Cochilo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Cochilo de vinte minutos ou de uma hora: qual acorda você burro?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Qual deixa você zonzo?",
+    "a": "20 minutos",
+    "b": "1 hora"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Uma hora. Passou de trinta minutos, você cai no sono profundo. Acordar dali dá a tal ressaca de cochilo: inércia do sono.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "INÉRCIA DO SONO",
+    "frase": "acordou do profundo = zonzo"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Vinte minutos, ou noventa, que fecha um ciclo. O resto do manual do sono está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "20 OU 90"
+   },
+   "id": 4
+  }
+ ]
+}

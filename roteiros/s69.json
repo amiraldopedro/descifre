@@ -1,0 +1,62 @@
+{
+ "id": "s69",
+ "titulo": "Cócegas",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Tenta fazer cócegas em você mesmo. Não funciona. Por quê?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O cerebelo prevê exatamente onde a sua mão vai tocar e cancela a surpresa. Sem surpresa, sem cócegas.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "SEM SURPRESA, SEM CÓCEGAS"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quem consegue fazer cócegas em si mesmo tem algo diferente nessa previsão. Mais sobre isso no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "TENTA"
+   },
+   "id": 3
+  }
+ ]
+}

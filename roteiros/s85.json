@@ -1,0 +1,62 @@
+{
+ "id": "s85",
+ "titulo": "Arrepio ao lembrar",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Você já ficou arrepiado lembrando de algo que nem estava acontecendo?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A memória emocional reativa o mesmo circuito do momento original. Para o corpo, está acontecendo de novo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "DE NOVO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "É por isso que uma música velha devolve um cheiro, um lugar, uma pessoa. Mais sobre memória no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUAL MÚSICA TE LEVA DE VOLTA?"
+   },
+   "id": 3
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "s130",
+ "titulo": "Dor dos outros",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Este médico sente no próprio corpo cada agulha que vê entrar num paciente. Cada tapa que vê na rua. Cada abraço.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sinestesia de toque espelhado. Os neurônios que simulam o toque dos outros, em você baixinho, nele estão no volume máximo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "O ESPELHO NO MÁXIMO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Uma em cada sessenta pessoas tem um pouco disso. E a maioria nunca contou a ninguém, porque achava que era normal.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "cavanhaque",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.4,
+       "seed": 1301,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "E se você sentisse a dor dos outros? Documentário no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "1 EM 60"
+   },
+   "id": 4
+  }
+ ]
+}

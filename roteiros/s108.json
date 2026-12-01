@@ -1,0 +1,55 @@
+{
+ "id": "s108",
+ "titulo": "Rostos: teste",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Teste: você já cumprimentou alguém e só depois percebeu que não conhecia? Ou passou reto por um amigo de cabelo novo?",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Já confundiu gente parecida?",
+    "a": "Direto",
+    "b": "Quase nunca"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Se é direto, você pode estar na faixa leve da prosopagnosia. Uma em cada cinquenta pessoas está, e a maioria não sabe.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "1 EM 50"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "O documentário sobre quem não reconhece nenhum rosto está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "1 EM CADA 50"
+   },
+   "id": 4
+  }
+ ]
+}

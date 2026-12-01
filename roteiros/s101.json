@@ -1,0 +1,45 @@
+{
+ "id": "s101",
+ "titulo": "Ansiedade de domingo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Domingo à noite bate aquela angústia? Tem nome.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "acesa",
+     "pose": "sentado",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Ansiedade antecipatória. O cérebro ensaia a semana e gasta a energia dela antes de começar.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "ANSIEDADE ANTECIPATÓRIA",
+    "frase": "a semana começa na cabeça no domingo"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Truque: deixa a segunda-feira planejada no sábado. O cérebro para de ensaiar. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "DOMINGO À NOITE"
+   },
+   "id": 3
+  }
+ ]
+}

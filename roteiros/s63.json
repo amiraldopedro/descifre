@@ -1,0 +1,59 @@
+{
+ "id": "s63",
+ "titulo": "Cama de hotel",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você dorme mal na primeira noite em qualquer lugar novo? Não é a cama.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Efeito da primeira noite: metade do seu cérebro fica mais acordada, de vigia. Igual golfinho.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hemisferio-esq",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "METADE DE VIGIA"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Na segunda noite, o vigia relaxa. Por isso viagem curta é sempre mal dormida.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "PRIMEIRA NOITE",
+    "frase": "um hemisfério de guarda"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Mais truques do seu cérebro no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "METADE ACORDADA"
+   },
+   "id": 4
+  }
+ ]
+}

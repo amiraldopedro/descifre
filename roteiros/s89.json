@@ -1,0 +1,56 @@
+{
+ "id": "s89",
+ "titulo": "Rir sozinho",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você ri sozinho lembrando de algo? Isso diz uma coisa boa sobre você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O riso é social: você ri trinta vezes mais com gente por perto. Rir sozinho significa que a sua cabeça simula a pessoa. Ela está ali.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao",
+    "texto": "30X MAIS"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mais sobre a cabeça social no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "RIU SOZINHO HOJE?"
+   },
+   "id": 3
+  }
+ ]
+}

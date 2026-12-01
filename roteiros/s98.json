@@ -1,0 +1,63 @@
+{
+ "id": "s98",
+ "titulo": "Mão no fogo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você puxa a mão do fogo antes de sentir a dor. Como?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "dor",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O sinal nem sobe ao cérebro. A medula decide sozinha e manda puxar. A dor chega depois, só para você aprender.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "A MEDULA DECIDE"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quem nasce sem esse alarme está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "ANTES DE DOER"
+   },
+   "id": 3
+  }
+ ]
+}

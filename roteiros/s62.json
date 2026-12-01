@@ -1,0 +1,61 @@
+{
+ "id": "s62",
+ "titulo": "TV ligada",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Dormir com a TV ligada faz isso com você.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "celular",
+     "pose": "deitado",
+     "olhos": "fechados",
+     "camera": "aproxima",
+     "entra": 0.4
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Uma noite só com luz no quarto: coração mais acelerado a noite inteira e mais resistência à insulina no dia seguinte. Mesmo de olho fechado.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "LUZ NO SONO",
+    "frase": "coração ↑ · insulina ↓",
+    "rotulo": "ESTUDO 2022"
+   },
+   "id": 2
+  },
+  {
+   "texto": "A pálpebra deixa luz passar. O cérebro entende que ainda é dia e não desliga o alerta.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "AINDA É DIA?"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Desliga a TV. E vê no canal o que seis horas de sono fazem com a sua cabeça.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "DESLIGA A TV"
+   },
+   "id": 4
+  }
+ ]
+}

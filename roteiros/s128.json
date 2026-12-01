@@ -1,0 +1,31 @@
+{
+ "id": "s128",
+ "titulo": "Lembra onde estava",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Você lembra exatamente onde estava quando soube de uma notícia enorme. E provavelmente lembra errado.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 121000,
+    "reposts": 13900,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Memória de flash: parece foto, mas muda a cada ano. Pesquisadores compararam relatos do mesmo dia e viram metade mudar. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "LEMBRA ERRADO"
+   },
+   "id": 2
+  }
+ ]
+}

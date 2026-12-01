@@ -1,0 +1,62 @@
+{
+ "id": "s105",
+ "titulo": "Nariz na visão",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você está vendo o seu nariz agora. E não vê. Como?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O cérebro apaga o que não muda nunca. Nariz, óculos, o ponto cego de cada olho. Você vê um mundo editado.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "EDITADO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Agora você vai ver o nariz o dia todo. De nada. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "DE NADA"
+   },
+   "id": 3
+  }
+ ]
+}

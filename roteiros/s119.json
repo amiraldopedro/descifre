@@ -1,0 +1,31 @@
+{
+ "id": "s119",
+ "titulo": "Esquece o que ia dizer",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você ia falar algo, alguém interrompeu, e sumiu. Pra onde foi?",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 66300,
+    "reposts": 4600,
+    "reacao": "pensativo",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Memória de trabalho segura pouca coisa por poucos segundos. Entrou outra, caiu a sua. Volta se você refaz o caminho. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "REFAZ O CAMINHO"
+   },
+   "id": 2
+  }
+ ]
+}

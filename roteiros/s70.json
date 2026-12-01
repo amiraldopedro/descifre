@@ -1,0 +1,101 @@
+{
+ "id": "s70",
+ "titulo": "Einstein: o roubo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Em 1955, Einstein morreu. Sete horas depois, o cérebro dele estava num pote, na casa de um patologista. Ninguém tinha autorizado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "bigode",
+       "cabeloCor": "#D8D8DC",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 501
+      },
+      "expressao": "fechado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Thomas Harvey levou o cérebro para casa, cortou em duzentos e quarenta pedaços e guardou por quarenta anos. Em potes de maionese.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 502,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quando finalmente estudaram, acharam diferenças. Mais células de apoio. Um lobo parietal maior. Mas será que isso explica alguma coisa?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "O QUE ACHARAM"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "A história completa do cérebro roubado está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "O CÉREBRO ROUBADO"
+   },
+   "id": 4
+  }
+ ]
+}

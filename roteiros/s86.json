@@ -1,0 +1,31 @@
+{
+ "id": "s86",
+ "titulo": "Esquece o nome",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "A pessoa fala o nome, você responde 'prazer', e dois segundos depois já esqueceu. Por quê?",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 103000,
+    "reposts": 9400,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você não ouviu. Estava ocupado pensando no que ia dizer. Nome só entra se você repete. Mais truques de memória no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "REPETE O NOME"
+   },
+   "id": 2
+  }
+ ]
+}

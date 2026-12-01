@@ -1,0 +1,57 @@
+{
+ "id": "s80",
+ "titulo": "Chora em filme",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você chora em filme, mas segura na vida real. Por quê?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "No filme, a emoção vem sem custo social. Ninguém te julga, ninguém precisa de você. O corpo libera o que segurou a semana inteira.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "DISTÂNCIA SEGURA",
+    "frase": "emoção sem conta a pagar"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Lágrima emocional tem até composição diferente da de cebola. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUAL FILME TE FEZ CHORAR?"
+   },
+   "id": 3
+  }
+ ]
+}

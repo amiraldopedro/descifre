@@ -1,0 +1,64 @@
+{
+ "id": "s59",
+ "titulo": "Treme antes de dormir",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você tá quase dormindo e, do nada, o corpo dá um tranco. Como se tivesse caído.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "fechados",
+     "efeito": "raio",
+     "camera": "aproxima",
+     "entra": 0.5
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Isso tem nome: abalo hípnico. Os músculos relaxam rápido demais e o cérebro entende que você está caindo. E te puxa.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "ABALO HÍPNICO",
+    "frase": "o cérebro acha que você caiu"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Piora com café, cansaço e estresse. Setenta por cento das pessoas sentem.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "rotulo": "70%",
+     "cor_rotulo": "amarelo",
+     "camera": "rosto"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Comenta se já sentiu. E o que o sono faz com o seu cérebro está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "JÁ SENTIU?"
+   },
+   "id": 4
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "s121",
+ "titulo": "Procrastinar",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Procrastinar não é preguiça. É medo com outro nome.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "escritorio",
+     "luz": "acesa",
+     "pose": "sentado",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O cérebro evita a tarefa porque ela ameaça: falhar, parecer burro, não dar conta. Adiar alivia na hora. E cobra depois.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "ALÍVIO AGORA, CONTA DEPOIS"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Truque: começa com dois minutos. O medo não aguenta dois minutos. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "2 MINUTOS"
+   },
+   "id": 3
+  }
+ ]
+}

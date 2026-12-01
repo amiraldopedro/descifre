@@ -1,0 +1,58 @@
+{
+ "id": "s74",
+ "titulo": "Stroop",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Teste: diga a cor, não a palavra. Vai.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "DIGA A COR",
+    "frase": "não a palavra",
+    "rotulo": "TESTE"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "VERMELHO. AZUL. AMARELO. VERDE.",
+   "animacao": {
+    "tipo": "lista",
+    "itens": [
+     "VERMELHO",
+     "AZUL",
+     "AMARELO",
+     "VERDE"
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Travou? Ler é automático. Nomear a cor exige esforço. O seu cérebro lê antes que você mande. Efeito Stroop.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "EFEITO STROOP"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Mais testes que enganam o seu cérebro no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "TRAVOU?"
+   },
+   "id": 4
+  }
+ ]
+}

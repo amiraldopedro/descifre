@@ -1,0 +1,111 @@
+{
+ "id": "s64",
+ "titulo": "H.M.: 1953",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Em 1953, um cirurgião tirou um pedaço do cérebro deste rapaz para curar as convulsões. Curou. E ele nunca mais guardou uma lembrança nova.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 960,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 402
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O pedaço era o hipocampo. A parte que pega o que está acontecendo agora e grava. Sem ele, cada minuto apaga o anterior.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "acao": "apagar",
+     "rotulo": "O GRAVADOR"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Henry viveu até os oitenta e dois anos. Para ele, cada dia foi o primeiro dia depois da cirurgia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#D8D8DC",
+       "pele": "#F2D2B6",
+       "idade": 0.8,
+       "seed": 401
+      },
+      "expressao": "sorriso",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "55 ANOS",
+      "sub": "sem uma lembrança nova"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "O caso que ensinou tudo o que sabemos sobre memória está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "E SE FOSSE VOCÊ?"
+   },
+   "id": 4
+  }
+ ]
+}

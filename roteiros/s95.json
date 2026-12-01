@@ -1,0 +1,31 @@
+{
+ "id": "s95",
+ "titulo": "Lembrança falsa",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Pelo menos uma lembrança da sua infância nunca aconteceu. E você jura que sim.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 144000,
+    "reposts": 18700,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Memória não é gravação. É reconstrução. Cada vez que lembra, você reescreve. Pesquisadores já plantaram lembranças inteiras em adultos. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "NUNCA ACONTECEU"
+   },
+   "id": 2
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s90",
+ "titulo": "Metade: lado esquerdo e direito",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Mentira que te contaram: você não é lado esquerdo ou lado direito do cérebro. Os dois trabalham em tudo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A prova são as pessoas que vivem com uma metade só. Elas fazem matemática e arte. Falam e sentem. Com a metade que sobrou.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hemisferio-esq",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "AS DUAS FAZEM TUDO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "O que muda é como a metade que fica se reorganiza. E isso é o assunto do documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "MENTIRA QUE TE CONTARAM"
+   },
+   "id": 3
+  }
+ ]
+}

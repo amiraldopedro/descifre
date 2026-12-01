@@ -1,0 +1,93 @@
+{
+ "id": "s124",
+ "titulo": "Mão alheia",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "A mão esquerda dele desabotoa a camisa que a direita acabou de abotoar. Ele não manda. Ela faz.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1251
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Síndrome da mão alheia. A ponte entre os dois lados do cérebro foi cortada. Cada lado tem vontade. Só um fala.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hemisferio-esq",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "DOIS LADOS, UMA VOZ"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Alguns pacientes falam com a mão. Gritam com ela. Sentam em cima dela para dormir.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#9A6440",
+       "idade": 0.5,
+       "seed": 1251
+      },
+      "expressao": "raiva",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "ELE SENTA EM CIMA DELA"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "E se a sua mão tivesse vontade própria? Documentário no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "A MÃO QUE DESOBEDECE"
+   },
+   "id": 4
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "s106",
+ "titulo": "Rostos: o neurologista",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Este homem não reconhece o próprio rosto no espelho. Nem o da esposa. Nem o seu, se te visse dez vezes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#D8D8DC",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 1101
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Prosopagnosia. Uma região específica do cérebro, que só serve para rostos, não funciona. Ele vê olhos, nariz, boca. Mas não junta.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "ciano",
+     "acao": "apagar",
+     "rotulo": "A ÁREA DOS ROSTOS"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Ele reconhece as pessoas pela voz, pelo andar, por um brinco. E uma em cada cinquenta pessoas tem um pouco disso. Talvez você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#D8D8DC",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 1101
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Faz o teste no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ RECONHECE ROSTOS?"
+   },
+   "id": 4
+  }
+ ]
+}

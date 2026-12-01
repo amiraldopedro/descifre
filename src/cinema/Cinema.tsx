@@ -48,7 +48,20 @@ export type Plano = {
   sons?: { som: string; p?: number; vol?: number }[];
 };
 
-const Lugar = SOB_MEDIDA["cenario/lugar"]?.default;
+const LugarBase = SOB_MEDIDA["cenario/lugar"]?.default;
+// No vertical, o cenário (1920x1080) é escalado para cobrir 1080x1920, centrado no chão da cena.
+const Lugar: typeof LugarBase = LugarBase && ((pp: any) => {
+  const { width, height } = useVideoConfig();
+  if (!(height > width)) return <LugarBase {...pp} />;
+  const esc = height / 1080 * 1.0;
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: "50%", top: 0, width: 1920, height: 1080, transform: `translateX(-50%) translateX(${(pp.desloca ?? 0)}px) scale(${esc})`, transformOrigin: "top center" }}>
+        <LugarBase {...pp} vertical={false} />
+      </div>
+    </AbsoluteFill>
+  );
+});
 const ease = Easing.bezier(0.33, 0, 0.2, 1);
 const ruido = (x: number, s = 0) => {
   const i = Math.floor(x), fr = x - i;
@@ -111,8 +124,8 @@ const PlanoView: React.FC<{ p: Plano; dur: number; falando: boolean; vertical: b
   let conteudo: React.ReactNode = null;
   if (p.tiro === "lugar" && Lugar) conteudo = <Lugar dur={dur} fala={dur} falando={falando} vertical={vertical} props={{ lugar: p.lugar, hora: p.hora, figuras: p.figuras, pessoa: p.pessoa, luz: p.luz === true, multidao: p.multidao }} />;
   if (p.tiro === "close") {
-    const esc = p.enquadra === "extremo" ? 2.4 : p.enquadra === "medio" ? 1.15 : 1.5;
-    const dy = p.enquadra === "extremo" ? 120 : p.enquadra === "medio" ? 60 : 30;
+    const esc = (p.enquadra === "extremo" ? 2.4 : p.enquadra === "medio" ? 1.15 : 1.5) * (vertical ? 1.35 : 1);
+    const dy = (p.enquadra === "extremo" ? 120 : p.enquadra === "medio" ? 60 : 30) + (vertical ? -140 : 0);
     conteudo = (
       <AbsoluteFill>
         {p.fundo === "lugar" && Lugar ? (

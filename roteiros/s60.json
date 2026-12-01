@@ -1,0 +1,104 @@
+{
+ "id": "s60",
+ "titulo": "Lobotomia: quem sobrava",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Depois da lobotomia, a pessoa voltava para casa calma. Obediente. E vazia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.45,
+       "seed": 1201
+      },
+      "expressao": "neutro",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.6
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "As famílias diziam: parece que trocaram ela. Porque o lóbulo frontal é onde mora a vontade de querer alguma coisa.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "acao": "apagar",
+     "rotulo": "A VONTADE"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Essa cirurgia foi feita em crianças. Em donas de casa. Numa irmã de presidente. Tudo com aplausos da ciência.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "push",
+      "multidao": {
+       "n": 6,
+       "traje": "comum",
+       "pose": "parado",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 301,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "E se fizessem em você? É o documentário desta semana no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "E SE FOSSE EM VOCÊ?"
+   },
+   "id": 4
+  }
+ ]
+}

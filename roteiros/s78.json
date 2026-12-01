@@ -1,0 +1,84 @@
+{
+ "id": "s78",
+ "titulo": "Kaspar: janela fechada",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Existe uma idade depois da qual algumas coisas o seu cérebro não aprende mais direito. Chama janela crítica.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Quem não ouve uma língua até os sete anos quase nunca fala sem sotaque. Quem não vê nos primeiros meses pode nunca enxergar direito, mesmo com o olho perfeito.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "JANELA CRÍTICA"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Kaspar Hauser passou dessa janela num porão. E, ainda assim, aprendeu quase tudo. Quase.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 601
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "O que ele conseguiu e o que nunca recuperou está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "JANELA CRÍTICA"
+   },
+   "id": 4
+  }
+ ]
+}

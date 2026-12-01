@@ -1,0 +1,79 @@
+{
+ "id": "s113",
+ "titulo": "Nostalgia de Natal",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Por que o Natal da infância parece melhor que qualquer Natal de hoje?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "casa",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 2501
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A memória guarda emoção, não detalhe. E apaga o chato. Sobra só o brilho. Isso tem nome: viés da nostalgia.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "SÓ O BRILHO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Não era melhor. Você era menor. Mais sobre memória no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ ERA MENOR"
+   },
+   "id": 3
+  }
+ ]
+}

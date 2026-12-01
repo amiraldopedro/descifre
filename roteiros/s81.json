@@ -1,0 +1,50 @@
+{
+ "id": "s81",
+ "titulo": "Conta os F",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Conta quantos F tem nesta frase. Noventa por cento erram.",
+   "animacao": {
+    "tipo": "titulo",
+    "texto": "FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 2
+  },
+  {
+   "texto": "São seis. A maioria conta três. O cérebro lê 'of' como 'ov' e pula o F. Você não lê letras. Lê sons.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "VOCÊ LÊ SONS"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Quantos você contou? Comenta. Mais testes no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUANTOS VOCÊ CONTOU?"
+   },
+   "id": 4
+  }
+ ]
+}

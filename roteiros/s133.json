@@ -1,0 +1,63 @@
+{
+ "id": "s133",
+ "titulo": "Cair em golpe",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Gente inteligente cai em golpe. Às vezes mais do que gente comum.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Golpe não ataca a inteligência. Ataca a pressa e o medo. 'Última chance.' 'Sua conta será bloqueada.' O lóbulo frontal, que pensa, desliga sob pressão.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "acao": "apagar",
+     "rotulo": "PRESSA DESLIGA O FREIO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Regra: quem apressa, mente. Mais sobre manipulação no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUEM APRESSA, MENTE"
+   },
+   "id": 3
+  }
+ ]
+}

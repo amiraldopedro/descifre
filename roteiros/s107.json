@@ -1,0 +1,62 @@
+{
+ "id": "s107",
+ "titulo": "Vergonha alheia",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Alguém passa vergonha e você sente na pele, como se fosse você. Por quê?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "As mesmas áreas de dor social acendem. O seu cérebro simula o constrangimento. É o espelho da empatia funcionando.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "DOR SOCIAL"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quem sente isso ao extremo está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VERGONHA ALHEIA"
+   },
+   "id": 3
+  }
+ ]
+}

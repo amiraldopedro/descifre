@@ -1,0 +1,31 @@
+{
+ "id": "s71",
+ "titulo": "Voz gravada",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Sua voz gravada parece estranha? É porque você nunca ouviu a sua voz de verdade.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 69800,
+    "reposts": 5200,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Você se ouve por dentro, pelo osso, mais grave. Os outros ouvem a gravação. Eles sempre ouviram assim. O canal explica mais.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "É ASSIM QUE TE OUVEM"
+   },
+   "id": 2
+  }
+ ]
+}

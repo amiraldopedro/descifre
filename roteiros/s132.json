@@ -1,0 +1,55 @@
+{
+ "id": "s132",
+ "titulo": "Espelho: teste da topada",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Pensa em alguém que você ama batendo o dedinho do pé na quina da mesa.",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Sentiu alguma coisa?",
+    "a": "Encolhi o pé",
+    "b": "Nada"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Se encolheu, é o seu espelho. Os mesmos neurônios que, em algumas pessoas, fazem sentir a dor do outro de verdade.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "O SEU ESPELHO"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "O documentário sobre quem sente a dor dos outros está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ ENCOLHEU O PÉ?"
+   },
+   "id": 4
+  }
+ ]
+}

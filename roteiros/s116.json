@@ -1,0 +1,77 @@
+{
+ "id": "s116",
+ "titulo": "Dizer o próprio nome",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Numa festa barulhenta, você não ouve nada. Aí alguém fala o seu nome do outro lado. Você ouve.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "multidao": {
+       "n": 10,
+       "traje": "comum",
+       "pose": "dancando",
+       "rosto": "riso"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Efeito coquetel. O cérebro filtra tudo, mas mantém um vigia para o seu nome. Sempre ligado.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "O VIGIA DO NOME"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mais sobre o que o seu cérebro faz sem te avisar no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "OUVIU SEU NOME?"
+   },
+   "id": 3
+  }
+ ]
+}

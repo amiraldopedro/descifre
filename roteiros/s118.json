@@ -1,0 +1,102 @@
+{
+ "id": "s118",
+ "titulo": "Dança: 1518",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Em julho de 1518, uma mulher começou a dançar no meio da rua, em Estrasburgo. Não parou. Uma semana depois, eram trinta e quatro. Um mês depois, quatrocentas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "assustado"
+      },
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#E8C4A2",
+       "idade": 0.4,
+       "seed": 1221,
+       "chapeu": "touca"
+      },
+      "expressao": "cansado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Dançavam até cair. Alguns morreram. E as autoridades decidiram que a cura era dançar mais: contrataram músicos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "multidao": {
+       "n": 12,
+       "traje": "camponesa",
+       "pose": "dancando",
+       "rosto": "grito"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "A melhor explicação hoje: histeria coletiva. Medo, fome e crença se espalhando de corpo em corpo. O seu cérebro também faz isso.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "CONTÁGIO"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "A praga da dança está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "DANÇARAM ATÉ MORRER"
+   },
+   "id": 4
+  }
+ ]
+}

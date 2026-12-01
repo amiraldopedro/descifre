@@ -1,0 +1,62 @@
+{
+ "id": "s97",
+ "titulo": "Perfume de alguém",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Sentiu um cheiro e, de repente, estava em outro ano, com outra pessoa. Por que cheiro faz isso?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "O olfato é o único sentido com linha direta para a emoção e a memória. Sem passar pela central. Por isso chega inteiro, sem aviso.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "LINHA DIRETA"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Qual cheiro te leva de volta? Comenta. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUAL CHEIRO?"
+   },
+   "id": 3
+  }
+ ]
+}

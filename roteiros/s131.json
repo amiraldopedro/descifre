@@ -1,0 +1,57 @@
+{
+ "id": "s131",
+ "titulo": "Sorriso falso",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Dá para saber se um sorriso é falso em meio segundo. Olha os olhos.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.45,
+       "seed": 1201
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sorriso verdadeiro aperta os olhos e faz pé de galinha. O músculo que faz isso quase ninguém controla de propósito.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "SORRISO DE DUCHENNE",
+    "frase": "o olho não mente"
+   },
+   "id": 2
+  },
+  {
+   "texto": "A boca mente. O olho não. Mais sobre ler pessoas no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "OLHA OS OLHOS"
+   },
+   "id": 3
+  }
+ ]
+}

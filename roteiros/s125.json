@@ -1,0 +1,31 @@
+{
+ "id": "s125",
+ "titulo": "Pé balança",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você balança o pé sem perceber? Isso não é ansiedade. Nem sempre.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 39800,
+    "reposts": 2200,
+    "reacao": "pensativo",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Muitas vezes é o cérebro buscando estímulo para manter a atenção. Movimento ajuda a pensar. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "BALANÇA O PÉ?"
+   },
+   "id": 2
+  }
+ ]
+}

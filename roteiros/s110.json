@@ -1,0 +1,75 @@
+{
+ "id": "s110",
+ "titulo": "Holofote em cena",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você entrou na sala com mancha na camisa e jurou que todo mundo viu. Numa pesquisa, menos da metade percebeu.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "push",
+      "multidao": {
+       "n": 8,
+       "traje": "estudante",
+       "pose": "sentado",
+       "rosto": "neutro"
+      },
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Efeito holofote. Você é o centro do seu mundo, então acha que é do mundo dos outros. Não é. Todo mundo está ocupado com a própria mancha.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "EFEITO HOLOFOTE"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mais sobre as mentiras do seu cérebro no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "NINGUÉM VIU"
+   },
+   "id": 3
+  }
+ ]
+}

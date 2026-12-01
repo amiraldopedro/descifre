@@ -1,0 +1,62 @@
+{
+ "id": "s111",
+ "titulo": "Música triste",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Por que você gosta de música triste quando está triste? Não é para piorar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A música triste libera prolactina, o mesmo hormônio do consolo. O cérebro recebe a tristeza sem a perda. É um abraço químico.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "ABRAÇO QUÍMICO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Qual música te consola? Comenta. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "QUAL MÚSICA?"
+   },
+   "id": 3
+  }
+ ]
+}

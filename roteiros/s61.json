@@ -1,0 +1,69 @@
+{
+ "id": "s61",
+ "titulo": "Sonho esquecido",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Você acorda lembrando do sonho inteirinho. Cinco minutos depois, sumiu. Por quê?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "camera": "rosto",
+     "entra": 0.3
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Durante o sonho, o hipocampo, que grava memórias, está quase desligado. E falta um químico que fixa lembranças: a noradrenalina.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "acao": "apagar",
+     "rotulo": "GRAVADOR DESLIGADO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "O sonho não foi gravado. Foi só exibido. Se quer lembrar, anota antes de levantar da cama.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "celular",
+     "pose": "sentado",
+     "olhos": "abertos",
+     "rotulo": "ANOTA ANTES",
+     "cor_rotulo": "ciano",
+     "camera": "aproxima"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Mais sobre o que acontece quando você dorme está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "ANOTA ANTES DE LEVANTAR"
+   },
+   "id": 4
+  }
+ ]
+}

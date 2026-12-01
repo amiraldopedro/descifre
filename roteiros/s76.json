@@ -1,0 +1,110 @@
+{
+ "id": "s76",
+ "titulo": "Kaspar: o escuro",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Em 1828, um garoto apareceu numa praça da Alemanha. Mal andava. Só sabia dizer uma frase. Tinha passado a vida inteira num porão escuro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dia",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "assustado",
+        "seed": 601,
+        "escala": 0.8
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 601
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Kaspar Hauser enxergava no escuro e não suportava a luz do dia. O cérebro dele tinha se construído para o porão.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "visual",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "FEITO PARA O ESCURO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Em poucos anos, aprendeu a ler, escrever e tocar piano. E aí foi assassinado. O caso nunca foi resolvido.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "baguncado",
+       "barba": "nenhuma",
+       "cabeloCor": "#7A5233",
+       "pele": "#F7DCC8",
+       "idade": 0.15,
+       "seed": 601
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5,
+      "ate": 0.7
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "O documentário conta o que o cérebro dele revelou sobre o seu. Está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "O MENINO DO PORÃO"
+   },
+   "id": 4
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "s120",
+ "titulo": "Dança: contágio hoje",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Isso ainda acontece. Em 1962, numa escola na Tanzânia, três meninas começaram a rir e não conseguiam parar. Espalhou para mil pessoas. Durou meses.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 95100,
+    "reposts": 8800,
+    "reacao": "surpreso",
+    "titulo": "ACONTECEU"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Histeria coletiva não acabou em 1518. Só mudou de roupa. O documentário está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "A RISADA QUE NÃO PARAVA"
+   },
+   "id": 2
+  }
+ ]
+}

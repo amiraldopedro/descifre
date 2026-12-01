@@ -1,0 +1,63 @@
+{
+ "id": "s102",
+ "titulo": "Dor: por que dói",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "A dor não está no seu dedo. Está na sua cabeça. O dedo manda o sinal, mas quem decide se dói, e quanto, é o cérebro.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "dor",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "flash": true,
+      "para": "neutro",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É por isso que um soldado ferido às vezes não sente nada até sair da batalha. E por que um arranhão à noite dói mais do que de dia.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "QUEM DECIDE"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quem nasce sem esse sistema não vive mais tranquilo. Vive em perigo. A história está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "A DOR É NA CABEÇA"
+   },
+   "id": 3
+  }
+ ]
+}

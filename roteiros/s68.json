@@ -1,0 +1,31 @@
+{
+ "id": "s68",
+ "titulo": "Estômago ronca",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Seu estômago roncou. Você acha que é fome. Mentira.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 52300,
+    "reposts": 3100,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "É o intestino varrendo os restos, a cada noventa minutos, tenha fome ou não. O manual do corpo está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "NÃO É FOME"
+   },
+   "id": 2
+  }
+ ]
+}

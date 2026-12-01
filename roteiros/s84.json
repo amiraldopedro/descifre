@@ -1,0 +1,31 @@
+{
+ "id": "s84",
+ "titulo": "Insônia: o que o sono faz",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Quantos dias você aguenta sem dormir? O recorde é onze. E a pessoa já tinha alucinações no terceiro.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 88400,
+    "reposts": 7100,
+    "reacao": "surpreso",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "Sem sono, o cérebro não limpa o lixo que produz durante o dia. O documentário sobre a família que nunca mais dormiu está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "11 DIAS"
+   },
+   "id": 2
+  }
+ ]
+}

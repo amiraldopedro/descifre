@@ -1,0 +1,70 @@
+{
+ "id": "s99",
+ "titulo": "Multidão olha pra cima",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Se uma pessoa para na rua e olha pra cima, quase ninguém liga. Se forem cinco, oitenta por cento param também.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "comum",
+       "pose": "andando",
+       "rosto": "neutro"
+      },
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Prova social. O seu cérebro usa os outros como atalho para saber o que é importante.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao",
+    "texto": "PROVA SOCIAL"
+   },
+   "id": 2
+  },
+  {
+   "texto": "O experimento foi feito em Nova York. Mais sobre o efeito manada no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "OLHA PRA CIMA"
+   },
+   "id": 3
+  }
+ ]
+}

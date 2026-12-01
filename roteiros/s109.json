@@ -1,0 +1,46 @@
+{
+ "id": "s109",
+ "titulo": "Celular no bolso",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Sentiu o celular vibrar no bolso. Pegou. Nada. Isso acontece com nove em cada dez pessoas.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "rua",
+     "luz": "apagada",
+     "pose": "em-pe",
+     "olhos": "abertos",
+     "efeito": "raio",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Vibração fantasma. O cérebro aprendeu que qualquer roçar na perna pode ser mensagem. E passou a avisar antes de ter certeza.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "VIBRAÇÃO FANTASMA",
+    "frase": "o cérebro avisa antes de ter certeza"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quanto mais você espera mensagem, mais acontece. Mais sobre o celular e a sua cabeça no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "SENTIU HOJE?"
+   },
+   "id": 3
+  }
+ ]
+}

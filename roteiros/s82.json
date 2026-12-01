@@ -1,0 +1,112 @@
+{
+ "id": "s82",
+ "titulo": "Insônia fatal: a família",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Existe uma família na Itália em que as pessoas, por volta dos cinquenta anos, param de dormir. E nunca mais dormem. Até morrer.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1C1612",
+       "pele": "#E8C4A2",
+       "idade": 0.5,
+       "seed": 701,
+       "suor": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "medo",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "INSÔNIA FAMILIAR FATAL"
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É uma doença genética. Uma proteína dobra errado e destrói o tálamo, o interruptor do sono.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "acao": "apagar",
+     "rotulo": "O INTERRUPTOR"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Silvano, em 1984, sabia o que vinha. Viu o pai e as irmãs. Filmou a si mesmo até o fim para a ciência.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "casa",
+      "hora": "noite",
+      "camera": "push",
+      "luz": true,
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "cansado",
+        "seed": 701
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#1C1612",
+       "pele": "#E8C4A2",
+       "idade": 0.5,
+       "seed": 701,
+       "suor": true
+      },
+      "expressao": "serio",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "ate": 0.5
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "E se fosse na sua família? É o documentário desta semana no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "E SE FOSSE VOCÊ?"
+   },
+   "id": 4
+  }
+ ]
+}

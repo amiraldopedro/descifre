@@ -1,0 +1,62 @@
+{
+ "id": "s127",
+ "titulo": "Choro do bebê",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Por que o choro de bebê incomoda tanto, mesmo quando não é o seu?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A frequência do choro cai exatamente na faixa que o ouvido humano mais percebe. E ativa uma região de alarme em menos de cem milissegundos. Antes de você pensar.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "vermelho",
+     "rotulo": "ALARME EM 100 MS"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Foi feito para ser impossível de ignorar. Deu certo. Mais sobre os alarmes do seu cérebro no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "IMPOSSÍVEL IGNORAR"
+   },
+   "id": 3
+  }
+ ]
+}

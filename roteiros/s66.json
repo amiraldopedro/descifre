@@ -1,0 +1,76 @@
+{
+ "id": "s66",
+ "titulo": "H.M.: a estrela",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Todo dia pediam a Henry para desenhar uma estrela olhando só pelo espelho. E todo dia ele dizia: nunca fiz isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.3,
+       "seed": 401
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Mas a mão dele melhorava. Cada dia um pouco. Sem ele saber que tinha treinado.",
+   "animacao": {
+    "tipo": "ilustracao",
+    "nome": "engrenagens",
+    "texto": "A MÃO LEMBRA"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Foi assim que descobrimos: você tem mais de uma memória. A que conta histórias e a que anda de bicicleta. Elas moram em lugares diferentes.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "DUAS MEMÓRIAS"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "O documentário sobre o homem sem memória está no canal. Vai, antes que você esqueça.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ TEM DUAS MEMÓRIAS"
+   },
+   "id": 4
+  }
+ ]
+}

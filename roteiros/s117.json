@@ -1,0 +1,57 @@
+{
+ "id": "s117",
+ "titulo": "Mentir pra si mesmo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Você mente pra você mesmo todo dia. E acredita.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "serio",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Chama dissonância cognitiva. Quando o que você faz briga com o que você acha, o cérebro muda o que você acha. É mais barato.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "DISSONÂNCIA",
+    "frase": "mudar a opinião é mais barato que mudar o ato"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Por isso quem compra caro defende a compra. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VOCÊ FAZ ISSO"
+   },
+   "id": 3
+  }
+ ]
+}

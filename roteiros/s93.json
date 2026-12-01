@@ -1,0 +1,46 @@
+{
+ "id": "s93",
+ "titulo": "Olhar o relógio às 3h",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Acordou de madrugada? A pior coisa que você pode fazer é olhar as horas.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "celular",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "camera": "rosto",
+     "entra": 0.3
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Olhar aciona a conta: faltam tantas horas. A conta aciona o alerta. O alerta derruba o sono. Ciclo.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "A CONTA DESPERTA",
+    "frase": "relógio → conta → alerta"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Vira o relógio pra parede. Mais sobre o sono no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "VIRA O RELÓGIO"
+   },
+   "id": 3
+  }
+ ]
+}

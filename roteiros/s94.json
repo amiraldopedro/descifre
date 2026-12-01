@@ -1,0 +1,111 @@
+{
+ "id": "s94",
+ "titulo": "Clive: 7 segundos",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Clive Wearing tem a memória mais curta já registrada. Sete segundos. Ele cumprimenta a esposa como se não a visse há anos. Toda vez que ela sai da sala.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 901
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "casa",
+      "hora": "dia",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 901
+       }
+      ]
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Um vírus destruiu o hipocampo dele em 1985. Desde então, ele acorda o tempo inteiro. Escreve no diário: agora sim, estou acordado. E risca a linha de cima.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.65,
+       "seed": 901
+      },
+      "expressao": "determinado",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mas ele ainda toca piano. E ainda ama a esposa. Tem coisas que o cérebro guarda em outro lugar.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "acao": "apagar",
+     "rotulo": "O QUE SOBRA"
+    }
+   },
+   "id": 3
+  },
+  {
+   "texto": "Documentário completo no canal. E se a sua memória durasse sete segundos?",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "7 SEGUNDOS"
+   },
+   "id": 4
+  }
+ ]
+}

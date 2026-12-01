@@ -1,0 +1,31 @@
+{
+ "id": "s96",
+ "titulo": "Clive: o diário",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Ele escreve no diário: 8h31, acordei pela primeira vez. Depois risca. 8h34, agora sim, acordei de verdade. Risca. 8h40, agora, finalmente. São milhares de páginas assim.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 132000,
+    "reposts": 15400,
+    "reacao": "triste",
+    "titulo": "CASO REAL"
+   },
+   "id": 1
+  },
+  {
+   "texto": "A vida de Clive Wearing está no documentário do canal. Vê antes de esquecer.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "MILHARES DE PÁGINAS"
+   },
+   "id": 2
+  }
+ ]
+}

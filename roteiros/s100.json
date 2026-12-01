@@ -1,0 +1,109 @@
+{
+ "id": "s100",
+ "titulo": "Dor: a menina que não sente",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Ashlyn nasceu sem sentir dor. Parece superpoder. Aos dois anos, mastigou a própria língua. Aos cinco, queimou a mão e não tirou do fogão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 1001
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "neutro",
+      "quando": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "casa",
+      "hora": "dia",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 1001,
+        "escala": 0.7
+       }
+      ]
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É um gene. Um canal de sódio que não funciona. O sinal de dor nasce no corpo e nunca chega ao cérebro.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "acao": "apagar",
+     "rotulo": "O SINAL NÃO CHEGA"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "A dor é o alarme mais antigo do seu corpo. Quem não tem, precisa olhar o corpo inteiro toda noite para ver o que quebrou.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#C79A55",
+       "pele": "#F7DCC8",
+       "idade": 0.1,
+       "seed": 1001
+      },
+      "expressao": "serio",
+      "camera": "pull",
+      "enquadra": "medio",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "A DOR É UM ALARME"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "E se você não sentisse dor nenhuma? Documentário no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "SEM DOR"
+   },
+   "id": 4
+  }
+ ]
+}

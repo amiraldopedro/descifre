@@ -1,0 +1,62 @@
+{
+ "id": "s73",
+ "titulo": "Earworm",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Aquela música que gruda na cabeça e não sai. Tem nome: verme de ouvido.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É um pedaço de memória que fica girando em loop numa parte do cérebro que repete sons. Noventa por cento das pessoas têm pelo menos uma vez por semana.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "LOOP"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Truque testado: mascar chiclete. Ocupa o mesmo circuito e corta o loop. Mais truques no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "MASCA CHICLETE"
+   },
+   "id": 3
+  }
+ ]
+}

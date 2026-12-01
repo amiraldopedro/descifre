@@ -1,0 +1,62 @@
+{
+ "id": "s75",
+ "titulo": "Tempo passa rápido",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Por que o ano passa cada vez mais rápido quanto mais velho você fica?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "careca",
+       "barba": "cheia",
+       "cabeloCor": "#D8D8DC",
+       "pele": "#F2D2B6",
+       "idade": 0.75,
+       "seed": 1101
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Não é o relógio. É a memória. Quando tudo é novo, você grava muita coisa, e o tempo parece longo. Rotina grava pouco. O ano fica curto na lembrança.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "POUCO GRAVADO = ANO CURTO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Quer um ano longo? Faça coisas novas. O cérebro grava e estica. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "FAÇA COISAS NOVAS"
+   },
+   "id": 3
+  }
+ ]
+}

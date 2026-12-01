@@ -1,0 +1,50 @@
+{
+ "id": "s83",
+ "titulo": "Número de 1 a 10",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Em três segundos: pensa num número de um a dez.",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "Pensou?",
+    "a": "Já",
+    "b": "Espera"
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Foi sete? A maioria escolhe sete. Depois três. Ninguém escolhe um ou dez, porque parecem 'pouco aleatórios'. O seu acaso tem padrão.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "O ACASO TEM PADRÃO",
+    "frase": "7 e 3 ganham sempre"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Foi sete? Comenta. Mais sobre as mentiras do seu cérebro no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "FOI 7?"
+   },
+   "id": 4
+  }
+ ]
+}

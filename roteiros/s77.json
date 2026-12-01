@@ -1,0 +1,47 @@
+{
+ "id": "s77",
+ "titulo": "Rolar o feed",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "tenso",
+ "cenas": [
+  {
+   "texto": "Você não consegue parar de rolar o feed. E não é falta de força de vontade.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "celular",
+     "pose": "sentado",
+     "olhos": "abertos",
+     "camera": "aproxima",
+     "entra": 0.4
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É recompensa variável. O cérebro solta mais dopamina para o imprevisível do que para o certo. Cada rolada é uma alavanca de caça-níquel.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "RECOMPENSA VARIÁVEL",
+    "frase": "o imprevisível vicia mais",
+    "rotulo": "O TRUQUE"
+   },
+   "id": 2
+  },
+  {
+   "texto": "O aplicativo foi desenhado assim de propósito. Não é você. Mais sobre isso no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "NÃO É VOCÊ"
+   },
+   "id": 3
+  }
+ ]
+}

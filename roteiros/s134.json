@@ -1,0 +1,57 @@
+{
+ "id": "s134",
+ "titulo": "Ano novo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Amanhã é primeiro de janeiro. E o seu cérebro vai acreditar que você virou outra pessoa.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Efeito do recomeço. Datas marcantes criam uma 'nova versão' de você na cabeça. E a nova versão se acha capaz de tudo. Por dez dias.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "EFEITO DO RECOMEÇO",
+    "frase": "a data cria uma nova versão de você"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Truque: não espere a data. Qualquer segunda-feira serve. Feliz ano novo. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "FELIZ ANO NOVO"
+   },
+   "id": 3
+  }
+ ]
+}

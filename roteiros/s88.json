@@ -1,0 +1,93 @@
+{
+ "id": "s88",
+ "titulo": "Metade do cérebro: a menina",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Esta menina teve metade do cérebro removida aos seis anos. Hoje ela fala, anda, estuda e faz piada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.05,
+       "seed": 801
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.45
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hemisferio-esq",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "acao": "apagar",
+       "rotulo": "METADE"
+      }
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "A cirurgia se chama hemisferectomia. É feita quando as convulsões vêm de um lado só e não param com nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "medico",
+        "x": 960,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 1702
+       }
+      ],
+      "ate": 0.5
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "A metade que sobra aprende a fazer o trabalho das duas. Quanto mais nova a criança, melhor. O cérebro se reorganiza.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "cerebro",
+    "texto": "REORGANIZA"
+   },
+   "id": 3
+  },
+  {
+   "texto": "Como é viver com meio cérebro? Documentário completo no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "MEIO CÉREBRO"
+   },
+   "id": 4
+  }
+ ]
+}

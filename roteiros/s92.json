@@ -1,0 +1,45 @@
+{
+ "id": "s92",
+ "titulo": "Esquece na porta",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você entra no quarto e esquece o que ia pegar. Isso tem nome e tem culpado: a porta.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "acesa",
+     "pose": "em-pe",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Passar por uma porta avisa o cérebro: capítulo encerrado. Ele arquiva o que você estava pensando. Efeito da porta.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "EFEITO DA PORTA",
+    "frase": "a passagem fecha o capítulo"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Truque: fala em voz alta o que vai buscar. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "FALA EM VOZ ALTA"
+   },
+   "id": 3
+  }
+ ]
+}

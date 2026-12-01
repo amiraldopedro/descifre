@@ -1,0 +1,31 @@
+{
+ "id": "s114",
+ "titulo": "Capgras: o fio da emoção",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "misterio",
+ "cenas": [
+  {
+   "texto": "Você reconhece sua mãe por dois caminhos: um diz 'é o rosto dela', o outro diz 'é ela', com calor. Se o segundo quebrar, você vê um estranho perfeito.",
+   "animacao": {
+    "tipo": "tweet",
+    "curtidas": 74300,
+    "reposts": 6200,
+    "reacao": "pensativo",
+    "titulo": "A CIÊNCIA DIZ"
+   },
+   "id": 1
+  },
+  {
+   "texto": "É real, tem nome, e está no documentário do canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "DOIS CAMINHOS"
+   },
+   "id": 2
+  }
+ ]
+}

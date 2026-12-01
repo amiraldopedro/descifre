@@ -1,0 +1,534 @@
+[
+ {
+  "id": "s59",
+  "titulo": "Treme antes de dormir",
+  "slot_utc": "2026-12-06T22:30:00Z",
+  "slot_brt": "06/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s60",
+  "titulo": "Lobotomia: quem sobrava",
+  "slot_utc": "2026-12-07T11:00:00Z",
+  "slot_brt": "07/12 08:00",
+  "doc": "012"
+ },
+ {
+  "id": "s61",
+  "titulo": "Sonho esquecido",
+  "slot_utc": "2026-12-07T16:00:00Z",
+  "slot_brt": "07/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s62",
+  "titulo": "TV ligada",
+  "slot_utc": "2026-12-07T22:30:00Z",
+  "slot_brt": "07/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s63",
+  "titulo": "Cama de hotel",
+  "slot_utc": "2026-12-08T11:00:00Z",
+  "slot_brt": "08/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s64",
+  "titulo": "H.M.: 1953",
+  "slot_utc": "2026-12-08T16:00:00Z",
+  "slot_brt": "08/12 13:00",
+  "doc": "013"
+ },
+ {
+  "id": "s65",
+  "titulo": "Cochilo",
+  "slot_utc": "2026-12-08T22:30:00Z",
+  "slot_brt": "08/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s66",
+  "titulo": "H.M.: a estrela",
+  "slot_utc": "2026-12-09T11:00:00Z",
+  "slot_brt": "09/12 08:00",
+  "doc": "013"
+ },
+ {
+  "id": "s67",
+  "titulo": "Bocejo",
+  "slot_utc": "2026-12-09T16:00:00Z",
+  "slot_brt": "09/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s68",
+  "titulo": "Estômago ronca",
+  "slot_utc": "2026-12-09T22:30:00Z",
+  "slot_brt": "09/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s69",
+  "titulo": "Cócegas",
+  "slot_utc": "2026-12-10T11:00:00Z",
+  "slot_brt": "10/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s70",
+  "titulo": "Einstein: o roubo",
+  "slot_utc": "2026-12-10T16:00:00Z",
+  "slot_brt": "10/12 13:00",
+  "doc": "014"
+ },
+ {
+  "id": "s71",
+  "titulo": "Voz gravada",
+  "slot_utc": "2026-12-10T22:30:00Z",
+  "slot_brt": "10/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s72",
+  "titulo": "Einstein: a genialidade pesa?",
+  "slot_utc": "2026-12-11T11:00:00Z",
+  "slot_brt": "11/12 08:00",
+  "doc": "014"
+ },
+ {
+  "id": "s73",
+  "titulo": "Earworm",
+  "slot_utc": "2026-12-11T16:00:00Z",
+  "slot_brt": "11/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s74",
+  "titulo": "Stroop",
+  "slot_utc": "2026-12-11T22:30:00Z",
+  "slot_brt": "11/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s75",
+  "titulo": "Tempo passa rápido",
+  "slot_utc": "2026-12-12T11:00:00Z",
+  "slot_brt": "12/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s76",
+  "titulo": "Kaspar: o escuro",
+  "slot_utc": "2026-12-12T16:00:00Z",
+  "slot_brt": "12/12 13:00",
+  "doc": "015"
+ },
+ {
+  "id": "s77",
+  "titulo": "Rolar o feed",
+  "slot_utc": "2026-12-12T22:30:00Z",
+  "slot_brt": "12/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s78",
+  "titulo": "Kaspar: janela fechada",
+  "slot_utc": "2026-12-13T11:00:00Z",
+  "slot_brt": "13/12 08:00",
+  "doc": "015"
+ },
+ {
+  "id": "s79",
+  "titulo": "Demora pra responder",
+  "slot_utc": "2026-12-13T16:00:00Z",
+  "slot_brt": "13/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s80",
+  "titulo": "Chora em filme",
+  "slot_utc": "2026-12-13T22:30:00Z",
+  "slot_brt": "13/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s81",
+  "titulo": "Conta os F",
+  "slot_utc": "2026-12-14T11:00:00Z",
+  "slot_brt": "14/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s82",
+  "titulo": "Insônia fatal: a família",
+  "slot_utc": "2026-12-14T16:00:00Z",
+  "slot_brt": "14/12 13:00",
+  "doc": "016"
+ },
+ {
+  "id": "s83",
+  "titulo": "Número de 1 a 10",
+  "slot_utc": "2026-12-14T22:30:00Z",
+  "slot_brt": "14/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s84",
+  "titulo": "Insônia: o que o sono faz",
+  "slot_utc": "2026-12-15T11:00:00Z",
+  "slot_brt": "15/12 08:00",
+  "doc": "016"
+ },
+ {
+  "id": "s85",
+  "titulo": "Arrepio ao lembrar",
+  "slot_utc": "2026-12-15T16:00:00Z",
+  "slot_brt": "15/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s86",
+  "titulo": "Esquece o nome",
+  "slot_utc": "2026-12-15T22:30:00Z",
+  "slot_brt": "15/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s87",
+  "titulo": "Déjà vu",
+  "slot_utc": "2026-12-16T11:00:00Z",
+  "slot_brt": "16/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s88",
+  "titulo": "Metade do cérebro: a menina",
+  "slot_utc": "2026-12-16T16:00:00Z",
+  "slot_brt": "16/12 13:00",
+  "doc": "017"
+ },
+ {
+  "id": "s89",
+  "titulo": "Rir sozinho",
+  "slot_utc": "2026-12-16T22:30:00Z",
+  "slot_brt": "16/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s90",
+  "titulo": "Metade: lado esquerdo e direito",
+  "slot_utc": "2026-12-17T11:00:00Z",
+  "slot_brt": "17/12 08:00",
+  "doc": "017"
+ },
+ {
+  "id": "s91",
+  "titulo": "Mão dormente",
+  "slot_utc": "2026-12-17T16:00:00Z",
+  "slot_brt": "17/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s92",
+  "titulo": "Esquece na porta",
+  "slot_utc": "2026-12-17T22:30:00Z",
+  "slot_brt": "17/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s93",
+  "titulo": "Olhar o relógio às 3h",
+  "slot_utc": "2026-12-18T11:00:00Z",
+  "slot_brt": "18/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s94",
+  "titulo": "Clive: 7 segundos",
+  "slot_utc": "2026-12-18T16:00:00Z",
+  "slot_brt": "18/12 13:00",
+  "doc": "018"
+ },
+ {
+  "id": "s95",
+  "titulo": "Lembrança falsa",
+  "slot_utc": "2026-12-18T22:30:00Z",
+  "slot_brt": "18/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s96",
+  "titulo": "Clive: o diário",
+  "slot_utc": "2026-12-19T11:00:00Z",
+  "slot_brt": "19/12 08:00",
+  "doc": "018"
+ },
+ {
+  "id": "s97",
+  "titulo": "Perfume de alguém",
+  "slot_utc": "2026-12-19T16:00:00Z",
+  "slot_brt": "19/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s98",
+  "titulo": "Mão no fogo",
+  "slot_utc": "2026-12-19T22:30:00Z",
+  "slot_brt": "19/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s99",
+  "titulo": "Multidão olha pra cima",
+  "slot_utc": "2026-12-20T11:00:00Z",
+  "slot_brt": "20/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s100",
+  "titulo": "Dor: a menina que não sente",
+  "slot_utc": "2026-12-20T16:00:00Z",
+  "slot_brt": "20/12 13:00",
+  "doc": "019"
+ },
+ {
+  "id": "s101",
+  "titulo": "Ansiedade de domingo",
+  "slot_utc": "2026-12-20T22:30:00Z",
+  "slot_brt": "20/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s102",
+  "titulo": "Dor: por que dói",
+  "slot_utc": "2026-12-21T11:00:00Z",
+  "slot_brt": "21/12 08:00",
+  "doc": "019"
+ },
+ {
+  "id": "s103",
+  "titulo": "Fala interna",
+  "slot_utc": "2026-12-21T16:00:00Z",
+  "slot_brt": "21/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s104",
+  "titulo": "Piscar",
+  "slot_utc": "2026-12-21T22:30:00Z",
+  "slot_brt": "21/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s105",
+  "titulo": "Nariz na visão",
+  "slot_utc": "2026-12-22T11:00:00Z",
+  "slot_brt": "22/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s106",
+  "titulo": "Rostos: o neurologista",
+  "slot_utc": "2026-12-22T16:00:00Z",
+  "slot_brt": "22/12 13:00",
+  "doc": "020"
+ },
+ {
+  "id": "s107",
+  "titulo": "Vergonha alheia",
+  "slot_utc": "2026-12-22T22:30:00Z",
+  "slot_brt": "22/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s108",
+  "titulo": "Rostos: teste",
+  "slot_utc": "2026-12-23T11:00:00Z",
+  "slot_brt": "23/12 08:00",
+  "doc": "020"
+ },
+ {
+  "id": "s109",
+  "titulo": "Celular no bolso",
+  "slot_utc": "2026-12-23T16:00:00Z",
+  "slot_brt": "23/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s110",
+  "titulo": "Holofote em cena",
+  "slot_utc": "2026-12-23T22:30:00Z",
+  "slot_brt": "23/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s111",
+  "titulo": "Música triste",
+  "slot_utc": "2026-12-24T11:00:00Z",
+  "slot_brt": "24/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s112",
+  "titulo": "Capgras: impostores",
+  "slot_utc": "2026-12-24T16:00:00Z",
+  "slot_brt": "24/12 13:00",
+  "doc": "021"
+ },
+ {
+  "id": "s113",
+  "titulo": "Nostalgia de Natal",
+  "slot_utc": "2026-12-24T22:30:00Z",
+  "slot_brt": "24/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s114",
+  "titulo": "Capgras: o fio da emoção",
+  "slot_utc": "2026-12-25T11:00:00Z",
+  "slot_brt": "25/12 08:00",
+  "doc": "021"
+ },
+ {
+  "id": "s115",
+  "titulo": "Dedos enrugados",
+  "slot_utc": "2026-12-25T16:00:00Z",
+  "slot_brt": "25/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s116",
+  "titulo": "Dizer o próprio nome",
+  "slot_utc": "2026-12-25T22:30:00Z",
+  "slot_brt": "25/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s117",
+  "titulo": "Mentir pra si mesmo",
+  "slot_utc": "2026-12-26T11:00:00Z",
+  "slot_brt": "26/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s118",
+  "titulo": "Dança: 1518",
+  "slot_utc": "2026-12-26T16:00:00Z",
+  "slot_brt": "26/12 13:00",
+  "doc": "022"
+ },
+ {
+  "id": "s119",
+  "titulo": "Esquece o que ia dizer",
+  "slot_utc": "2026-12-26T22:30:00Z",
+  "slot_brt": "26/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s120",
+  "titulo": "Dança: contágio hoje",
+  "slot_utc": "2026-12-27T11:00:00Z",
+  "slot_brt": "27/12 08:00",
+  "doc": "022"
+ },
+ {
+  "id": "s121",
+  "titulo": "Procrastinar",
+  "slot_utc": "2026-12-27T16:00:00Z",
+  "slot_brt": "27/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s122",
+  "titulo": "Beliscar antes de dormir",
+  "slot_utc": "2026-12-27T22:30:00Z",
+  "slot_brt": "27/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s123",
+  "titulo": "Comer sem fome",
+  "slot_utc": "2026-12-28T11:00:00Z",
+  "slot_brt": "28/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s124",
+  "titulo": "Mão alheia",
+  "slot_utc": "2026-12-28T16:00:00Z",
+  "slot_brt": "28/12 13:00",
+  "doc": "023"
+ },
+ {
+  "id": "s125",
+  "titulo": "Pé balança",
+  "slot_utc": "2026-12-28T22:30:00Z",
+  "slot_brt": "28/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s126",
+  "titulo": "Cérebro dividido",
+  "slot_utc": "2026-12-29T11:00:00Z",
+  "slot_brt": "29/12 08:00",
+  "doc": "023"
+ },
+ {
+  "id": "s127",
+  "titulo": "Choro do bebê",
+  "slot_utc": "2026-12-29T16:00:00Z",
+  "slot_brt": "29/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s128",
+  "titulo": "Lembra onde estava",
+  "slot_utc": "2026-12-29T22:30:00Z",
+  "slot_brt": "29/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s129",
+  "titulo": "Frio dá gripe?",
+  "slot_utc": "2026-12-30T11:00:00Z",
+  "slot_brt": "30/12 08:00",
+  "doc": null
+ },
+ {
+  "id": "s130",
+  "titulo": "Dor dos outros",
+  "slot_utc": "2026-12-30T16:00:00Z",
+  "slot_brt": "30/12 13:00",
+  "doc": "024"
+ },
+ {
+  "id": "s131",
+  "titulo": "Sorriso falso",
+  "slot_utc": "2026-12-30T22:30:00Z",
+  "slot_brt": "30/12 19:30",
+  "doc": null
+ },
+ {
+  "id": "s132",
+  "titulo": "Espelho: teste da topada",
+  "slot_utc": "2026-12-31T11:00:00Z",
+  "slot_brt": "31/12 08:00",
+  "doc": "024"
+ },
+ {
+  "id": "s133",
+  "titulo": "Cair em golpe",
+  "slot_utc": "2026-12-31T16:00:00Z",
+  "slot_brt": "31/12 13:00",
+  "doc": null
+ },
+ {
+  "id": "s134",
+  "titulo": "Ano novo",
+  "slot_utc": "2026-12-31T22:30:00Z",
+  "slot_brt": "31/12 19:30",
+  "doc": null
+ }
+]

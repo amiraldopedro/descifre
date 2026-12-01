@@ -1,0 +1,57 @@
+{
+ "id": "s67",
+ "titulo": "Bocejo",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Bocejo contagioso: você vai bocejar nos próximos dez segundos só de ouvir isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "curto",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98B5E",
+       "idade": 0.3,
+       "seed": 1999
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "cansado",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pega mais entre pessoas próximas. Começa aos quatro, cinco anos. E quem é mais empático pega mais.",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "multidao",
+    "texto": "CONTÁGIO"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Bocejou? Comenta. E o resto dos contágios do seu cérebro está no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "BOCEJOU?"
+   },
+   "id": 3
+  }
+ ]
+}

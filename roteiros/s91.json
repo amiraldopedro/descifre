@@ -1,0 +1,51 @@
+{
+ "id": "s91",
+ "titulo": "Mão dormente",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Dormiu em cima do braço e acordou com a mão morta? Isso não é falta de sangue.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "efeito": "alerta",
+     "camera": "rosto"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "É o nervo comprimido. Ele para de mandar sinal, e o cérebro preenche o silêncio com formigamento. Quando solta, volta tudo de uma vez.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "SINAL CORTADO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mais sobre as mentiras do corpo no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "MÃO MORTA"
+   },
+   "id": 3
+  }
+ ]
+}

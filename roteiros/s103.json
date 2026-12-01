@@ -1,0 +1,50 @@
+{
+ "id": "s103",
+ "titulo": "Fala interna",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você ensaia conversas no chuveiro? Isso é normal. E é útil.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "acesa",
+     "pose": "em-pe",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Simular a conversa ativa as mesmas áreas de uma conversa real. É treino. E ajuda a regular a emoção antes da hora.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "frontal",
+     "quando": 0.3,
+     "cor": "ciano",
+     "rotulo": "TREINO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Só vira problema quando a conversa imaginada nunca acontece de verdade. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "ENSAIOU HOJE?"
+   },
+   "id": 3
+  }
+ ]
+}

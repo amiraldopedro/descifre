@@ -1,0 +1,46 @@
+{
+ "id": "s122",
+ "titulo": "Beliscar antes de dormir",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você já ouviu alguém te chamar bem na hora de dormir? E não tinha ninguém?",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "quarto",
+     "luz": "apagada",
+     "pose": "deitado",
+     "olhos": "abertos",
+     "efeito": "alerta",
+     "camera": "rosto"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Alucinação hipnagógica. Na fronteira do sono, o cérebro começa a sonhar antes de você apagar. Vaza som, imagem, toque. É comum. É normal.",
+   "animacao": {
+    "tipo": "conceito",
+    "nome": "HIPNAGÓGICA",
+    "frase": "o sonho começa antes de você dormir"
+   },
+   "id": 2
+  },
+  {
+   "texto": "Mais sobre o que acontece quando você apaga no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "JÁ OUVIU?"
+   },
+   "id": 3
+  }
+ ]
+}

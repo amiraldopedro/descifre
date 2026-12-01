@@ -1,0 +1,50 @@
+{
+ "id": "s123",
+ "titulo": "Comer sem fome",
+ "voz": "en-US-BrianMultilingualNeural",
+ "taxa": "+8%",
+ "formato": "short",
+ "layout": "animado",
+ "trilha_inicio": 0,
+ "trilha": "leve",
+ "cenas": [
+  {
+   "texto": "Você abre a geladeira sem fome. Olha. Fecha. Dez minutos depois, abre de novo.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "anima/quarto",
+    "props": {
+     "cenario": "sala",
+     "luz": "acesa",
+     "pose": "em-pe",
+     "olhos": "abertos",
+     "camera": "aproxima"
+    }
+   },
+   "id": 1,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Não é fome. É tédio ou ansiedade procurando dopamina. A geladeira é a alavanca mais perto.",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "tudo",
+     "quando": 0.3,
+     "cor": "amarelo",
+     "rotulo": "DOPAMINA MAIS PERTO"
+    }
+   },
+   "id": 2
+  },
+  {
+   "texto": "Pergunta antes de abrir: eu comeria uma maçã agora? Se não, não é fome. Mais no canal.",
+   "animacao": {
+    "tipo": "cta",
+    "texto": "COMERIA UMA MAÇÃ?"
+   },
+   "id": 3
+  }
+ ]
+}
