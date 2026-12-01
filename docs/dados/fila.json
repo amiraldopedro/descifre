@@ -1,6 +1,46 @@
 {
  "itens": [
   {
+   "id": "013",
+   "criado": "2026-12-01T07:11:46+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:11:56+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Você Nunca Mais Guardasse Uma Lembrança? (O Caso H.M.)",
+   "descricao": "Em 1953, uma cirurgia para tratar epilepsia retirou o hipocampo de Henry Molaison. As crises diminuíram. Mas ele nunca mais conseguiu criar uma lembrança nova: viveu 55 anos achando que tinha 27, cumprimentando as mesmas pessoas como se fosse a primeira vez. Neste episódio da série E se fosse a sua cabeça?, você vive o caso H.M. por dentro e descobre o que ele ensinou sobre a sua própria memória.\n\nCAPÍTULOS\n0:00 Abertura\n0:33 O menino da bicicleta\n1:40 O cirurgião ousado\n3:33 A mulher que te conheceu mil vezes\n6:06 Trinta segundos de cada vez\n7:52 O paciente mais estudado do mundo\n9:30 E a sua cabeça?\n10:55 Próximo episódio\n\nFONTES\n- Scoville, W. B. e Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery and Psychiatry.\n- Milner, B. (1962). Les troubles de la mémoire accompagnant des lésions hippocampiques bilatérales (o teste do espelho).\n- Corkin, S. (2013). Permanent Present Tense: The Unforgettable Life of the Amnesic Patient, H.M.\n- Annese, J. e colegas (2014). Postmortem examination of patient H.M.'s brain. Nature Communications.\n- Squire, L. R. (2009). The legacy of patient H.M. for neuroscience. Neuron.\n- Dittrich, L. (2016). Patient H.M.: A Story of Memory, Madness, and Family Secrets.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Heavy Interlude\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "H.M.",
+    "Henry Molaison",
+    "memória",
+    "hipocampo",
+    "amnésia",
+    "Brenda Milner",
+    "neurociência",
+    "casos reais",
+    "e se você",
+    "psicologia",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "E se você não",
+    "destaque": "lembrasse de nada?",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se você nunca mais guardasse uma lembrança?",
+   "duracao_s": 672,
+   "run": "46594813185",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46594813185",
+   "status": "agendado",
+   "youtube_id": "SsHYlcIWBqY",
+   "agendado_para": "2026-12-08T21:00:00Z"
+  },
+  {
    "id": "012",
    "criado": "2026-12-01T05:52:47+00:00",
    "notas": [],
@@ -2880,5 +2920,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:06:51+00:00"
+ "atualizado": "2026-12-01T07:11:56+00:00"
 }
