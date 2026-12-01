@@ -1,6 +1,46 @@
 {
  "itens": [
   {
+   "id": "018",
+   "criado": "2026-12-01T07:32:18+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:32:27+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se a Sua Memória Durasse 7 Segundos? (Clive Wearing)",
+   "descricao": "Em 1985, o maestro inglês Clive Wearing teve uma encefalite por herpes que destruiu o hipocampo. Desde então, a memória dele dura entre 7 e 30 segundos: ele acorda pela primeira vez centenas de vezes por dia, escreve isso num caderno e risca a frase anterior. Mas ainda toca piano, rege um coro e reconhece a esposa, Deborah, toda vez que ela entra. Neste episódio da série E se fosse a sua cabeça?, você vive a amnésia mais grave já registrada, e descobre o que sobra de uma pessoa quando a memória vai embora.\n\nCAPÍTULOS\n0:00 Abertura\n0:47 O maestro\n2:44 Sete segundos\n4:30 O caderno\n6:12 A única coisa\n8:04 O que é uma pessoa?\n9:21 E a sua cabeça?\n10:16 Próximo episódio\n\nFONTES\n- Wearing, D. (2005). Forever Today: A Memoir of Love and Amnesia.\n- Sacks, O. (2007). The Abyss (The New Yorker) e Musicophilia: Tales of Music and the Brain.\n- Wilson, B. A., Baddeley, A. D. e Kapur, N. (1995). Dense amnesia in a professional musician following herpes simplex virus encephalitis. Journal of Clinical and Experimental Neuropsychology.\n- Wilson, B. A. e Wearing, D. (1995). Prisoner of consciousness: a state of just awakening following herpes simplex encephalitis. Em Broken Memories.\n- Documentário Prisoner of Consciousness (ITV, 1986) e The Man with the 7 Second Memory (ITV, 2005).\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Heavy Interlude\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "Clive Wearing",
+    "memória de 7 segundos",
+    "amnésia",
+    "hipocampo",
+    "encefalite",
+    "Deborah Wearing",
+    "Oliver Sacks",
+    "casos reais",
+    "e se você",
+    "neurociência",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "Memória de",
+    "destaque": "7 segundos",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se a sua memória durasse 7 segundos?",
+   "duracao_s": 633,
+   "run": "46596693017",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46596693017",
+   "status": "agendado",
+   "youtube_id": "x24NhwS9sPM",
+   "agendado_para": "2026-12-18T21:00:00Z"
+  },
+  {
    "id": "017",
    "criado": "2026-12-01T07:29:14+00:00",
    "notas": [],
@@ -3077,5 +3117,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:29:21+00:00"
+ "atualizado": "2026-12-01T07:32:27+00:00"
 }
