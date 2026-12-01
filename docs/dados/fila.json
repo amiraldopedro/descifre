@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s95",
+   "criado": "2026-12-01T08:03:29+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:38+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Uma Lembrança Sua Nunca Aconteceu #shorts",
+   "descricao": "Memórias falsas implantadas (Loftus & Pickrell, 1995).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "memória falsa",
+    "loftus",
+    "memória",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Lembrança falsa",
+   "duracao_s": 19,
+   "run": "46600941431",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600941431",
+   "status": "agendado",
+   "youtube_id": "pnOuPxsINSM",
+   "agendado_para": "2026-12-18T22:30:00Z"
+  },
+  {
    "id": "s90",
    "criado": "2026-12-01T08:03:25+00:00",
    "notas": [],
@@ -4214,5 +4246,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:35+00:00"
+ "atualizado": "2026-12-01T08:03:39+00:00"
 }
