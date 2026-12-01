@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s113",
+   "criado": "2026-12-01T08:04:44+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:04:53+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que o Natal da Infância Parece Melhor #shorts",
+   "descricao": "Viés de positividade na memória autobiográfica (Walker et al., 2003).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "natal",
+    "nostalgia",
+    "memória",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Nostalgia de Natal",
+   "duracao_s": 20,
+   "run": "46601100901",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601100901",
+   "status": "agendado",
+   "youtube_id": "ugex5INFpQo",
+   "agendado_para": "2026-12-24T22:30:00Z"
+  },
+  {
    "id": "s111",
    "criado": "2026-12-01T08:04:42+00:00",
    "notas": [],
@@ -4852,5 +4884,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:04:51+00:00"
+ "atualizado": "2026-12-01T08:04:54+00:00"
 }
