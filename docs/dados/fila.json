@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s87",
+   "criado": "2026-12-01T08:03:02+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:08+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "O Que É o Déjà Vu, de Verdade #shorts",
+   "descricao": "Hipóteses de déjà vu (Brown, 2003; Cleary, 2008).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "déjà vu",
+    "memória",
+    "cérebro",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Déjà vu",
+   "duracao_s": 25,
+   "run": "46600874361",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600874361",
+   "status": "agendado",
+   "youtube_id": "2743E_J1Wnk",
+   "agendado_para": "2026-12-16T11:00:00Z"
+  },
+  {
    "id": "s81",
    "criado": "2026-12-01T08:02:51+00:00",
    "notas": [],
@@ -4054,5 +4086,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:01+00:00"
+ "atualizado": "2026-12-01T08:03:09+00:00"
 }
