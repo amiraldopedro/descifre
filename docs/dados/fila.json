@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s62",
+   "criado": "2026-12-01T07:50:26+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:50:31+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Dormir Com a TV Ligada Faz Isso Com Você #shorts",
+   "descricao": "Luz moderada durante o sono aumenta frequência cardíaca e resistência à insulina (Mason et al., PNAS, 2022).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "dormir com tv",
+    "sono",
+    "saúde",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "TV ligada",
+   "duracao_s": 26,
+   "run": "46600671587",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600671587",
+   "status": "agendado",
+   "youtube_id": "KKvnJhu3P8o",
+   "agendado_para": "2026-12-07T22:30:00Z"
+  },
+  {
    "id": "s64",
    "criado": "2026-12-01T07:49:58+00:00",
    "notas": [],
@@ -3409,5 +3441,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:50:04+00:00"
+ "atualizado": "2026-12-01T07:50:32+00:00"
 }
