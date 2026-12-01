@@ -1,6 +1,46 @@
 {
  "itens": [
   {
+   "id": "023",
+   "criado": "2026-12-01T07:49:19+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:49:28+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se a Sua Mão Tivesse Vontade Própria? (Síndrome da Mão Alheia)",
+   "descricao": "Depois de uma cirurgia que cortou o cabo entre os dois lados do cérebro, a mão esquerda de Karen Byrne passou a agir sozinha: desabotoava a blusa, jogava coisas fora e, à noite, ia até o pescoço dela. Neste episódio da série E se fosse a sua cabeça?, você vive a síndrome da mão alheia, conhece os experimentos de cérebro dividido que ganharam o Nobel e descobre a parte da sua cabeça que inventa motivos para tudo o que você faz.\n\nCAPÍTULOS\n0:00 Abertura\n0:43 Karen\n2:43 1908\n4:09 Duas pessoas numa cabeça\n6:27 A mão que discorda\n8:16 E a sua cabeça?\n9:20 Próximo episódio\n\nFONTES\n- Goldstein, K. (1908). Zur Lehre der motorischen Apraxie. Journal für Psychologie und Neurologie.\n- Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist.\n- Gazzaniga, M. S. (2011). Who's in Charge? Free Will and the Science of the Brain.\n- Scepkowski, L. A. e Cronin-Golomb, A. (2003). The alien hand: cases, categorizations, and anatomical correlates. Behavioral and Cognitive Neuroscience Reviews.\n- Johansson, P. e colegas (2005). Failure to detect mismatches between intention and outcome in a simple decision task. Science.\n- Documentário Brain Story (BBC, 2000), com Karen Byrne.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Unseen Horrors\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "síndrome da mão alheia",
+    "mão com vontade própria",
+    "cérebro dividido",
+    "corpo caloso",
+    "Gazzaniga",
+    "Sperry",
+    "livre-arbítrio",
+    "neurociência",
+    "casos reais",
+    "e se você",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "A mão que tentou",
+    "destaque": "estrangular a dona",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se a sua mão tivesse vontade própria?",
+   "duracao_s": 576,
+   "run": "46598287440",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46598287440",
+   "status": "agendado",
+   "youtube_id": "HJX8xDZsS1k",
+   "agendado_para": "2026-12-28T21:00:00Z"
+  },
+  {
    "id": "022",
    "criado": "2026-12-01T07:41:54+00:00",
    "notas": [],
@@ -3273,5 +3313,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:42:07+00:00"
+ "atualizado": "2026-12-01T07:49:29+00:00"
 }
