@@ -1,6 +1,45 @@
 {
  "itens": [
   {
+   "id": "014",
+   "criado": "2026-12-01T07:17:13+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T07:17:24+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "longo",
+   "titulo": "E Se Roubassem o Seu Cérebro Depois de Morto? (O Cérebro de Einstein)",
+   "descricao": "Einstein pediu para ser cremado. Sete horas depois da morte, o patologista Thomas Harvey serrou o crânio dele, tirou o cérebro sem autorização e passou 40 anos carregando os pedaços em potes, de mudança em mudança, até num porta-malas atravessando os Estados Unidos. Neste episódio da série E se fosse a sua cabeça?, você vive a história do cérebro mais famoso do mundo, e descobre o que a ciência achou (ou não achou) dentro dele.\n\nCAPÍTULOS\n0:00 Abertura\n0:41 O menino que demorou a falar\n2:33 O homem mais famoso do mundo\n3:49 O patologista com uma serra\n5:25 Quarenta anos no porta-malas\n7:18 O que acharam lá dentro\n9:04 E a sua cabeça?\n10:25 Próximo episódio\n\nFONTES\n- Levy, S. (1978). My Search for Einstein's Brain. New Jersey Monthly.\n- Paterniti, M. (2000). Driving Mr. Albert: A Trip Across America with Einstein's Brain.\n- Abraham, C. (2001). Possessing Genius: The Bizarre Odyssey of Einstein's Brain.\n- Diamond, M. C. e colegas (1985). On the brain of a scientist: Albert Einstein. Experimental Neurology.\n- Witelson, S. F., Kigar, D. L. e Harvey, T. (1999). The exceptional brain of Albert Einstein. The Lancet.\n- Falk, D., Lepore, F. E. e Noe, A. (2013). The cerebral cortex of Albert Einstein. Brain.\n- Hines, T. (2014). Neuromythology of Einstein's brain. Brain and Cognition.\n- Isaacson, W. (2007). Einstein: Sua Vida, Seu Universo.\n\nArte, animações e cenas 3D feitas pelo canal. Narração com voz sintética.\nDescifre e domine.\n#psicologia #neurociência #documentário\n\nMúsica: \"Investigations\" — Kevin MacLeod (incompetech.com), licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tags": [
+    "cérebro de Einstein",
+    "Albert Einstein",
+    "Thomas Harvey",
+    "neurociência",
+    "gênio",
+    "história da ciência",
+    "casos reais",
+    "e se você",
+    "psicologia",
+    "documentário",
+    "descifre"
+   ],
+   "thumb_texto": {
+    "linha1": "Roubaram o cérebro",
+    "destaque": "de Einstein",
+    "selo": "CASO REAL"
+   },
+   "tema": "E se roubassem o seu cérebro depois de morto?",
+   "duracao_s": 642,
+   "run": "46595244282",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46595244282",
+   "status": "agendado",
+   "youtube_id": "WIfVz88Rdkk",
+   "agendado_para": "2026-12-10T21:00:00Z"
+  },
+  {
    "id": "013",
    "criado": "2026-12-01T07:11:46+00:00",
    "notas": [],
@@ -2920,5 +2959,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T07:11:56+00:00"
+ "atualizado": "2026-12-01T07:17:25+00:00"
 }
