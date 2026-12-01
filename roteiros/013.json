@@ -1,0 +1,2054 @@
+{
+ "id": "013",
+ "titulo": "E se você nunca mais guardasse uma lembrança?",
+ "trilha": "drama2",
+ "voz": "pt-BR-AntonioNeural",
+ "taxa": "+4%",
+ "ritmo": "cinema",
+ "serie": "E se fosse a sua cabeça?",
+ "cenas": [
+  {
+   "texto": "Você acorda. Não sabe que ano é.",
+   "capitulo": "Abertura",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "fechado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3
+     }
+    ]
+   },
+   "id": 1
+  },
+  {
+   "texto": "Uma mulher de jaleco entra, sorri e se apresenta. Você aperta a mão dela como se fosse a primeira vez. É a trecentésima.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 204
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.4
+     }
+    ]
+   },
+   "id": 2
+  },
+  {
+   "texto": "Você tem vinte e sete anos. Vai ter vinte e sete anos pelo resto da vida.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "fixa",
+      "enquadra": "extremo",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 3
+  },
+  {
+   "texto": "Esta é a história real do homem que perdeu a capacidade de criar lembranças novas. E que, sem saber, ensinou ao mundo como a memória funciona.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "relogio",
+      "camera": "pull",
+      "ate": 0.4
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "ciano"
+      },
+      "ate": 0.7
+     },
+     {
+      "tiro": "texto",
+      "texto": "E SE VOCÊ NUNCA MAIS",
+      "sub": "GUARDASSE UMA LEMBRANÇA?"
+     }
+    ]
+   },
+   "id": 4
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "vinheta"
+   },
+   "id": 5
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 1,
+    "titulo": "O menino da bicicleta"
+   },
+   "capitulo": "O menino da bicicleta",
+   "id": 6
+  },
+  {
+   "texto": "Você se chama Henry Molaison. Nasce em mil novecentos e vinte e seis, em Hartford, no estado de Connecticut. Filho único. O pai é eletricista, a mãe cuida da casa.",
+   "local": {
+    "texto": "Hartford, Connecticut",
+    "ano": 1926
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "grua",
+      "figuras": [
+       {
+        "traje": "anos30",
+        "x": 800,
+        "pose": "parado",
+        "rosto": "neutro",
+        "seed": 207
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1050,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 205
+       },
+       {
+        "traje": "estudante",
+        "x": 1250,
+        "pose": "parado",
+        "rosto": "feliz",
+        "seed": 201,
+        "escala": 0.6
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.05,
+       "seed": 201,
+       "oculos": false
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "HENRY MOLAISON",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 7
+  },
+  {
+   "texto": "Aos sete anos, você é atropelado por um ciclista. Bate a cabeça, fica desacordado por alguns minutos. Todo mundo acha que não foi nada.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 201,
+        "escala": 0.6
+       },
+       {
+        "traje": "comum",
+        "x": 1200,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 208
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.05,
+       "seed": 201,
+       "oculos": false,
+       "sangue": true
+      },
+      "expressao": "dor",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "flash": true,
+      "para": "fechado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 8
+  },
+  {
+   "texto": "Três anos depois, começam as crises. Pequenas, no começo: você para, fica com o olhar perdido por alguns segundos, e volta. Depois, as crises grandes: você cai, o corpo inteiro treme.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.1,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "tudo",
+       "objeto": "raios",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "EPILEPSIA",
+       "fase": "raios"
+      }
+     }
+    ]
+   },
+   "id": 9
+  },
+  {
+   "texto": "Aos dezesseis anos, no dia do seu aniversário, você tem a primeira convulsão grave na frente de todo mundo. A partir daí, são até dez pequenas crises por dia e uma grande por semana.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 960,
+        "pose": "assustado",
+        "rosto": "grito",
+        "seed": 201
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 700,
+        "pose": "assustado",
+        "rosto": "assustado",
+        "seed": 205
+       },
+       {
+        "traje": "anos30",
+        "x": 1250,
+        "pose": "andando",
+        "rosto": "assustado",
+        "seed": 207
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 205
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "10 CRISES POR DIA",
+      "sub": "1 grande por semana"
+     }
+    ]
+   },
+   "id": 10
+  },
+  {
+   "texto": "Você tenta terminar a escola, tenta trabalhar numa fábrica de motores. Os remédios, em doses altíssimas, não resolvem. Aos vinte e sete anos, você não consegue mais trabalhar.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "pan-esq",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 201
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "idade",
+        "txt": "27 ANOS",
+        "x": 8,
+        "y": 36
+       }
+      ]
+     }
+    ]
+   },
+   "id": 11
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 2,
+    "titulo": "O cirurgião ousado"
+   },
+   "capitulo": "O cirurgião ousado",
+   "id": 12
+  },
+  {
+   "texto": "O seu médico se chama William Scoville. É um neurocirurgião famoso em Hartford, conhecido por ser ousado e por gostar de carros velozes.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "dia",
+      "camera": "grua",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "WILLIAM SCOVILLE",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROCIRURGIÃO",
+        "x": 8,
+        "y": 46
+       }
+      ]
+     }
+    ]
+   },
+   "id": 13
+  },
+  {
+   "texto": "Scoville também faz lobotomias. Centenas delas. Mas ele acha o método de Freeman grosseiro, e procura algo mais preciso: tirar só o pedaço que causa o problema. Você vai ser o teste dessa precisão.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "picador",
+      "camera": "push",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 14
+  },
+  {
+   "texto": "Scoville tem uma teoria. As crises partem de uma região funda do cérebro, dos dois lados, atrás das têmporas. Se ele tirar essa região, as crises param. Ele já fez isso em pacientes psiquiátricos. Nunca em alguém como você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.35
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "vermelho",
+       "rotulo": "LOBO TEMPORAL MEDIAL"
+      },
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "medo",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 15
+  },
+  {
+   "texto": "Ele mesmo chama a operação de experimento francamente experimental. Mas você e a sua família estão desesperados. Você aceita.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "“FRANCAMENTE EXPERIMENTAL”",
+      "sub": "nas palavras do próprio cirurgião",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "medo",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 16
+  },
+  {
+   "texto": "Vinte e cinco de agosto de mil novecentos e cinquenta e três. Você está acordado durante a cirurgia, com anestesia local. Scoville faz dois furos acima dos seus olhos, levanta o lobo frontal e, com um instrumento de sucção, retira um pedaço de cada lado do seu cérebro, do tamanho de um dedo.",
+   "local": {
+    "texto": "Hospital de Hartford",
+    "ano": 1953
+   },
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "sala-cirurgia",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "medo",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.45
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "acao": "apagar",
+       "quando": 0.3,
+       "rotulo": "HIPOCAMPO REMOVIDO",
+       "flash": true
+      },
+      "ate": 0.85
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 17
+  },
+  {
+   "texto": "As crises diminuem. Nesse ponto, a cirurgia funcionou. Mas, nos dias seguintes, a enfermeira percebe uma coisa estranha.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.35,
+       "seed": 206,
+       "chapeu": "touca"
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 18
+  },
+  {
+   "texto": "Você não reconhece ninguém da equipe. Não sabe onde fica o banheiro, mesmo depois de ir dez vezes. Esquece o que comeu no almoço, e se almoçou. Cada dia é o primeiro dia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 900,
+        "pose": "parado",
+        "rosto": "preocupado",
+        "seed": 201
+       },
+       {
+        "traje": "medico",
+        "x": 1200,
+        "pose": "falando",
+        "rosto": "neutro",
+        "seed": 206
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.3,
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#2A1D16",
+       "pele": "#C98E63",
+       "idade": 0.35,
+       "seed": 206,
+       "chapeu": "touca"
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 19
+  },
+  {
+   "texto": "Scoville percebe o que fez. E faz algo raro para um cirurgião famoso: conta ao mundo. Ele publica o caso, avisa os colegas para nunca mais repetirem a operação, e abre as portas para que cientistas estudem você.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.5,
+       "seed": 202
+      },
+      "expressao": "surpresa",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push"
+     }
+    ]
+   },
+   "id": 20
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 3,
+    "titulo": "A mulher que te conheceu mil vezes"
+   },
+   "capitulo": "A mulher que te conheceu mil vezes",
+   "id": 21
+  },
+  {
+   "texto": "Em mil novecentos e cinquenta e cinco, uma psicóloga canadense chamada Brenda Milner pega um trem de Montreal até Hartford para te conhecer. Ela vai te estudar por décadas. Você nunca vai lembrar do rosto dela.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "dourado",
+      "camera": "grua",
+      "pessoa": "andando",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 203
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "BRENDA MILNER",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "NEUROPSICÓLOGA · MONTREAL",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 22
+  },
+  {
+   "texto": "Primeiro, ela descobre o que você ainda tem. Você lembra da infância. Sabe quem é, quem são os seus pais, as músicas antigas. A sua inteligência está acima da média. Você conversa, faz piadas, resolve palavras cruzadas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "pull",
+      "figuras": [
+       {
+        "traje": "estudante",
+        "x": 900,
+        "pose": "dancando",
+        "rosto": "riso",
+        "seed": 201,
+        "escala": 0.6
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1150,
+        "pose": "rindo",
+        "rosto": "riso",
+        "seed": 205
+       }
+      ],
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "A INFÂNCIA ESTÁ LÁ",
+      "sub": "o que você ainda tem"
+     }
+    ]
+   },
+   "id": 23
+  },
+  {
+   "texto": "O que você perdeu é só uma coisa, e é tudo: a capacidade de guardar algo novo por mais de alguns segundos. Se a Brenda sai da sala e volta, você a cumprimenta de novo. Se ela te dá um número para decorar, basta uma distração e ele some.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 203
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "preto",
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.3,
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "ALGUNS SEGUNDOS",
+      "sub": "o tamanho da sua memória nova"
+     }
+    ]
+   },
+   "id": 24
+  },
+  {
+   "texto": "Num dos testes, ela pede para você guardar o número quinhentos e oitenta e quatro. Você inventa um truque: cinco mais oito mais quatro é dezessete, dezessete menos nove, oito... Repete o truque sem parar e segura o número por quinze minutos. Aí ela puxa outro assunto. Um minuto depois, você não sabe nem que havia um número.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "584",
+      "sub": "guarde este número",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "determinado",
+      "camera": "push",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "ate": 0.65
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "surpresa",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 25
+  },
+  {
+   "texto": "Então ela faz o teste que muda a ciência. Pede para você desenhar uma estrela olhando só pelo espelho, com a mão invertida. É difícil para qualquer um. No primeiro dia, você erra tudo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 800,
+        "pose": "sentado",
+        "rosto": "preocupado",
+        "seed": 201
+       },
+       {
+        "traje": "anos30mulher",
+        "x": 1150,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 203
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "serio",
+      "camera": "mao",
+      "enquadra": "extremo",
+      "luz": "esquerda",
+      "para": "raiva",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 26
+  },
+  {
+   "texto": "No segundo dia, você não lembra de ter feito o teste. Diz que nunca viu aquilo. E desenha melhor. No terceiro dia, melhor ainda. Ao final, você traça a estrela quase perfeita, e diz, surpreso: nossa, isso foi mais fácil do que eu pensava.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.3
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“FOI MAIS FÁCIL DO QUE EU PENSAVA”",
+      "sub": "H.M., sem lembrar dos treinos"
+     }
+    ]
+   },
+   "id": 27
+  },
+  {
+   "texto": "Brenda entende na hora. A sua mão aprendeu. A sua memória de fatos, não. Então existem pelo menos dois tipos de memória, guardados em lugares diferentes do cérebro. Até aquele dia, ninguém tinha provado isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#4A3324",
+       "pele": "#F2D2B6",
+       "idade": 0.35,
+       "seed": 203
+      },
+      "expressao": "surpresa",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "determinado",
+      "quando": 0.4,
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "DOIS TIPOS DE MEMÓRIA"
+      }
+     }
+    ]
+   },
+   "id": 28
+  },
+  {
+   "texto": "Deixa eu explicar. O hipocampo, a região que Scoville retirou, é como a mesa de entrada de um escritório. Tudo o que chega passa por ela antes de ser arquivado. Sem a mesa, os arquivos antigos continuam lá. Mas nada novo entra.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "sobmedida",
+    "nome": "cabeca/regiao",
+    "props": {
+     "regiao": "hipocampo",
+     "quando": 0.2,
+     "rotulo": "A MESA DE ENTRADA",
+     "cor": "amarelo"
+    }
+   },
+   "id": 29
+  },
+  {
+   "texto": "Já andar de bicicleta, tocar um instrumento, desenhar pelo espelho: isso é guardado em outro lugar, mais fundo, que a cirurgia não tocou. Por isso você aprendia com as mãos sem saber que estava aprendendo.",
+   "quem": "cifrinho",
+   "animacao": {
+    "tipo": "cena3d",
+    "nome": "neuronios",
+    "texto": "MEMÓRIA DO CORPO"
+   },
+   "id": 30
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 4,
+    "titulo": "Trinta segundos de cada vez"
+   },
+   "capitulo": "Trinta segundos de cada vez",
+   "id": 31
+  },
+  {
+   "texto": "Como é viver assim? Você mesmo descreveu, num dia bom: é como acordar de um sonho. Todo dia é sozinho em si mesmo. Qualquer alegria que eu tive, qualquer tristeza que eu tive.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.6
+     },
+     {
+      "tiro": "texto",
+      "texto": "“TODO DIA É SOZINHO EM SI MESMO”",
+      "sub": "Henry Molaison"
+     }
+    ]
+   },
+   "id": 32
+  },
+  {
+   "texto": "Você mora com os seus pais. Faz palavras cruzadas o dia inteiro, as mesmas, porque nunca lembra de tê-las feito. Assiste ao mesmo programa de TV como se fosse inédito. Ri das mesmas piadas.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "vila-puritana",
+      "hora": "dourado",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 960,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 201
+       }
+      ],
+      "ate": 0.5
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 33
+  },
+  {
+   "texto": "Quando o seu pai morre, em mil novecentos e sessenta e seis, você fica sabendo de novo, e de novo, e de novo. Cada vez é a primeira vez. Até que, de algum jeito que ninguém entende bem, uma sensação de que ele não está mais aqui se instala, mesmo sem a lembrança.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "coque",
+       "mulher": true,
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.7,
+       "seed": 205
+      },
+      "expressao": "triste",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "ate": 0.3
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.3,
+      "ate": 0.55
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.3,
+      "ate": 0.8
+     },
+     {
+      "tiro": "preto"
+     }
+    ]
+   },
+   "id": 34
+  },
+  {
+   "texto": "Você carrega um bilhete no bolso com a notícia, para não ter que perguntar. Mais tarde, quando a sua mãe vai para um asilo, você passa a guardar outro bilhete.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 35
+  },
+  {
+   "texto": "Nos anos setenta, uma nova pesquisadora assume os estudos: Suzanne Corkin, do MIT. Ela vai te acompanhar por quase cinquenta anos. Você sempre diz que acha que a conhece de algum lugar. Talvez da escola.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 204
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "marcas": [
+       {
+        "tipo": "nome",
+        "txt": "SUZANNE CORKIN",
+        "x": 8,
+        "y": 36
+       },
+       {
+        "tipo": "livre",
+        "txt": "MIT",
+        "x": 8,
+        "y": 46
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "“ACHO QUE A CONHEÇO DA ESCOLA”",
+      "sub": "H.M., para quem o estudou por 46 anos"
+     }
+    ]
+   },
+   "id": 36
+  },
+  {
+   "texto": "Você tem humor. Quando um pesquisador pergunta o que você vai fazer amanhã, você responde: o que for útil. Quando perguntam se você é feliz, diz que sim, porque não lembra de nenhum motivo para não ser. Ninguém sabe se isso é consolo ou a coisa mais triste do mundo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.45
+     },
+     {
+      "tiro": "texto",
+      "texto": "“O QUE FOR ÚTIL”",
+      "sub": "o seu plano para amanhã",
+      "ate": 0.7
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 204
+      },
+      "expressao": "sorriso",
+      "camera": "mao",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "triste",
+      "quando": 0.5
+     }
+    ]
+   },
+   "id": 37
+  },
+  {
+   "texto": "Você é generoso com os cientistas. Nunca reclama dos testes. Quando perguntam por quê, você diz: o que eles aprendem comigo pode ajudar outras pessoas. E esquece que disse isso.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "dia",
+      "camera": "pan-dir",
+      "figuras": [
+       {
+        "traje": "comum",
+        "x": 800,
+        "pose": "sentado",
+        "rosto": "feliz",
+        "seed": 201
+       },
+       {
+        "traje": "jaleco",
+        "x": 1150,
+        "pose": "falando",
+        "rosto": "feliz",
+        "seed": 204
+       }
+      ],
+      "ate": 0.4
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 38
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 5,
+    "titulo": "O paciente mais estudado do mundo"
+   },
+   "capitulo": "O paciente mais estudado do mundo",
+   "id": 39
+  },
+  {
+   "texto": "Durante cinquenta e cinco anos, mais de cem cientistas te estudam. Nos artigos, você é só duas letras: H. M. O seu nome verdadeiro só é revelado depois da sua morte.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "texto",
+      "texto": "H. M.",
+      "sub": "o paciente mais estudado da história",
+      "ate": 0.5
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "dia",
+      "camera": "grua",
+      "multidao": {
+       "n": 10,
+       "traje": "jaleco",
+       "pose": "parado",
+       "rosto": "neutro"
+      }
+     }
+    ]
+   },
+   "id": 40
+  },
+  {
+   "texto": "Com você, a ciência aprende que a memória de curto prazo e a de longo prazo são coisas separadas. Que lembrar de um fato e aprender um movimento usam partes diferentes do cérebro. Que o hipocampo é a porta de entrada das lembranças.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "ate": 0.5
+     },
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.2,
+       "cor": "ciano",
+       "rotulo": "A PORTA DE ENTRADA"
+      }
+     }
+    ]
+   },
+   "id": 41
+  },
+  {
+   "texto": "E aprende que você também tinha perdido parte do passado: uns onze anos antes da cirurgia ficaram apagados ou embaçados. A memória recente ainda estava sendo gravada quando o gravador foi retirado.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "triste",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "texto",
+      "texto": "11 ANOS APAGADOS",
+      "sub": "antes da cirurgia"
+     }
+    ]
+   },
+   "id": 42
+  },
+  {
+   "texto": "Em dois de dezembro de dois mil e oito, você morre de insuficiência respiratória, num asilo em Connecticut. Tem oitenta e dois anos. Para você, continuava tendo uns vinte e sete.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "hospital",
+      "hora": "noite",
+      "camera": "push",
+      "ate": 0.45
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "cansado",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "fechado",
+      "quando": 0.6,
+      "ate": 0.8
+     },
+     {
+      "tiro": "preto",
+      "texto": "2 DE DEZEMBRO DE 2008"
+     }
+    ]
+   },
+   "id": 43
+  },
+  {
+   "texto": "Naquela mesma noite, o seu cérebro é retirado e levado de avião para a Califórnia. Um ano depois, ele é fatiado em dois mil quatrocentos e um cortes finos, numa transmissão ao vivo pela internet que quatrocentas mil pessoas assistem.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "sangue",
+    "planos": [
+     {
+      "tiro": "lugar",
+      "lugar": "laboratorio",
+      "hora": "noite",
+      "camera": "push",
+      "figuras": [
+       {
+        "traje": "jaleco",
+        "x": 900,
+        "pose": "apontando",
+        "rosto": "neutro",
+        "seed": 210
+       },
+       {
+        "traje": "jaleco",
+        "x": 1200,
+        "pose": "ouvindo",
+        "rosto": "neutro",
+        "seed": 211
+       }
+      ],
+      "ate": 0.45
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "cerebro",
+      "ate": 0.75
+     },
+     {
+      "tiro": "texto",
+      "texto": "2.401 FATIAS",
+      "sub": "ao vivo, para 400 mil pessoas"
+     }
+    ]
+   },
+   "id": 44
+  },
+  {
+   "texto": "Depois, vem a briga. O cientista que fatiou o seu cérebro e a pesquisadora que te acompanhou por décadas disputam quem manda nele. Um jornalista, neto do próprio Scoville, escreve um livro acusando o laboratório de ter escondido dados. Até morto, você continua no meio de uma disputa que não entende.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 204
+      },
+      "expressao": "serio",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita",
+      "para": "raiva",
+      "quando": 0.5,
+      "ate": 0.45
+     },
+     {
+      "tiro": "detalhe",
+      "objeto": "carta",
+      "camera": "push",
+      "ate": 0.75
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "universidade",
+      "hora": "noite",
+      "camera": "pull"
+     }
+    ]
+   },
+   "id": 45
+  },
+  {
+   "texto": "Você, que nunca conseguiu guardar nada, foi guardado para sempre, fatia por fatia.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "noite",
+    "planos": [
+     {
+      "tiro": "detalhe",
+      "objeto": "cranio",
+      "camera": "push",
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "pull",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 46
+  },
+  {
+   "texto": "",
+   "animacao": {
+    "tipo": "capitulo",
+    "numero": 6,
+    "titulo": "E a sua cabeça?"
+   },
+   "capitulo": "E a sua cabeça?",
+   "id": 47
+  },
+  {
+   "texto": "Agora pensa na sua. Tudo o que você viveu hoje, a conversa, o caminho, o gosto do café, está passando neste momento pelo seu hipocampo. À noite, enquanto você dorme, ele repassa o dia e decide o que vira arquivo.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "sobmedida",
+      "nome": "cabeca/regiao",
+      "props": {
+       "regiao": "hipocampo",
+       "quando": 0.1,
+       "cor": "amarelo",
+       "rotulo": "AGORA, NA SUA CABEÇA"
+      },
+      "ate": 0.6
+     },
+     {
+      "tiro": "lugar",
+      "lugar": "cidade",
+      "hora": "noite",
+      "camera": "pull",
+      "luz": true
+     }
+    ]
+   },
+   "id": 48
+  },
+  {
+   "texto": "Por isso dormir mal apaga parte do que você aprendeu. Por isso o álcool em excesso dá branco. E por isso a mesma região é uma das primeiras a sofrer no Alzheimer: as lembranças antigas ficam, as novas não entram. Exatamente como aconteceu com Henry.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "frio",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "ate": 0.4
+     },
+     {
+      "tiro": "cena3d",
+      "nome": "neuronios",
+      "texto": "SONO · ÁLCOOL · ALZHEIMER"
+     }
+    ]
+   },
+   "id": 49
+  },
+  {
+   "texto": "E tem uma coisa curiosa. Mesmo sem lembrar dos fatos, Henry ficava mais à vontade com as pessoas que via sempre, e gostava mais de quem era gentil com ele. O corpo lembrava do que a mente esquecia. Com você acontece o mesmo: você não lembra de cada conversa com um amigo, mas sabe que gosta dele.",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "neutro",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "para": "sorriso",
+      "quando": 0.5,
+      "ate": 0.5
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "longo",
+       "mulher": true,
+       "cabeloCor": "#7A5233",
+       "pele": "#F2D2B6",
+       "idade": 0.45,
+       "seed": 204
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "direita"
+     }
+    ]
+   },
+   "id": 50
+  },
+  {
+   "texto": "Faz o teste: tenta lembrar o que você almoçou anteontem. Difícil? Agora imagina não lembrar do que almoçou hoje. Nem se almoçou.",
+   "animacao": {
+    "tipo": "pergunta",
+    "numero": 1,
+    "total": 1,
+    "rotulo": "TESTE",
+    "texto": "O que você almoçou anteontem?",
+    "a": "Lembro",
+    "b": "Não faço ideia"
+   },
+   "id": 51
+  },
+  {
+   "texto": "Pensa.",
+   "animacao": {
+    "tipo": "contagem"
+   },
+   "id": 52
+  },
+  {
+   "texto": "Henry Molaison viveu cinquenta e cinco anos no presente, sem ontem e sem amanhã. E ajudou a explicar como você guarda cada dia da sua vida. Me conta nos comentários: qual é a sua lembrança mais antiga?",
+   "animacao": {
+    "tipo": "cinema",
+    "grade": "dourado",
+    "planos": [
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#2A1D16",
+       "pele": "#F2D2B6",
+       "idade": 0.25,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "push",
+      "enquadra": "close",
+      "luz": "esquerda",
+      "marcas": [
+       {
+        "tipo": "livre",
+        "txt": "QUAL É A SUA LEMBRANÇA MAIS ANTIGA?",
+        "x": 50,
+        "y": 30
+       }
+      ],
+      "ate": 0.6
+     },
+     {
+      "tiro": "close",
+      "rosto": {
+       "cabelo": "repartido",
+       "barba": "nenhuma",
+       "cabeloCor": "#8A8A92",
+       "pele": "#F2D2B6",
+       "idade": 0.85,
+       "seed": 201,
+       "oculos": true
+      },
+      "expressao": "sorriso",
+      "camera": "fixa",
+      "enquadra": "close",
+      "luz": "esquerda"
+     }
+    ]
+   },
+   "id": 53
+  },
+  {
+   "texto": "No próximo episódio: e se roubassem o seu cérebro depois de morto, e ele passasse quarenta anos num pote de vidro? Se inscreve pra não perder a série. Eu sou o Cifrinho. Descifre e domine.",
+   "animacao": {
+    "tipo": "encerramento"
+   },
+   "capitulo": "Próximo episódio",
+   "id": 54
+  }
+ ]
+}
