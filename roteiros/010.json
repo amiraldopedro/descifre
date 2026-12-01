@@ -1277,7 +1277,8 @@
     "titulo": "Passage of an iron rod through the head",
     "autor": "J. M. Harlow",
     "ano": 1848,
-    "trecho": "The patient was thrown upon his back by the explosion, and gave a few convulsive motions of the extremities, but spoke in a few minutes."
+    "trecho": "The patient was thrown upon his back by the explosion, and gave a few convulsive motions of the extremities, but spoke in a few minutes.",
+    "destaque": "spoke in a few minutes"
    },
    "id": 31
   },
@@ -1641,7 +1642,8 @@
     "titulo": "Phrenological chart",
     "autor": "Frenologia, século 19",
     "ano": 1848,
-    "trecho": "Veneration. Benevolence. Firmness. Each faculty of the mind has its organ in the brain."
+    "trecho": "Veneration. Benevolence. Firmness. Each faculty of the mind has its organ in the brain.",
+    "destaque": "its organ in the brain"
    },
    "id": 41
   },

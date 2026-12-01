@@ -96,6 +96,7 @@ export const Documento: React.FC<PropsDoc> = ({ titulo, autor, ano, revista, tre
   const zoom = 1 + 0.05 * interpolate(f, [ini - 10, fim + 20], [0, 1], cl);
 
   // divide o trecho em antes / destaque / depois
+  destaque = destaque || trecho.split(" ").slice(-3).join(" ");
   const i0 = trecho.indexOf(destaque);
   const antes = i0 >= 0 ? trecho.slice(0, i0) : trecho + " ";
   const depois = i0 >= 0 ? trecho.slice(i0 + destaque.length) : "";

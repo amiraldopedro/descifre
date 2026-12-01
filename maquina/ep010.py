@@ -85,7 +85,7 @@ cenas = [
  {"texto": "Dez semanas depois, você volta para a casa dos seus pais, em New Hampshire. Perdeu a visão do olho esquerdo, e ficou com uma cicatriz funda na testa. O resto funciona: você anda, fala, lembra das pessoas, faz contas.",
   "animacao": CINE(lugar("vila-puritana", "dia", 0.4, "grua", figuras=[f_gage(960, "andando")]), close(GAGE_DEPOIS, "neutro", "sorriso", 0.5, camera="push", luz="direita", marcas=[marca("livre", "10 SEMANAS DEPOIS", 62, 30)]), grade="dourado")},
  {"texto": "Harlow publica o seu caso numa revista médica de Boston. E muitos médicos simplesmente não acreditam. Um homem com um buraco desses no cérebro, vivo? Só pode ser exagero de médico do interior.",
-  "animacao": {"tipo": "documento", "titulo": "Passage of an iron rod through the head", "autor": "J. M. Harlow", "ano": 1848, "trecho": "The patient was thrown upon his back by the explosion, and gave a few convulsive motions of the extremities, but spoke in a few minutes."}},
+  "animacao": {"tipo": "documento", "titulo": "Passage of an iron rod through the head", "autor": "J. M. Harlow", "ano": 1848, "trecho": "The patient was thrown upon his back by the explosion, and gave a few convulsive motions of the extremities, but spoke in a few minutes.", "destaque": "spoke in a few minutes"}},
  {"texto": "Então, no ano seguinte, você vai até Boston. Um professor da Universidade Harvard, Henry Bigelow, te examina pessoalmente, mede a barra, apalpa o crânio. E escreve: o caso não tem paralelo na história da cirurgia.", "local": {"texto": "Boston, Massachusetts", "ano": 1849},
   "animacao": CINE(lugar("universidade", "dia", 0.35, "push", figuras=[fig("medico", 760, "apontando", "preocupado", seed=42), f_gage(1160)]), close(BIGELOW, "serio", "surpresa", 0.5, 0.7, "push", "close", "esquerda", marcas=[marca("nome", "PROF. HENRY BIGELOW", 8, 36)]), texto("“SEM PARALELO NA HISTÓRIA DA CIRURGIA”", "Henry Bigelow, Harvard, 1850"), grade="dourado")},
  {"texto": "Parece um milagre. Mas é aqui que a história fica estranha.", "lofi": "forte",
@@ -106,7 +106,7 @@ cenas = [
  {"texto": "Sem esse freio, a vontade sai direto pela boca. Você continua sabendo o que é certo. Só não consegue mais esperar.",
   "animacao": CINE(close(GAGE_DEPOIS, "raiva", "triste", 0.6, camera="mao", luz="esquerda"), grade="frio")},
  {"texto": "Na época, uma pseudociência estava na moda: a frenologia. Ela dizia que o caráter de uma pessoa podia ser lido pelos calombos do crânio. E os frenólogos adoraram o seu caso.",
-  "animacao": {"tipo": "documento", "titulo": "Phrenological chart", "autor": "Frenologia, século 19", "ano": 1848, "trecho": "Veneration. Benevolence. Firmness. Each faculty of the mind has its organ in the brain."}},
+  "animacao": {"tipo": "documento", "titulo": "Phrenological chart", "autor": "Frenologia, século 19", "ano": 1848, "trecho": "Veneration. Benevolence. Firmness. Each faculty of the mind has its organ in the brain.", "destaque": "its organ in the brain"}},
  {"texto": "Segundo eles, a barra tinha destruído o seu órgão da veneração e o da bondade. Por isso você teria ficado grosso. A explicação estava errada. Mas a pergunta era boa: será que cada parte do cérebro faz uma coisa diferente?",
   "animacao": CINE(detalhe("cranio", 0.5, "pan-esq"), c3("cerebro", ate=None), grade="frio")},
 
