@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s84",
+   "criado": "2026-12-01T08:03:12+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:17+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Quantos Dias Dá Para Ficar Sem Dormir? #shorts",
+   "descricao": "Randy Gardner (1964), 11 dias; sistema glinfático (Xie et al., Science, 2013).\n\nVídeo completo: https://youtu.be/6fG8VHMIsks\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "sem dormir",
+    "sono",
+    "recorde",
+    "cérebro",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Insônia: o que o sono faz",
+   "duracao_s": 18,
+   "run": "46600850399",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600850399",
+   "status": "agendado",
+   "youtube_id": "FpCzRhDqgbI",
+   "agendado_para": "2026-12-15T11:00:00Z"
+  },
+  {
    "id": "s87",
    "criado": "2026-12-01T08:03:02+00:00",
    "notas": [],
@@ -4086,5 +4118,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:09+00:00"
+ "atualizado": "2026-12-01T08:03:17+00:00"
 }
