@@ -128,6 +128,38 @@
    "agendado_para": "2026-12-20T16:00:00Z"
   },
   {
+   "id": "s89",
+   "criado": "2026-12-01T08:03:32+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:41+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Ri Sozinho Lembrando de Algo #shorts",
+   "descricao": "Riso como comportamento social (Provine, Laughter, 2000).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "rir sozinho",
+    "riso",
+    "psicologia",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Rir sozinho",
+   "duracao_s": 19,
+   "run": "46600890946",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600890946",
+   "status": "agendado",
+   "youtube_id": "S15uvp5vXnI",
+   "agendado_para": "2026-12-16T22:30:00Z"
+  },
+  {
    "id": "s85",
    "criado": "2026-12-01T08:03:32+00:00",
    "notas": [],
@@ -4405,5 +4437,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:49+00:00"
+ "atualizado": "2026-12-01T08:03:53+00:00"
 }
