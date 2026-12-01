@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s77",
+   "criado": "2026-12-01T08:02:34+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:02:41+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Não Consegue Parar de Rolar o Feed #shorts",
+   "descricao": "Reforço intermitente e dopamina (Skinner, 1957; Schultz, 1997).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "rolar o feed",
+    "dopamina",
+    "celular",
+    "psicologia",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Rolar o feed",
+   "duracao_s": 22,
+   "run": "46600792074",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600792074",
+   "status": "agendado",
+   "youtube_id": "0Dh1I2ygwIU",
+   "agendado_para": "2026-12-12T22:30:00Z"
+  },
+  {
    "id": "s83",
    "criado": "2026-12-01T08:02:19+00:00",
    "notas": [],
@@ -3926,5 +3958,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:02:28+00:00"
+ "atualizado": "2026-12-01T08:02:41+00:00"
 }
