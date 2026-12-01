@@ -1,6 +1,38 @@
 {
  "itens": [
   {
+   "id": "s86",
+   "criado": "2026-12-01T08:03:12+00:00",
+   "notas": [],
+   "historico": [
+    {
+     "quando": "2026-12-01T08:03:17+00:00",
+     "status": "agendado"
+    }
+   ],
+   "tipo": "short",
+   "titulo": "Por Que Você Esquece o Nome na Hora #shorts",
+   "descricao": "Atenção dividida na codificação (Craik et al., 1996).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
+   "tags": [
+    "esquecer nome",
+    "memória",
+    "atenção",
+    "curiosidades",
+    "psicologia",
+    "curiosidades",
+    "shorts",
+    "descifre"
+   ],
+   "thumb_texto": {},
+   "tema": "Esquece o nome",
+   "duracao_s": 17,
+   "run": "46600866057",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46600866057",
+   "status": "agendado",
+   "youtube_id": "81qIfBw4XUQ",
+   "agendado_para": "2026-12-15T22:30:00Z"
+  },
+  {
    "id": "s84",
    "criado": "2026-12-01T08:03:12+00:00",
    "notas": [],
@@ -4118,5 +4150,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-01T08:03:17+00:00"
+ "atualizado": "2026-12-01T08:03:23+00:00"
 }
