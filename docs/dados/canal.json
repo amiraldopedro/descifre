@@ -1,31 +1,13 @@
 {
- "atualizado": "2026-11-30T22:30:09+00:00",
+ "atualizado": "2026-12-02T06:53:33+00:00",
  "canal": {
   "nome": "Descifre & Domine",
-  "inscritos": 104,
-  "views": 26761,
-  "videos": 78,
+  "inscritos": 106,
+  "views": 28470,
+  "videos": 81,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
-  {
-   "day": "2026-09-01",
-   "views": 26,
-   "estimatedMinutesWatched": 98,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "day": "2026-09-02",
-   "views": 92,
-   "estimatedMinutesWatched": 101,
-   "subscribersGained": 1,
-   "subscribersLost": 0,
-   "likes": 0,
-   "comments": 0
-  },
   {
    "day": "2026-09-03",
    "views": 58,
@@ -793,8 +775,8 @@
   },
   {
    "day": "2026-11-27",
-   "views": 3447,
-   "estimatedMinutesWatched": 827,
+   "views": 3446,
+   "estimatedMinutesWatched": 837,
    "subscribersGained": 14,
    "subscribersLost": 3,
    "likes": 98,
@@ -808,25 +790,1167 @@
    "subscribersLost": 0,
    "likes": 5,
    "comments": 1
+  },
+  {
+   "day": "2026-11-29",
+   "views": 241,
+   "estimatedMinutesWatched": 238,
+   "subscribersGained": 0,
+   "subscribersLost": 1,
+   "likes": 6,
+   "comments": 1
   }
  ],
  "videos": [
+  {
+   "youtube_id": "lzW_Rn4MnzM",
+   "titulo": "Ninguém Reparou na Sua Mancha (Efeito Holofote) #shorts",
+   "publicado": "2026-12-01T17:45:27Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 679,
+   "curtidas": 10,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "J_Y8nVs6LQ8",
+   "titulo": "93% Se Acham Acima da Média. Você Também? #shorts",
+   "publicado": "2026-12-01T14:30:14Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 872,
+   "curtidas": 7,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "oKjpv5QWaOA",
+   "titulo": "Por Que Alguém Acha Que a Mãe É Uma Impostora #shorts",
+   "publicado": "2026-12-01T08:08:07Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-25T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT16S"
+  },
+  {
+   "youtube_id": "IlULP_u_hd4",
+   "titulo": "Por Que Você Balança o Pé Sem Perceber #shorts",
+   "publicado": "2026-12-01T08:07:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-28T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT15S"
+  },
+  {
+   "youtube_id": "D-mVhcWoMLg",
+   "titulo": "Por Que Gente Inteligente Cai em Golpe #shorts",
+   "publicado": "2026-12-01T08:05:50Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-31T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "TekOgeH_dgk",
+   "titulo": "Como Saber Se um Sorriso É Falso #shorts",
+   "publicado": "2026-12-01T08:05:40Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-30T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "Lt5JCiBl8R8",
+   "titulo": "Teste: Você Sente a Dor Dos Outros? #shorts",
+   "publicado": "2026-12-01T08:05:39Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-31T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "WMg2zv5R1Dk",
+   "titulo": "Por Que Choro de Bebê Incomoda Tanto #shorts",
+   "publicado": "2026-12-01T08:05:35Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-29T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT23S"
+  },
+  {
+   "youtube_id": "cwraN80aiy8",
+   "titulo": "O Que o Ano Novo Faz Com o Seu Cérebro #shorts",
+   "publicado": "2026-12-01T08:05:35Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-31T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "u8X6UHf2rWE",
+   "titulo": "Procrastinar Não É Preguiça #shorts",
+   "publicado": "2026-12-01T08:05:34Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-27T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "j1SHPGZGHV8",
+   "titulo": "Ouviu Alguém Te Chamar na Hora de Dormir? #shorts",
+   "publicado": "2026-12-01T08:05:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-27T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "Gzo0MVKG6JY",
+   "titulo": "A Cidade Que Dançou Até Morrer (1518) #shorts",
+   "publicado": "2026-12-01T08:05:29Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-26T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
+  {
+   "youtube_id": "13vUMkdsCdY",
+   "titulo": "Sair no Frio Dá Gripe? #shorts",
+   "publicado": "2026-12-01T08:05:23Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-30T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "H7epOUuNfeQ",
+   "titulo": "Duas Pessoas Dentro de Uma Cabeça #shorts",
+   "publicado": "2026-12-01T08:05:23Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-29T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT16S"
+  },
+  {
+   "youtube_id": "zrH6jTSJCxQ",
+   "titulo": "Ele Sente a Dor Dos Pacientes no Próprio Corpo #shorts",
+   "publicado": "2026-12-01T08:05:20Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-30T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT29S"
+  },
+  {
+   "youtube_id": "Tg-tcVxSkVU",
+   "titulo": "A Mão Dele Tem Vontade Própria #shorts",
+   "publicado": "2026-12-01T08:05:16Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-28T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT27S"
+  },
+  {
+   "youtube_id": "84yR0gilRmA",
+   "titulo": "Ela Acha Que Trocaram o Marido Por Um Sósia #shorts",
+   "publicado": "2026-12-01T08:05:11Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-24T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT33S"
+  },
+  {
+   "youtube_id": "yby42QPHfdw",
+   "titulo": "A Epidemia de Risada de 1962 #shorts",
+   "publicado": "2026-12-01T08:05:11Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-27T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT22S"
+  },
+  {
+   "youtube_id": "-yVzTmNB9mA",
+   "titulo": "O Celular Vibrou no Bolso. Não Vibrou. #shorts",
+   "publicado": "2026-12-01T08:05:10Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-23T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "5DA2YPdv8TE",
+   "titulo": "Você Lembra Onde Estava? Lembra Errado. #shorts",
+   "publicado": "2026-12-01T08:05:10Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-29T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "qwOtPkzm6uc",
+   "titulo": "Você Mente Pra Si Mesmo Todo Dia #shorts",
+   "publicado": "2026-12-01T08:05:02Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-26T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "IY9KqB9sbZE",
+   "titulo": "Por Que Domingo à Noite Dá Angústia #shorts",
+   "publicado": "2026-12-01T08:04:59Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-20T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "xPPuXDv0c7M",
+   "titulo": "Por Que Você Ouve Seu Nome no Meio do Barulho #shorts",
+   "publicado": "2026-12-01T08:04:55Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-25T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "x3QKVww7cKI",
+   "titulo": "Por Que os Dedos Enrugam na Água #shorts",
+   "publicado": "2026-12-01T08:04:50Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-25T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT14S"
+  },
+  {
+   "youtube_id": "ugex5INFpQo",
+   "titulo": "Por Que o Natal da Infância Parece Melhor #shorts",
+   "publicado": "2026-12-01T08:04:46Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-24T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "vWALTacASiA",
+   "titulo": "Por Que Música Triste Faz Bem Quando Você Está Mal #shorts",
+   "publicado": "2026-12-01T08:04:43Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-24T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "aqrlLBibEkk",
+   "titulo": "Ele Não Reconhece o Próprio Rosto no Espelho #shorts",
+   "publicado": "2026-12-01T08:04:39Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-22T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT32S"
+  },
+  {
+   "youtube_id": "XQF1vitDBpE",
+   "titulo": "Você Está Vendo o Seu Nariz Agora #shorts",
+   "publicado": "2026-12-01T08:04:37Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-22T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "ffVic5tw_a8",
+   "titulo": "Ninguém Reparou na Sua Camisa (Efeito Holofote) #shorts",
+   "publicado": "2026-12-01T08:04:30Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-23T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "VjK_sRPBh1c",
+   "titulo": "Por Que Você Sente Vergonha Alheia #shorts",
+   "publicado": "2026-12-01T08:04:28Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-22T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "9vBu6i6KBWE",
+   "titulo": "Por Que Você Ensaia Conversa no Chuveiro #shorts",
+   "publicado": "2026-12-01T08:04:23Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-21T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "Zq7NZgG3nOQ",
+   "titulo": "A Dor Não Está no Seu Dedo #shorts",
+   "publicado": "2026-12-01T08:04:17Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-21T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "YrlpOjDja-w",
+   "titulo": "Por Que a Mão 'Morre' Quando Você Dorme em Cima #shorts",
+   "publicado": "2026-12-01T08:04:14Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-17T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "krFvLoO1Q_A",
+   "titulo": "Acordou de Madrugada? Não Olhe as Horas #shorts",
+   "publicado": "2026-12-01T08:04:12Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-18T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "3xVYLCGPZyg",
+   "titulo": "Teste: Você Tem Cegueira Para Rostos? #shorts",
+   "publicado": "2026-12-01T08:04:06Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-23T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "fgl_n608eDE",
+   "titulo": "Você Puxa a Mão Antes de Sentir Dor #shorts",
+   "publicado": "2026-12-01T08:03:59Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-19T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT17S"
+  },
+  {
+   "youtube_id": "PXUYevOmSmQ",
+   "titulo": "O Homem Com Memória de 7 Segundos #shorts",
+   "publicado": "2026-12-01T08:03:54Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-18T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT37S"
+  },
+  {
+   "youtube_id": "bgxj2vg2-bs",
+   "titulo": "Você Passa Meia Hora Por Dia no Escuro #shorts",
+   "publicado": "2026-12-01T08:03:48Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-21T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT15S"
+  },
+  {
+   "youtube_id": "V9boM94cW5E",
+   "titulo": "O Experimento da Multidão Olhando Pra Cima #shorts",
+   "publicado": "2026-12-01T08:03:42Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-20T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "liE24NsA8DU",
+   "titulo": "Por Que um Cheiro Te Leva de Volta no Tempo #shorts",
+   "publicado": "2026-12-01T08:03:39Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-19T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "xbjQodOcmdE",
+   "titulo": "Por Que Você Esquece o Que Ia Pegar #shorts",
+   "publicado": "2026-12-01T08:03:39Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-17T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "7X2zjav-zls",
+   "titulo": "Ela Nasceu Sem Sentir Dor (Não É Superpoder) #shorts",
+   "publicado": "2026-12-01T08:03:37Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-20T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT30S"
+  },
+  {
+   "youtube_id": "S15uvp5vXnI",
+   "titulo": "Por Que Você Ri Sozinho Lembrando de Algo #shorts",
+   "publicado": "2026-12-01T08:03:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-16T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "ilUF-Ss94hA",
+   "titulo": "Por Que Você Se Arrepia Lembrando de Algo #shorts",
+   "publicado": "2026-12-01T08:03:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-15T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "pnOuPxsINSM",
+   "titulo": "Uma Lembrança Sua Nunca Aconteceu #shorts",
+   "publicado": "2026-12-01T08:03:30Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-18T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "9fne5ohVxOY",
+   "titulo": "Ela Vive Com Metade do Cérebro #shorts",
+   "publicado": "2026-12-01T08:03:29Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-16T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT29S"
+  },
+  {
+   "youtube_id": "sjF6IiXf65s",
+   "titulo": "Você Não É 'Lado Direito do Cérebro' #shorts",
+   "publicado": "2026-12-01T08:03:26Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-17T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "uuTciinw1E8",
+   "titulo": "A Família Que Para de Dormir e Morre #shorts",
+   "publicado": "2026-12-01T08:03:25Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-14T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT31S"
+  },
+  {
+   "youtube_id": "81qIfBw4XUQ",
+   "titulo": "Por Que Você Esquece o Nome na Hora #shorts",
+   "publicado": "2026-12-01T08:03:13Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-15T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT17S"
+  },
+  {
+   "youtube_id": "FpCzRhDqgbI",
+   "titulo": "Quantos Dias Dá Para Ficar Sem Dormir? #shorts",
+   "publicado": "2026-12-01T08:03:12Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-15T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "lzW_Rn4MnzM",
+   "titulo": "Ninguém Reparou na Sua Mancha (Efeito Holofote) #shorts",
+   "publicado": "2026-12-01T17:45:27Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 679,
+   "curtidas": 10,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "J_Y8nVs6LQ8",
+   "titulo": "93% Se Acham Acima da Média. Você Também? #shorts",
+   "publicado": "2026-12-01T14:30:14Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 872,
+   "curtidas": 7,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "G0EoWpgOgi0",
+   "titulo": "Por Que o Tempo Passa Mais Rápido Com a Idade #shorts",
+   "publicado": "2026-12-01T08:02:52Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-12T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "FUNgZrZ8j7Y",
+   "titulo": "O Menino Que Cresceu no Escuro #shorts",
+   "publicado": "2026-12-01T08:02:41Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-12T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT34S"
+  },
+  {
+   "youtube_id": "0Dh1I2ygwIU",
+   "titulo": "Por Que Você Não Consegue Parar de Rolar o Feed #shorts",
+   "publicado": "2026-12-01T08:02:34Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-12T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT22S"
+  },
+  {
+   "youtube_id": "wf37zDQ_BIE",
+   "titulo": "Pensa num Número de 1 a 10 (Vou Adivinhar) #shorts",
+   "publicado": "2026-12-01T08:02:20Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-14T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "Ri4JH6s3WaQ",
+   "titulo": "Por Que Você Chora em Filme e Não na Vida Real #shorts",
+   "publicado": "2026-12-01T08:01:19Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-13T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "_qEj0H1yoDk",
+   "titulo": "A Idade Depois da Qual o Cérebro Não Aprende Igual #shorts",
+   "publicado": "2026-12-01T08:01:18Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-13T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT29S"
+  },
+  {
+   "youtube_id": "9eRKY323r6I",
+   "titulo": "Por Que Você Não Faz Cócegas em Si Mesmo #shorts",
+   "publicado": "2026-12-01T08:00:05Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-10T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "LQCb2KPnl10",
+   "titulo": "Diga a Cor, Não a Palavra (Você Vai Travar) #shorts",
+   "publicado": "2026-12-01T07:59:52Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-11T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "zgV92b6kO_Q",
+   "titulo": "Roubaram o Cérebro de Einstein #shorts",
+   "publicado": "2026-12-01T07:58:46Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-10T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
+  {
+   "youtube_id": "-ZUafT3z7J0",
+   "titulo": "Por Que Você Esquece o Sonho em 5 Minutos #shorts",
+   "publicado": "2026-12-01T07:57:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-07T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT28S"
+  },
+  {
+   "youtube_id": "Mc_T4bWtMcU",
+   "titulo": "A Música Que Não Sai da Cabeça #shorts",
+   "publicado": "2026-12-01T07:57:29Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-11T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT23S"
+  },
+  {
+   "youtube_id": "scO9WvWPDfE",
+   "titulo": "Por Que Sua Voz Gravada Parece Estranha #shorts",
+   "publicado": "2026-12-01T07:56:00Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-10T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT17S"
+  },
+  {
+   "youtube_id": "xWEw_W4kamc",
+   "titulo": "E Se Você Sentisse a Dor dos Outros no Seu Corpo? (Sinestesia de Toque Espelhado)",
+   "publicado": "2026-12-01T07:55:33Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-30T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M24S"
+  },
+  {
+   "youtube_id": "Xks3-lEXIgE",
+   "titulo": "Você Vai Bocejar em 10 Segundos #shorts",
+   "publicado": "2026-12-01T07:55:28Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-09T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "GgK8K01ZJec",
+   "titulo": "Por Que Você Dorme Mal em Lugar Novo #shorts",
+   "publicado": "2026-12-01T07:52:51Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-08T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT22S"
+  },
+  {
+   "youtube_id": "i4qBrmGl3D4",
+   "titulo": "Por Que Você Treme Quando Tá Quase Dormindo #shorts",
+   "publicado": "2026-12-01T07:52:00Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-06T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT27S"
+  },
+  {
+   "youtube_id": "NYAysoOHunk",
+   "titulo": "Ele Nunca Lembrava de Treinar, Mas Melhorava #shorts",
+   "publicado": "2026-12-01T07:51:58Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-09T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT30S"
+  },
+  {
+   "youtube_id": "amVXs5ox31U",
+   "titulo": "Seu Estômago Ronca de Fome? Mentira #shorts",
+   "publicado": "2026-12-01T07:51:52Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-09T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT14S"
+  },
+  {
+   "youtube_id": "KKvnJhu3P8o",
+   "titulo": "Dormir Com a TV Ligada Faz Isso Com Você #shorts",
+   "publicado": "2026-12-01T07:50:27Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-07T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "frBYJMJn4io",
+   "titulo": "O Homem Que Não Guardou Uma Lembrança em 55 Anos #shorts",
+   "publicado": "2026-12-01T07:49:59Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-08T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT32S"
+  },
+  {
+   "youtube_id": "hOiyOP7KEyo",
+   "titulo": "Cochilo de 20 Minutos ou de 1 Hora? #shorts",
+   "publicado": "2026-12-01T07:49:41Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-08T22:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "d-70LHDAz-A",
+   "titulo": "Eles Voltavam Calmos. E Vazios. #shorts",
+   "publicado": "2026-12-01T07:49:29Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-07T11:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT28S"
+  },
+  {
+   "youtube_id": "HJX8xDZsS1k",
+   "titulo": "E Se a Sua Mão Tivesse Vontade Própria? (Síndrome da Mão Alheia)",
+   "publicado": "2026-12-01T07:49:19Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-28T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT9M34S"
+  },
+  {
+   "youtube_id": "e29XTwpjwpU",
+   "titulo": "E Se Você Dançasse Sem Conseguir Parar? (A Praga da Dança de 1518)",
+   "publicado": "2026-12-01T07:41:55Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-26T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M20S"
+  },
+  {
+   "youtube_id": "7nCiogLNQWw",
+   "titulo": "E Se Você Achasse Que Sua Família Foi Trocada por Impostores? (Síndrome de Capgras)",
+   "publicado": "2026-12-01T07:39:37Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-24T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M8S"
+  },
+  {
+   "youtube_id": "FqWHjQ94YTw",
+   "titulo": "E Se Você Não Sentisse Dor Nenhuma? (Insensibilidade Congênita à Dor)",
+   "publicado": "2026-12-01T07:37:39Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-20T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT9M18S"
+  },
+  {
+   "youtube_id": "hGkjT2cL4IQ",
+   "titulo": "E Se Você Não Reconhecesse Nenhum Rosto, Nem o da Sua Mãe? (Prosopagnosia)",
+   "publicado": "2026-12-01T07:36:34Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-22T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT8M51S"
+  },
+  {
+   "youtube_id": "x24NhwS9sPM",
+   "titulo": "E Se a Sua Memória Durasse 7 Segundos? (Clive Wearing)",
+   "publicado": "2026-12-01T07:32:19Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-18T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M31S"
+  },
+  {
+   "youtube_id": "EienjWkVpWA",
+   "titulo": "E Se Tirassem Metade do Seu Cérebro? (Hemisferectomia)",
+   "publicado": "2026-12-01T07:29:14Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-16T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT9M59S"
+  },
+  {
+   "youtube_id": "6fG8VHMIsks",
+   "titulo": "E Se Você Nunca Mais Conseguisse Dormir? (Insônia Familiar Fatal)",
+   "publicado": "2026-12-01T07:25:16Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-14T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M46S"
+  },
+  {
+   "youtube_id": "rUEnzaAeeVk",
+   "titulo": "E Se Você Fosse Criado no Escuro Até os 16 Anos? (Kaspar Hauser)",
+   "publicado": "2026-12-01T07:17:45Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-12T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT11M26S"
+  },
+  {
+   "youtube_id": "WIfVz88Rdkk",
+   "titulo": "E Se Roubassem o Seu Cérebro Depois de Morto? (O Cérebro de Einstein)",
+   "publicado": "2026-12-01T07:17:14Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-10T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M40S"
+  },
+  {
+   "youtube_id": "SsHYlcIWBqY",
+   "titulo": "E Se Você Nunca Mais Guardasse Uma Lembrança? (O Caso H.M.)",
+   "publicado": "2026-12-01T07:11:47Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-08T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT11M10S"
+  },
+  {
+   "youtube_id": "t_UcOf55zcI",
+   "titulo": "E Se Fizessem Uma Lobotomia em Você? A Cirurgia Que Ganhou o Nobel",
+   "publicado": "2026-12-01T07:06:44Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-06T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT12M2S"
+  },
+  {
+   "youtube_id": "Q1phIskN0kY",
+   "titulo": "E Se Você Fosse Nikola Tesla? Como Funcionaria a Sua Cabeça",
+   "publicado": "2026-12-01T07:04:44Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-04T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT11M39S"
+  },
+  {
+   "youtube_id": "i3l-e1W7cz8",
+   "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? (Phineas Gage)",
+   "publicado": "2026-12-01T06:36:18Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-02T21:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT12M58S"
+  },
+  {
+   "youtube_id": "VsBo41q4MMw",
+   "titulo": "E Se Fizessem Uma Lobotomia em Você? A Cirurgia Que Ganhou o Nobel",
+   "publicado": "2026-12-01T05:52:47Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT5M38S"
+  },
+  {
+   "youtube_id": "3Nu1U6aYCNQ",
+   "titulo": "E Se Você Fosse Nikola Tesla? Como Funcionaria a Sua Cabeça",
+   "publicado": "2026-12-01T05:51:06Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT6M24S"
+  },
+  {
+   "youtube_id": "ya6uJUejF40",
+   "titulo": "Por Que Você Acorda às 3 da Manhã #shorts",
+   "publicado": "2026-12-01T05:50:23Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
+  {
+   "youtube_id": "wNyq3F5eZpc",
+   "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? (Phineas Gage)",
+   "publicado": "2026-12-01T05:50:02Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT6M56S"
+  },
+  {
+   "youtube_id": "Fzzmnr28YmQ",
+   "titulo": "A Cirurgia Pelo Olho Que Ganhou o Prêmio Nobel #shorts",
+   "publicado": "2026-12-01T05:49:49Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT34S"
+  },
+  {
+   "youtube_id": "RrzH6hwdJqQ",
+   "titulo": "Por Que Você Se Arrepia Ouvindo Música #shorts",
+   "publicado": "2026-12-01T05:49:45Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
+  {
+   "youtube_id": "1qEoDWlHBnQ",
+   "titulo": "E Se Uma Barra de Ferro Atravessasse a Sua Cabeça? #shorts",
+   "publicado": "2026-12-01T05:49:26Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
+  {
+   "youtube_id": "Ez7E8PcqXNY",
+   "titulo": "Por Que Você Esquece o Que Ia Fazer ao Entrar num Cômodo #shorts",
+   "publicado": "2026-12-01T05:49:24Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT32S"
+  },
+  {
+   "youtube_id": "Z1uz4PTtNs4",
+   "titulo": "Tesla e a Obsessão Pelo Número 3 #shorts",
+   "publicado": "2026-12-01T05:48:59Z",
+   "privacidade": "unlisted",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT19S"
+  },
+  {
+   "youtube_id": "YNqKa30FgoU",
+   "titulo": "A Fila do Lado Não Anda Mais Rápido (Seu Cérebro Mente) #shorts",
+   "publicado": "2026-12-01T05:48:54Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-06T16:00:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT16S"
+  },
+  {
+   "youtube_id": "RYw3im8XpDU",
+   "titulo": "Daqui a 10 Anos Você Vai Ser Outra Pessoa (e Não Acredita) #shorts",
+   "publicado": "2026-12-01T05:05:27Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 734,
+   "curtidas": 4,
+   "comentarios": 2,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "CY7YT9hE3pM",
+   "titulo": "Cada Tipo de Pai Cria Um Tipo de Filho (Baumrind) #shorts",
+   "publicado": "2026-12-01T05:00:18Z",
+   "privacidade": "private",
+   "agendado_para": "2026-12-03T20:30:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT43S"
+  },
+  {
+   "youtube_id": "lzW_Rn4MnzM",
+   "titulo": "Ninguém Reparou na Sua Mancha (Efeito Holofote) #shorts",
+   "publicado": "2026-12-01T17:45:27Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 679,
+   "curtidas": 10,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "J_Y8nVs6LQ8",
+   "titulo": "93% Se Acham Acima da Média. Você Também? #shorts",
+   "publicado": "2026-12-01T14:30:14Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 872,
+   "curtidas": 7,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "RYw3im8XpDU",
+   "titulo": "Daqui a 10 Anos Você Vai Ser Outra Pessoa (e Não Acredita) #shorts",
+   "publicado": "2026-12-01T05:05:27Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 734,
+   "curtidas": 4,
+   "comentarios": 2,
+   "duracao": "PT20S"
+  },
   {
    "youtube_id": "RlhlRhFb40Q",
    "titulo": "Quem Acorda Antes do Despertador Tem Isso no Cérebro #shorts",
    "publicado": "2026-11-27T20:30:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 902,
+   "views": 1033,
    "curtidas": 21,
    "comentarios": 1,
    "duracao": "PT50S",
-   "estimatedMinutesWatched": 159,
+   "estimatedMinutesWatched": 185,
    "averageViewDuration": 16,
-   "averageViewPercentage": 32.85,
+   "averageViewPercentage": 33.91,
    "subscribersGained": 1,
-   "likes": 17,
-   "comments": 0,
+   "likes": 21,
+   "comments": 1,
    "shares": 0
   },
   {
@@ -853,13 +1977,13 @@
    "publicado": "2026-11-27T11:15:19Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1278,
+   "views": 1289,
    "curtidas": 52,
    "comentarios": 1,
    "duracao": "PT44S",
-   "estimatedMinutesWatched": 348,
+   "estimatedMinutesWatched": 356,
    "averageViewDuration": 22,
-   "averageViewPercentage": 50.97999999999999,
+   "averageViewPercentage": 51.53,
    "subscribersGained": 8,
    "likes": 51,
    "comments": 1,
@@ -871,13 +1995,13 @@
    "publicado": "2026-11-26T20:15:24Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 947,
+   "views": 970,
    "curtidas": 21,
    "comentarios": 1,
    "duracao": "PT41S",
-   "estimatedMinutesWatched": 173,
+   "estimatedMinutesWatched": 177,
    "averageViewDuration": 18,
-   "averageViewPercentage": 46.1,
+   "averageViewPercentage": 46.29,
    "subscribersGained": 3,
    "likes": 21,
    "comments": 1,
@@ -889,13 +2013,13 @@
    "publicado": "2026-11-26T14:45:00Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 973,
+   "views": 975,
    "curtidas": 22,
    "comentarios": 0,
    "duracao": "PT43S",
-   "estimatedMinutesWatched": 178,
+   "estimatedMinutesWatched": 179,
    "averageViewDuration": 17,
-   "averageViewPercentage": 41.14,
+   "averageViewPercentage": 41.08,
    "subscribersGained": 2,
    "likes": 22,
    "comments": 0,
@@ -913,7 +2037,7 @@
    "duracao": "PT36S",
    "estimatedMinutesWatched": 14,
    "averageViewDuration": 14,
-   "averageViewPercentage": 40.44,
+   "averageViewPercentage": 40.36,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -997,7 +2121,7 @@
    "publicado": "2026-11-24T13:00:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 25,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT4M36S",
@@ -1033,7 +2157,7 @@
    "publicado": "2026-11-23T15:00:12Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT31S",
@@ -1123,13 +2247,13 @@
    "publicado": "2026-11-21T15:00:12Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 20,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT29S",
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 14,
-   "averageViewPercentage": 49.4,
+   "averageViewPercentage": 48.97,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1195,13 +2319,13 @@
    "publicado": "2026-11-20T13:00:06Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 163,
+   "views": 167,
    "curtidas": 12,
    "comentarios": 2,
    "duracao": "PT4M34S",
-   "estimatedMinutesWatched": 306,
+   "estimatedMinutesWatched": 308,
    "averageViewDuration": 147,
-   "averageViewPercentage": 53.78000000000001,
+   "averageViewPercentage": 53.74,
    "subscribersGained": 0,
    "likes": 12,
    "comments": 1,
@@ -1383,13 +2507,13 @@
    "publicado": "2026-11-18T13:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 31,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT4M9S",
-   "estimatedMinutesWatched": 43,
-   "averageViewDuration": 123,
-   "averageViewPercentage": 49.79,
+   "estimatedMinutesWatched": 44,
+   "averageViewDuration": 119,
+   "averageViewPercentage": 48.01,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -1616,54 +2740,18 @@
    "shares": 0
   },
   {
-   "youtube_id": "2b4uaaaNyog",
-   "titulo": "450 Volts: Você Apertaria o Botão? (Experimento de Milgram) #shorts",
-   "publicado": "2026-11-15T22:00:21Z",
+   "youtube_id": "D3enVn9AkA0",
+   "titulo": "Teste de Burrice: 4 Armadilhas Que Enganam Gente Inteligente",
+   "publicado": "2026-11-24T13:00:08Z",
    "privacidade": "public",
    "agendado_para": null,
    "views": 27,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT41S",
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 48.41,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "ui2xeEa7j6M",
-   "titulo": "Ele Ensinou um Bebê a Ter Medo (Experimento Real) #shorts",
-   "publicado": "2026-11-15T15:00:33Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 222,
-   "curtidas": 3,
-   "comentarios": 0,
-   "duracao": "PT38S",
-   "estimatedMinutesWatched": 14,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 37.71,
-   "subscribersGained": 0,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "ITFcqVthlRQ",
-   "titulo": "A Mensagem de 1 Linha Que Conserta Uma Grosseria #shorts",
-   "publicado": "2026-11-14T22:00:15Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 64,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT32S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 29.28,
+   "duracao": "PT4M36S",
+   "estimatedMinutesWatched": 39,
+   "averageViewDuration": 117,
+   "averageViewPercentage": 42.41,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1693,13 +2781,13 @@
    "publicado": "2026-11-20T13:00:06Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 163,
+   "views": 167,
    "curtidas": 12,
    "comentarios": 2,
    "duracao": "PT4M34S",
-   "estimatedMinutesWatched": 306,
+   "estimatedMinutesWatched": 308,
    "averageViewDuration": 147,
-   "averageViewPercentage": 53.78000000000001,
+   "averageViewPercentage": 53.74,
    "subscribersGained": 0,
    "likes": 12,
    "comments": 1,
@@ -1711,13 +2799,13 @@
    "publicado": "2026-11-18T13:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 31,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT4M9S",
-   "estimatedMinutesWatched": 43,
-   "averageViewDuration": 123,
-   "averageViewPercentage": 49.79,
+   "estimatedMinutesWatched": 44,
+   "averageViewDuration": 119,
+   "averageViewPercentage": 48.01,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -1757,6 +2845,42 @@
    "subscribersGained": 0,
    "likes": 4,
    "comments": 1,
+   "shares": 0
+  },
+  {
+   "youtube_id": "FT2N4-jIc7I",
+   "titulo": "Qual Desses Distúrbios Você Escolheria? #shorts",
+   "publicado": "2026-11-13T15:00:02Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 316,
+   "curtidas": 3,
+   "comentarios": 0,
+   "duracao": "PT36S",
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 42.26,
+   "subscribersGained": 1,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "youtube_id": "eOriluDjg68",
+   "titulo": "O Contrário do Placebo (e Ele Te Faz Mal de Verdade) #shorts",
+   "publicado": "2026-11-12T15:08:09Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 172,
+   "curtidas": 1,
+   "comentarios": 0,
+   "duracao": "PT39S",
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 48.47,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
    "shares": 0
   },
   {
@@ -2017,15 +3141,15 @@
    "publicado": "2025-10-15T13:01:22Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 3784,
+   "views": 3846,
    "curtidas": 109,
    "comentarios": 5,
    "duracao": "PT15M59S",
-   "estimatedMinutesWatched": 15941,
+   "estimatedMinutesWatched": 16146,
    "averageViewDuration": 359,
-   "averageViewPercentage": 37.5,
+   "averageViewPercentage": 37.51,
    "subscribersGained": 37,
-   "likes": 107,
+   "likes": 109,
    "comments": 3,
    "shares": 38
   },
@@ -2393,43 +3517,43 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 17703,
-   "estimatedMinutesWatched": 3125
+   "views": 17860,
+   "estimatedMinutesWatched": 3163
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 930,
-   "estimatedMinutesWatched": 1353
+   "views": 929,
+   "estimatedMinutesWatched": 1333
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 460,
-   "estimatedMinutesWatched": 584
+   "views": 491,
+   "estimatedMinutesWatched": 691
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 356,
-   "estimatedMinutesWatched": 1387
+   "views": 358,
+   "estimatedMinutesWatched": 1398
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 79,
-   "estimatedMinutesWatched": 52
+   "views": 84,
+   "estimatedMinutesWatched": 54
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 65,
-   "estimatedMinutesWatched": 85
+   "views": 64,
+   "estimatedMinutesWatched": 89
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 34,
+   "views": 33,
    "estimatedMinutesWatched": 38
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
    "views": 32,
-   "estimatedMinutesWatched": 110
+   "estimatedMinutesWatched": 120
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
@@ -2442,6 +3566,11 @@
    "estimatedMinutesWatched": 46
   },
   {
+   "insightTrafficSourceType": "SOUND_PAGE",
+   "views": 4,
+   "estimatedMinutesWatched": 1
+  },
+  {
    "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
    "views": 4,
    "estimatedMinutesWatched": 8
@@ -2450,17 +3579,12 @@
    "insightTrafficSourceType": "END_SCREEN",
    "views": 3,
    "estimatedMinutesWatched": 4
-  },
-  {
-   "insightTrafficSourceType": "SOUND_PAGE",
-   "views": 2,
-   "estimatedMinutesWatched": 0
   }
  ],
  "paises": [
   {
    "country": "BR",
-   "views": 17218
+   "views": 17408
   },
   {
    "country": "PT",
@@ -2572,2832 +3696,17 @@
   },
   {
    "creatorContentType": "shorts",
-   "views": 18264,
-   "estimatedMinutesWatched": 3246,
+   "views": 18434,
+   "estimatedMinutesWatched": 3287,
    "subscribersGained": 51
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 1414,
-   "estimatedMinutesWatched": 3554,
+   "views": 1438,
+   "estimatedMinutesWatched": 3666,
    "subscribersGained": 13
   }
  ],
- "retencao": {
-  "RlhlRhFb40Q": [
-   [
-    0.01,
-    1.035
-   ],
-   [
-    0.02,
-    1.05
-   ],
-   [
-    0.03,
-    1.044
-   ],
-   [
-    0.04,
-    1.042
-   ],
-   [
-    0.05,
-    1.035
-   ],
-   [
-    0.06,
-    1.035
-   ],
-   [
-    0.07,
-    1.033
-   ],
-   [
-    0.08,
-    1.033
-   ],
-   [
-    0.09,
-    1.021
-   ],
-   [
-    0.1,
-    0.961
-   ],
-   [
-    0.11,
-    0.9
-   ],
-   [
-    0.12,
-    0.855
-   ],
-   [
-    0.13,
-    0.82
-   ],
-   [
-    0.14,
-    0.772
-   ],
-   [
-    0.15,
-    0.741
-   ],
-   [
-    0.16,
-    0.705
-   ],
-   [
-    0.17,
-    0.683
-   ],
-   [
-    0.18,
-    0.649
-   ],
-   [
-    0.19,
-    0.589
-   ],
-   [
-    0.2,
-    0.566
-   ],
-   [
-    0.21,
-    0.527
-   ],
-   [
-    0.22,
-    0.502
-   ],
-   [
-    0.23,
-    0.473
-   ],
-   [
-    0.24,
-    0.459
-   ],
-   [
-    0.25,
-    0.427
-   ],
-   [
-    0.26,
-    0.405
-   ],
-   [
-    0.27,
-    0.394
-   ],
-   [
-    0.28,
-    0.375
-   ],
-   [
-    0.29,
-    0.359
-   ],
-   [
-    0.3,
-    0.349
-   ],
-   [
-    0.31,
-    0.334
-   ],
-   [
-    0.32,
-    0.328
-   ],
-   [
-    0.33,
-    0.313
-   ],
-   [
-    0.34,
-    0.309
-   ],
-   [
-    0.35,
-    0.299
-   ],
-   [
-    0.36,
-    0.295
-   ],
-   [
-    0.37,
-    0.286
-   ],
-   [
-    0.38,
-    0.278
-   ],
-   [
-    0.39,
-    0.274
-   ],
-   [
-    0.4,
-    0.27
-   ],
-   [
-    0.41,
-    0.266
-   ],
-   [
-    0.42,
-    0.264
-   ],
-   [
-    0.43,
-    0.261
-   ],
-   [
-    0.44,
-    0.253
-   ],
-   [
-    0.45,
-    0.253
-   ],
-   [
-    0.46,
-    0.249
-   ],
-   [
-    0.47,
-    0.243
-   ],
-   [
-    0.48,
-    0.234
-   ],
-   [
-    0.49,
-    0.228
-   ],
-   [
-    0.5,
-    0.228
-   ],
-   [
-    0.51,
-    0.222
-   ],
-   [
-    0.52,
-    0.218
-   ],
-   [
-    0.53,
-    0.209
-   ],
-   [
-    0.54,
-    0.203
-   ],
-   [
-    0.55,
-    0.201
-   ],
-   [
-    0.56,
-    0.197
-   ],
-   [
-    0.57,
-    0.185
-   ],
-   [
-    0.58,
-    0.18
-   ],
-   [
-    0.59,
-    0.168
-   ],
-   [
-    0.6,
-    0.166
-   ],
-   [
-    0.61,
-    0.164
-   ],
-   [
-    0.62,
-    0.162
-   ],
-   [
-    0.63,
-    0.16
-   ],
-   [
-    0.64,
-    0.158
-   ],
-   [
-    0.65,
-    0.153
-   ],
-   [
-    0.66,
-    0.149
-   ],
-   [
-    0.67,
-    0.149
-   ],
-   [
-    0.68,
-    0.149
-   ],
-   [
-    0.69,
-    0.145
-   ],
-   [
-    0.7,
-    0.139
-   ],
-   [
-    0.71,
-    0.135
-   ],
-   [
-    0.72,
-    0.135
-   ],
-   [
-    0.73,
-    0.133
-   ],
-   [
-    0.74,
-    0.133
-   ],
-   [
-    0.75,
-    0.124
-   ],
-   [
-    0.76,
-    0.12
-   ],
-   [
-    0.77,
-    0.12
-   ],
-   [
-    0.78,
-    0.12
-   ],
-   [
-    0.79,
-    0.12
-   ],
-   [
-    0.8,
-    0.114
-   ],
-   [
-    0.81,
-    0.108
-   ],
-   [
-    0.82,
-    0.106
-   ],
-   [
-    0.83,
-    0.106
-   ],
-   [
-    0.84,
-    0.102
-   ],
-   [
-    0.85,
-    0.102
-   ],
-   [
-    0.86,
-    0.098
-   ],
-   [
-    0.87,
-    0.091
-   ],
-   [
-    0.88,
-    0.091
-   ],
-   [
-    0.89,
-    0.091
-   ],
-   [
-    0.9,
-    0.085
-   ],
-   [
-    0.91,
-    0.083
-   ],
-   [
-    0.92,
-    0.079
-   ],
-   [
-    0.93,
-    0.068
-   ],
-   [
-    0.94,
-    0.064
-   ],
-   [
-    0.95,
-    0.062
-   ],
-   [
-    0.96,
-    0.06
-   ],
-   [
-    0.97,
-    0.058
-   ],
-   [
-    0.98,
-    0.058
-   ],
-   [
-    0.99,
-    0.056
-   ],
-   [
-    1,
-    0.056
-   ]
-  ],
-  "ywa3tZasEoQ": [
-   [
-    0.01,
-    1.133
-   ],
-   [
-    0.02,
-    1.126
-   ],
-   [
-    0.03,
-    1.118
-   ],
-   [
-    0.04,
-    1.115
-   ],
-   [
-    0.05,
-    1.109
-   ],
-   [
-    0.06,
-    1.104
-   ],
-   [
-    0.07,
-    1.101
-   ],
-   [
-    0.08,
-    1.099
-   ],
-   [
-    0.09,
-    1.094
-   ],
-   [
-    0.1,
-    1.091
-   ],
-   [
-    0.11,
-    1.075
-   ],
-   [
-    0.12,
-    1.051
-   ],
-   [
-    0.13,
-    1.012
-   ],
-   [
-    0.14,
-    0.982
-   ],
-   [
-    0.15,
-    0.951
-   ],
-   [
-    0.16,
-    0.92
-   ],
-   [
-    0.17,
-    0.88
-   ],
-   [
-    0.18,
-    0.859
-   ],
-   [
-    0.19,
-    0.831
-   ],
-   [
-    0.2,
-    0.797
-   ],
-   [
-    0.21,
-    0.76
-   ],
-   [
-    0.22,
-    0.73
-   ],
-   [
-    0.23,
-    0.685
-   ],
-   [
-    0.24,
-    0.65
-   ],
-   [
-    0.25,
-    0.624
-   ],
-   [
-    0.26,
-    0.589
-   ],
-   [
-    0.27,
-    0.571
-   ],
-   [
-    0.28,
-    0.551
-   ],
-   [
-    0.29,
-    0.537
-   ],
-   [
-    0.3,
-    0.523
-   ],
-   [
-    0.31,
-    0.51
-   ],
-   [
-    0.32,
-    0.506
-   ],
-   [
-    0.33,
-    0.501
-   ],
-   [
-    0.34,
-    0.491
-   ],
-   [
-    0.35,
-    0.49
-   ],
-   [
-    0.36,
-    0.489
-   ],
-   [
-    0.37,
-    0.484
-   ],
-   [
-    0.38,
-    0.48
-   ],
-   [
-    0.39,
-    0.48
-   ],
-   [
-    0.4,
-    0.475
-   ],
-   [
-    0.41,
-    0.471
-   ],
-   [
-    0.42,
-    0.47
-   ],
-   [
-    0.43,
-    0.464
-   ],
-   [
-    0.44,
-    0.461
-   ],
-   [
-    0.45,
-    0.459
-   ],
-   [
-    0.46,
-    0.452
-   ],
-   [
-    0.47,
-    0.448
-   ],
-   [
-    0.48,
-    0.443
-   ],
-   [
-    0.49,
-    0.437
-   ],
-   [
-    0.5,
-    0.437
-   ],
-   [
-    0.51,
-    0.429
-   ],
-   [
-    0.52,
-    0.427
-   ],
-   [
-    0.53,
-    0.425
-   ],
-   [
-    0.54,
-    0.419
-   ],
-   [
-    0.55,
-    0.419
-   ],
-   [
-    0.56,
-    0.414
-   ],
-   [
-    0.57,
-    0.408
-   ],
-   [
-    0.58,
-    0.403
-   ],
-   [
-    0.59,
-    0.395
-   ],
-   [
-    0.6,
-    0.393
-   ],
-   [
-    0.61,
-    0.385
-   ],
-   [
-    0.62,
-    0.384
-   ],
-   [
-    0.63,
-    0.379
-   ],
-   [
-    0.64,
-    0.378
-   ],
-   [
-    0.65,
-    0.378
-   ],
-   [
-    0.66,
-    0.377
-   ],
-   [
-    0.67,
-    0.374
-   ],
-   [
-    0.68,
-    0.371
-   ],
-   [
-    0.69,
-    0.363
-   ],
-   [
-    0.7,
-    0.357
-   ],
-   [
-    0.71,
-    0.351
-   ],
-   [
-    0.72,
-    0.348
-   ],
-   [
-    0.73,
-    0.345
-   ],
-   [
-    0.74,
-    0.342
-   ],
-   [
-    0.75,
-    0.337
-   ],
-   [
-    0.76,
-    0.332
-   ],
-   [
-    0.77,
-    0.33
-   ],
-   [
-    0.78,
-    0.329
-   ],
-   [
-    0.79,
-    0.326
-   ],
-   [
-    0.8,
-    0.324
-   ],
-   [
-    0.81,
-    0.323
-   ],
-   [
-    0.82,
-    0.321
-   ],
-   [
-    0.83,
-    0.318
-   ],
-   [
-    0.84,
-    0.314
-   ],
-   [
-    0.85,
-    0.308
-   ],
-   [
-    0.86,
-    0.299
-   ],
-   [
-    0.87,
-    0.294
-   ],
-   [
-    0.88,
-    0.281
-   ],
-   [
-    0.89,
-    0.277
-   ],
-   [
-    0.9,
-    0.273
-   ],
-   [
-    0.91,
-    0.254
-   ],
-   [
-    0.92,
-    0.236
-   ],
-   [
-    0.93,
-    0.217
-   ],
-   [
-    0.94,
-    0.201
-   ],
-   [
-    0.95,
-    0.185
-   ],
-   [
-    0.96,
-    0.173
-   ],
-   [
-    0.97,
-    0.157
-   ],
-   [
-    0.98,
-    0.15
-   ],
-   [
-    0.99,
-    0.128
-   ],
-   [
-    1,
-    0.128
-   ]
-  ],
-  "IPVqsFM_jow": [
-   [
-    0.01,
-    1.073
-   ],
-   [
-    0.02,
-    1.067
-   ],
-   [
-    0.03,
-    1.065
-   ],
-   [
-    0.04,
-    1.058
-   ],
-   [
-    0.05,
-    1.052
-   ],
-   [
-    0.06,
-    1.045
-   ],
-   [
-    0.07,
-    1.045
-   ],
-   [
-    0.08,
-    1.041
-   ],
-   [
-    0.09,
-    1.037
-   ],
-   [
-    0.1,
-    1.037
-   ],
-   [
-    0.11,
-    1.004
-   ],
-   [
-    0.12,
-    0.922
-   ],
-   [
-    0.13,
-    0.868
-   ],
-   [
-    0.14,
-    0.834
-   ],
-   [
-    0.15,
-    0.812
-   ],
-   [
-    0.16,
-    0.78
-   ],
-   [
-    0.17,
-    0.762
-   ],
-   [
-    0.18,
-    0.737
-   ],
-   [
-    0.19,
-    0.696
-   ],
-   [
-    0.2,
-    0.689
-   ],
-   [
-    0.21,
-    0.663
-   ],
-   [
-    0.22,
-    0.639
-   ],
-   [
-    0.23,
-    0.624
-   ],
-   [
-    0.24,
-    0.6
-   ],
-   [
-    0.25,
-    0.588
-   ],
-   [
-    0.26,
-    0.572
-   ],
-   [
-    0.27,
-    0.566
-   ],
-   [
-    0.28,
-    0.544
-   ],
-   [
-    0.29,
-    0.536
-   ],
-   [
-    0.3,
-    0.523
-   ],
-   [
-    0.31,
-    0.51
-   ],
-   [
-    0.32,
-    0.508
-   ],
-   [
-    0.33,
-    0.495
-   ],
-   [
-    0.34,
-    0.492
-   ],
-   [
-    0.35,
-    0.49
-   ],
-   [
-    0.36,
-    0.482
-   ],
-   [
-    0.37,
-    0.477
-   ],
-   [
-    0.38,
-    0.473
-   ],
-   [
-    0.39,
-    0.466
-   ],
-   [
-    0.4,
-    0.462
-   ],
-   [
-    0.41,
-    0.456
-   ],
-   [
-    0.42,
-    0.449
-   ],
-   [
-    0.43,
-    0.447
-   ],
-   [
-    0.44,
-    0.441
-   ],
-   [
-    0.45,
-    0.434
-   ],
-   [
-    0.46,
-    0.432
-   ],
-   [
-    0.47,
-    0.425
-   ],
-   [
-    0.48,
-    0.421
-   ],
-   [
-    0.49,
-    0.415
-   ],
-   [
-    0.5,
-    0.412
-   ],
-   [
-    0.51,
-    0.41
-   ],
-   [
-    0.52,
-    0.408
-   ],
-   [
-    0.53,
-    0.404
-   ],
-   [
-    0.54,
-    0.402
-   ],
-   [
-    0.55,
-    0.397
-   ],
-   [
-    0.56,
-    0.4
-   ],
-   [
-    0.57,
-    0.393
-   ],
-   [
-    0.58,
-    0.389
-   ],
-   [
-    0.59,
-    0.384
-   ],
-   [
-    0.6,
-    0.38
-   ],
-   [
-    0.61,
-    0.371
-   ],
-   [
-    0.62,
-    0.359
-   ],
-   [
-    0.63,
-    0.356
-   ],
-   [
-    0.64,
-    0.35
-   ],
-   [
-    0.65,
-    0.337
-   ],
-   [
-    0.66,
-    0.335
-   ],
-   [
-    0.67,
-    0.333
-   ],
-   [
-    0.68,
-    0.324
-   ],
-   [
-    0.69,
-    0.324
-   ],
-   [
-    0.7,
-    0.324
-   ],
-   [
-    0.71,
-    0.324
-   ],
-   [
-    0.72,
-    0.32
-   ],
-   [
-    0.73,
-    0.32
-   ],
-   [
-    0.74,
-    0.318
-   ],
-   [
-    0.75,
-    0.318
-   ],
-   [
-    0.76,
-    0.318
-   ],
-   [
-    0.77,
-    0.307
-   ],
-   [
-    0.78,
-    0.304
-   ],
-   [
-    0.79,
-    0.292
-   ],
-   [
-    0.8,
-    0.285
-   ],
-   [
-    0.81,
-    0.281
-   ],
-   [
-    0.82,
-    0.274
-   ],
-   [
-    0.83,
-    0.266
-   ],
-   [
-    0.84,
-    0.253
-   ],
-   [
-    0.85,
-    0.227
-   ],
-   [
-    0.86,
-    0.203
-   ],
-   [
-    0.87,
-    0.181
-   ],
-   [
-    0.88,
-    0.16
-   ],
-   [
-    0.89,
-    0.14
-   ],
-   [
-    0.9,
-    0.123
-   ],
-   [
-    0.91,
-    0.104
-   ],
-   [
-    0.92,
-    0.099
-   ],
-   [
-    0.93,
-    0.093
-   ],
-   [
-    0.94,
-    0.091
-   ],
-   [
-    0.95,
-    0.086
-   ],
-   [
-    0.96,
-    0.084
-   ],
-   [
-    0.97,
-    0.084
-   ],
-   [
-    0.98,
-    0.082
-   ],
-   [
-    0.99,
-    0.071
-   ],
-   [
-    1,
-    0.071
-   ]
-  ],
-  "C1XEW31-KdE": [
-   [
-    0.01,
-    1.083
-   ],
-   [
-    0.02,
-    1.081
-   ],
-   [
-    0.03,
-    1.081
-   ],
-   [
-    0.04,
-    1.077
-   ],
-   [
-    0.05,
-    1.077
-   ],
-   [
-    0.06,
-    1.072
-   ],
-   [
-    0.07,
-    1.07
-   ],
-   [
-    0.08,
-    1.066
-   ],
-   [
-    0.09,
-    1.068
-   ],
-   [
-    0.1,
-    1.068
-   ],
-   [
-    0.11,
-    1.022
-   ],
-   [
-    0.12,
-    0.969
-   ],
-   [
-    0.13,
-    0.923
-   ],
-   [
-    0.14,
-    0.89
-   ],
-   [
-    0.15,
-    0.838
-   ],
-   [
-    0.16,
-    0.811
-   ],
-   [
-    0.17,
-    0.78
-   ],
-   [
-    0.18,
-    0.723
-   ],
-   [
-    0.19,
-    0.694
-   ],
-   [
-    0.2,
-    0.661
-   ],
-   [
-    0.21,
-    0.633
-   ],
-   [
-    0.22,
-    0.595
-   ],
-   [
-    0.23,
-    0.576
-   ],
-   [
-    0.24,
-    0.561
-   ],
-   [
-    0.25,
-    0.539
-   ],
-   [
-    0.26,
-    0.527
-   ],
-   [
-    0.27,
-    0.499
-   ],
-   [
-    0.28,
-    0.484
-   ],
-   [
-    0.29,
-    0.477
-   ],
-   [
-    0.3,
-    0.472
-   ],
-   [
-    0.31,
-    0.464
-   ],
-   [
-    0.32,
-    0.459
-   ],
-   [
-    0.33,
-    0.453
-   ],
-   [
-    0.34,
-    0.446
-   ],
-   [
-    0.35,
-    0.431
-   ],
-   [
-    0.36,
-    0.418
-   ],
-   [
-    0.37,
-    0.409
-   ],
-   [
-    0.38,
-    0.404
-   ],
-   [
-    0.39,
-    0.393
-   ],
-   [
-    0.4,
-    0.387
-   ],
-   [
-    0.41,
-    0.372
-   ],
-   [
-    0.42,
-    0.363
-   ],
-   [
-    0.43,
-    0.354
-   ],
-   [
-    0.44,
-    0.35
-   ],
-   [
-    0.45,
-    0.35
-   ],
-   [
-    0.46,
-    0.336
-   ],
-   [
-    0.47,
-    0.327
-   ],
-   [
-    0.48,
-    0.325
-   ],
-   [
-    0.49,
-    0.321
-   ],
-   [
-    0.5,
-    0.317
-   ],
-   [
-    0.51,
-    0.31
-   ],
-   [
-    0.52,
-    0.308
-   ],
-   [
-    0.53,
-    0.301
-   ],
-   [
-    0.54,
-    0.284
-   ],
-   [
-    0.55,
-    0.281
-   ],
-   [
-    0.56,
-    0.281
-   ],
-   [
-    0.57,
-    0.275
-   ],
-   [
-    0.58,
-    0.264
-   ],
-   [
-    0.59,
-    0.264
-   ],
-   [
-    0.6,
-    0.262
-   ],
-   [
-    0.61,
-    0.259
-   ],
-   [
-    0.62,
-    0.255
-   ],
-   [
-    0.63,
-    0.253
-   ],
-   [
-    0.64,
-    0.249
-   ],
-   [
-    0.65,
-    0.244
-   ],
-   [
-    0.66,
-    0.242
-   ],
-   [
-    0.67,
-    0.242
-   ],
-   [
-    0.68,
-    0.237
-   ],
-   [
-    0.69,
-    0.233
-   ],
-   [
-    0.7,
-    0.229
-   ],
-   [
-    0.71,
-    0.22
-   ],
-   [
-    0.72,
-    0.211
-   ],
-   [
-    0.73,
-    0.209
-   ],
-   [
-    0.74,
-    0.207
-   ],
-   [
-    0.75,
-    0.196
-   ],
-   [
-    0.76,
-    0.195
-   ],
-   [
-    0.77,
-    0.187
-   ],
-   [
-    0.78,
-    0.185
-   ],
-   [
-    0.79,
-    0.184
-   ],
-   [
-    0.8,
-    0.182
-   ],
-   [
-    0.81,
-    0.18
-   ],
-   [
-    0.82,
-    0.18
-   ],
-   [
-    0.83,
-    0.18
-   ],
-   [
-    0.84,
-    0.18
-   ],
-   [
-    0.85,
-    0.169
-   ],
-   [
-    0.86,
-    0.158
-   ],
-   [
-    0.87,
-    0.145
-   ],
-   [
-    0.88,
-    0.141
-   ],
-   [
-    0.89,
-    0.128
-   ],
-   [
-    0.9,
-    0.123
-   ],
-   [
-    0.91,
-    0.117
-   ],
-   [
-    0.92,
-    0.116
-   ],
-   [
-    0.93,
-    0.114
-   ],
-   [
-    0.94,
-    0.108
-   ],
-   [
-    0.95,
-    0.105
-   ],
-   [
-    0.96,
-    0.103
-   ],
-   [
-    0.97,
-    0.097
-   ],
-   [
-    0.98,
-    0.097
-   ],
-   [
-    0.99,
-    0.095
-   ],
-   [
-    1,
-    0.095
-   ]
-  ],
-  "vqKFT9rxZok": [
-   [
-    0.01,
-    1.04
-   ],
-   [
-    0.02,
-    1.04
-   ],
-   [
-    0.03,
-    1.04
-   ],
-   [
-    0.04,
-    1.04
-   ],
-   [
-    0.05,
-    1.02
-   ],
-   [
-    0.06,
-    1.02
-   ],
-   [
-    0.07,
-    1.02
-   ],
-   [
-    0.08,
-    1
-   ],
-   [
-    0.09,
-    1
-   ],
-   [
-    0.1,
-    1
-   ],
-   [
-    0.11,
-    1
-   ],
-   [
-    0.12,
-    1
-   ],
-   [
-    0.13,
-    0.94
-   ],
-   [
-    0.14,
-    0.9
-   ],
-   [
-    0.15,
-    0.86
-   ],
-   [
-    0.16,
-    0.84
-   ],
-   [
-    0.17,
-    0.76
-   ],
-   [
-    0.18,
-    0.72
-   ],
-   [
-    0.19,
-    0.72
-   ],
-   [
-    0.2,
-    0.72
-   ],
-   [
-    0.21,
-    0.72
-   ],
-   [
-    0.22,
-    0.72
-   ],
-   [
-    0.23,
-    0.7
-   ],
-   [
-    0.24,
-    0.64
-   ],
-   [
-    0.25,
-    0.62
-   ],
-   [
-    0.26,
-    0.62
-   ],
-   [
-    0.27,
-    0.62
-   ],
-   [
-    0.28,
-    0.62
-   ],
-   [
-    0.29,
-    0.62
-   ],
-   [
-    0.3,
-    0.62
-   ],
-   [
-    0.31,
-    0.62
-   ],
-   [
-    0.32,
-    0.62
-   ],
-   [
-    0.33,
-    0.62
-   ],
-   [
-    0.34,
-    0.62
-   ],
-   [
-    0.35,
-    0.58
-   ],
-   [
-    0.36,
-    0.52
-   ],
-   [
-    0.37,
-    0.5
-   ],
-   [
-    0.38,
-    0.5
-   ],
-   [
-    0.39,
-    0.42
-   ],
-   [
-    0.4,
-    0.42
-   ],
-   [
-    0.41,
-    0.42
-   ],
-   [
-    0.42,
-    0.42
-   ],
-   [
-    0.43,
-    0.4
-   ],
-   [
-    0.44,
-    0.38
-   ],
-   [
-    0.45,
-    0.36
-   ],
-   [
-    0.46,
-    0.36
-   ],
-   [
-    0.47,
-    0.36
-   ],
-   [
-    0.48,
-    0.34
-   ],
-   [
-    0.49,
-    0.32
-   ],
-   [
-    0.5,
-    0.28
-   ],
-   [
-    0.51,
-    0.26
-   ],
-   [
-    0.52,
-    0.26
-   ],
-   [
-    0.53,
-    0.24
-   ],
-   [
-    0.54,
-    0.22
-   ],
-   [
-    0.55,
-    0.22
-   ],
-   [
-    0.56,
-    0.18
-   ],
-   [
-    0.57,
-    0.18
-   ],
-   [
-    0.58,
-    0.18
-   ],
-   [
-    0.59,
-    0.18
-   ],
-   [
-    0.6,
-    0.18
-   ],
-   [
-    0.61,
-    0.16
-   ],
-   [
-    0.62,
-    0.16
-   ],
-   [
-    0.63,
-    0.16
-   ],
-   [
-    0.64,
-    0.16
-   ],
-   [
-    0.65,
-    0.16
-   ],
-   [
-    0.66,
-    0.16
-   ],
-   [
-    0.67,
-    0.16
-   ],
-   [
-    0.68,
-    0.16
-   ],
-   [
-    0.69,
-    0.16
-   ],
-   [
-    0.7,
-    0.16
-   ],
-   [
-    0.71,
-    0.16
-   ],
-   [
-    0.72,
-    0.16
-   ],
-   [
-    0.73,
-    0.16
-   ],
-   [
-    0.74,
-    0.16
-   ],
-   [
-    0.75,
-    0.16
-   ],
-   [
-    0.76,
-    0.14
-   ],
-   [
-    0.77,
-    0.14
-   ],
-   [
-    0.78,
-    0.14
-   ],
-   [
-    0.79,
-    0.14
-   ],
-   [
-    0.8,
-    0.12
-   ],
-   [
-    0.81,
-    0.12
-   ],
-   [
-    0.82,
-    0.12
-   ],
-   [
-    0.83,
-    0.12
-   ],
-   [
-    0.84,
-    0.12
-   ],
-   [
-    0.85,
-    0.12
-   ],
-   [
-    0.86,
-    0.12
-   ],
-   [
-    0.87,
-    0.12
-   ],
-   [
-    0.88,
-    0.12
-   ],
-   [
-    0.89,
-    0.12
-   ],
-   [
-    0.9,
-    0.1
-   ],
-   [
-    0.91,
-    0.04
-   ],
-   [
-    0.92,
-    0.04
-   ],
-   [
-    0.93,
-    0.04
-   ],
-   [
-    0.94,
-    0.04
-   ],
-   [
-    0.95,
-    0.04
-   ],
-   [
-    0.96,
-    0.04
-   ],
-   [
-    0.97,
-    0.04
-   ],
-   [
-    0.98,
-    0.04
-   ],
-   [
-    0.99,
-    0.04
-   ],
-   [
-    1,
-    0.04
-   ]
-  ],
-  "YIK0S5cp6tE": [
-   [
-    0.01,
-    1.118
-   ],
-   [
-    0.02,
-    1.126
-   ],
-   [
-    0.03,
-    1.128
-   ],
-   [
-    0.04,
-    1.121
-   ],
-   [
-    0.05,
-    1.118
-   ],
-   [
-    0.06,
-    1.118
-   ],
-   [
-    0.07,
-    1.116
-   ],
-   [
-    0.08,
-    1.113
-   ],
-   [
-    0.09,
-    1.113
-   ],
-   [
-    0.1,
-    1.104
-   ],
-   [
-    0.11,
-    1.109
-   ],
-   [
-    0.12,
-    1.109
-   ],
-   [
-    0.13,
-    1.104
-   ],
-   [
-    0.14,
-    1.097
-   ],
-   [
-    0.15,
-    1.063
-   ],
-   [
-    0.16,
-    1.019
-   ],
-   [
-    0.17,
-    0.993
-   ],
-   [
-    0.18,
-    0.983
-   ],
-   [
-    0.19,
-    0.959
-   ],
-   [
-    0.2,
-    0.952
-   ],
-   [
-    0.21,
-    0.947
-   ],
-   [
-    0.22,
-    0.925
-   ],
-   [
-    0.23,
-    0.903
-   ],
-   [
-    0.24,
-    0.884
-   ],
-   [
-    0.25,
-    0.87
-   ],
-   [
-    0.26,
-    0.841
-   ],
-   [
-    0.27,
-    0.814
-   ],
-   [
-    0.28,
-    0.799
-   ],
-   [
-    0.29,
-    0.758
-   ],
-   [
-    0.3,
-    0.722
-   ],
-   [
-    0.31,
-    0.691
-   ],
-   [
-    0.32,
-    0.669
-   ],
-   [
-    0.33,
-    0.642
-   ],
-   [
-    0.34,
-    0.626
-   ],
-   [
-    0.35,
-    0.618
-   ],
-   [
-    0.36,
-    0.614
-   ],
-   [
-    0.37,
-    0.606
-   ],
-   [
-    0.38,
-    0.604
-   ],
-   [
-    0.39,
-    0.604
-   ],
-   [
-    0.4,
-    0.604
-   ],
-   [
-    0.41,
-    0.604
-   ],
-   [
-    0.42,
-    0.604
-   ],
-   [
-    0.43,
-    0.599
-   ],
-   [
-    0.44,
-    0.597
-   ],
-   [
-    0.45,
-    0.589
-   ],
-   [
-    0.46,
-    0.587
-   ],
-   [
-    0.47,
-    0.58
-   ],
-   [
-    0.48,
-    0.58
-   ],
-   [
-    0.49,
-    0.575
-   ],
-   [
-    0.5,
-    0.57
-   ],
-   [
-    0.51,
-    0.563
-   ],
-   [
-    0.52,
-    0.56
-   ],
-   [
-    0.53,
-    0.551
-   ],
-   [
-    0.54,
-    0.536
-   ],
-   [
-    0.55,
-    0.531
-   ],
-   [
-    0.56,
-    0.527
-   ],
-   [
-    0.57,
-    0.515
-   ],
-   [
-    0.58,
-    0.519
-   ],
-   [
-    0.59,
-    0.502
-   ],
-   [
-    0.6,
-    0.495
-   ],
-   [
-    0.61,
-    0.49
-   ],
-   [
-    0.62,
-    0.481
-   ],
-   [
-    0.63,
-    0.476
-   ],
-   [
-    0.64,
-    0.473
-   ],
-   [
-    0.65,
-    0.471
-   ],
-   [
-    0.66,
-    0.461
-   ],
-   [
-    0.67,
-    0.454
-   ],
-   [
-    0.68,
-    0.437
-   ],
-   [
-    0.69,
-    0.403
-   ],
-   [
-    0.7,
-    0.387
-   ],
-   [
-    0.71,
-    0.372
-   ],
-   [
-    0.72,
-    0.345
-   ],
-   [
-    0.73,
-    0.331
-   ],
-   [
-    0.74,
-    0.314
-   ],
-   [
-    0.75,
-    0.299
-   ],
-   [
-    0.76,
-    0.29
-   ],
-   [
-    0.77,
-    0.278
-   ],
-   [
-    0.78,
-    0.271
-   ],
-   [
-    0.79,
-    0.263
-   ],
-   [
-    0.8,
-    0.266
-   ],
-   [
-    0.81,
-    0.259
-   ],
-   [
-    0.82,
-    0.251
-   ],
-   [
-    0.83,
-    0.249
-   ],
-   [
-    0.84,
-    0.222
-   ],
-   [
-    0.85,
-    0.213
-   ],
-   [
-    0.86,
-    0.196
-   ],
-   [
-    0.87,
-    0.188
-   ],
-   [
-    0.88,
-    0.174
-   ],
-   [
-    0.89,
-    0.164
-   ],
-   [
-    0.9,
-    0.159
-   ],
-   [
-    0.91,
-    0.159
-   ],
-   [
-    0.92,
-    0.155
-   ],
-   [
-    0.93,
-    0.155
-   ],
-   [
-    0.94,
-    0.15
-   ],
-   [
-    0.95,
-    0.145
-   ],
-   [
-    0.96,
-    0.145
-   ],
-   [
-    0.97,
-    0.142
-   ],
-   [
-    0.98,
-    0.138
-   ],
-   [
-    0.99,
-    0.138
-   ],
-   [
-    1,
-    0.092
-   ]
-  ],
-  "VZjDvgNgyOw": [
-   [
-    0.01,
-    1.048
-   ],
-   [
-    0.02,
-    1.045
-   ],
-   [
-    0.03,
-    1.043
-   ],
-   [
-    0.04,
-    1.04
-   ],
-   [
-    0.05,
-    1.038
-   ],
-   [
-    0.06,
-    1.034
-   ],
-   [
-    0.07,
-    1.033
-   ],
-   [
-    0.08,
-    1.031
-   ],
-   [
-    0.09,
-    1.031
-   ],
-   [
-    0.1,
-    1.031
-   ],
-   [
-    0.11,
-    1.01
-   ],
-   [
-    0.12,
-    0.995
-   ],
-   [
-    0.13,
-    0.981
-   ],
-   [
-    0.14,
-    0.96
-   ],
-   [
-    0.15,
-    0.934
-   ],
-   [
-    0.16,
-    0.912
-   ],
-   [
-    0.17,
-    0.855
-   ],
-   [
-    0.18,
-    0.748
-   ],
-   [
-    0.19,
-    0.712
-   ],
-   [
-    0.2,
-    0.665
-   ],
-   [
-    0.21,
-    0.638
-   ],
-   [
-    0.22,
-    0.605
-   ],
-   [
-    0.23,
-    0.581
-   ],
-   [
-    0.24,
-    0.553
-   ],
-   [
-    0.25,
-    0.54
-   ],
-   [
-    0.26,
-    0.519
-   ],
-   [
-    0.27,
-    0.5
-   ],
-   [
-    0.28,
-    0.478
-   ],
-   [
-    0.29,
-    0.459
-   ],
-   [
-    0.3,
-    0.447
-   ],
-   [
-    0.31,
-    0.424
-   ],
-   [
-    0.32,
-    0.405
-   ],
-   [
-    0.33,
-    0.388
-   ],
-   [
-    0.34,
-    0.369
-   ],
-   [
-    0.35,
-    0.355
-   ],
-   [
-    0.36,
-    0.328
-   ],
-   [
-    0.37,
-    0.314
-   ],
-   [
-    0.38,
-    0.302
-   ],
-   [
-    0.39,
-    0.295
-   ],
-   [
-    0.4,
-    0.295
-   ],
-   [
-    0.41,
-    0.279
-   ],
-   [
-    0.42,
-    0.269
-   ],
-   [
-    0.43,
-    0.267
-   ],
-   [
-    0.44,
-    0.267
-   ],
-   [
-    0.45,
-    0.264
-   ],
-   [
-    0.46,
-    0.264
-   ],
-   [
-    0.47,
-    0.262
-   ],
-   [
-    0.48,
-    0.259
-   ],
-   [
-    0.49,
-    0.259
-   ],
-   [
-    0.5,
-    0.257
-   ],
-   [
-    0.51,
-    0.252
-   ],
-   [
-    0.52,
-    0.25
-   ],
-   [
-    0.53,
-    0.25
-   ],
-   [
-    0.54,
-    0.248
-   ],
-   [
-    0.55,
-    0.245
-   ],
-   [
-    0.56,
-    0.238
-   ],
-   [
-    0.57,
-    0.233
-   ],
-   [
-    0.58,
-    0.233
-   ],
-   [
-    0.59,
-    0.231
-   ],
-   [
-    0.6,
-    0.229
-   ],
-   [
-    0.61,
-    0.226
-   ],
-   [
-    0.62,
-    0.219
-   ],
-   [
-    0.63,
-    0.214
-   ],
-   [
-    0.64,
-    0.212
-   ],
-   [
-    0.65,
-    0.203
-   ],
-   [
-    0.66,
-    0.2
-   ],
-   [
-    0.67,
-    0.197
-   ],
-   [
-    0.68,
-    0.197
-   ],
-   [
-    0.69,
-    0.195
-   ],
-   [
-    0.7,
-    0.197
-   ],
-   [
-    0.71,
-    0.198
-   ],
-   [
-    0.72,
-    0.198
-   ],
-   [
-    0.73,
-    0.2
-   ],
-   [
-    0.74,
-    0.197
-   ],
-   [
-    0.75,
-    0.197
-   ],
-   [
-    0.76,
-    0.195
-   ],
-   [
-    0.77,
-    0.195
-   ],
-   [
-    0.78,
-    0.195
-   ],
-   [
-    0.79,
-    0.197
-   ],
-   [
-    0.8,
-    0.195
-   ],
-   [
-    0.81,
-    0.195
-   ],
-   [
-    0.82,
-    0.195
-   ],
-   [
-    0.83,
-    0.191
-   ],
-   [
-    0.84,
-    0.191
-   ],
-   [
-    0.85,
-    0.186
-   ],
-   [
-    0.86,
-    0.179
-   ],
-   [
-    0.87,
-    0.171
-   ],
-   [
-    0.88,
-    0.145
-   ],
-   [
-    0.89,
-    0.131
-   ],
-   [
-    0.9,
-    0.105
-   ],
-   [
-    0.91,
-    0.088
-   ],
-   [
-    0.92,
-    0.078
-   ],
-   [
-    0.93,
-    0.074
-   ],
-   [
-    0.94,
-    0.067
-   ],
-   [
-    0.95,
-    0.064
-   ],
-   [
-    0.96,
-    0.06
-   ],
-   [
-    0.97,
-    0.059
-   ],
-   [
-    0.98,
-    0.053
-   ],
-   [
-    0.99,
-    0.043
-   ],
-   [
-    1,
-    0.043
-   ]
-  ]
- },
+ "retencao": {},
  "avisos": []
 }
