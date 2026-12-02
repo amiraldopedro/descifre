@@ -86,10 +86,15 @@
    "id": "s79",
    "criado": "2026-12-01T08:08:01+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-02T09:34:02+00:00",
+     "status": "agendado"
+    }
+   ],
    "tipo": "short",
    "titulo": "Por Que Você Demora Pra Responder Mensagem #shorts",
-   "descricao": "Efeito Zeigarnik (1927) e custo de resposta.\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Efeito Zeigarnik (1927) e custo de resposta.\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
    "tags": [
     "responder mensagem",
     "zeigarnik",
@@ -103,9 +108,11 @@
    "thumb_texto": {},
    "tema": "Demora pra responder",
    "duracao_s": 18,
-   "run": "46602900961",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602900961",
-   "status": "renderizado"
+   "run": "46851818861",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46851818861",
+   "status": "agendado",
+   "youtube_id": "5kgKsDRt4YA",
+   "agendado_para": "2026-12-13T16:00:00Z"
   },
   {
    "id": "s125",
@@ -5849,5 +5856,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-02T06:53:33+00:00"
+ "atualizado": "2026-12-02T09:34:03+00:00"
 }
