@@ -4,10 +4,15 @@
    "id": "s96",
    "criado": "2026-12-01T08:09:16+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-02T09:35:43+00:00",
+     "status": "agendado"
+    }
+   ],
    "tipo": "short",
    "titulo": "O Diário Mais Triste do Mundo #shorts",
-   "descricao": "Diário de Clive Wearing descrito em Wearing, Forever Today (2005).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Diário de Clive Wearing descrito em Wearing, Forever Today (2005).\n\nVídeo completo: https://youtu.be/x24NhwS9sPM\n\n#psicologia #curiosidades #shorts",
    "tags": [
     "clive wearing",
     "diário",
@@ -21,9 +26,11 @@
    "thumb_texto": {},
    "tema": "Clive: o diário",
    "duracao_s": 26,
-   "run": "46602909320",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602909320",
-   "status": "renderizado"
+   "run": "46851828746",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46851828746",
+   "status": "agendado",
+   "youtube_id": "c0nkf3XknII",
+   "agendado_para": "2026-12-19T11:00:00Z"
   },
   {
    "id": "s119",
@@ -5870,5 +5877,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-02T09:35:11+00:00"
+ "atualizado": "2026-12-02T09:35:43+00:00"
 }
