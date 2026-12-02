@@ -29,10 +29,15 @@
    "id": "s119",
    "criado": "2026-12-01T08:08:11+00:00",
    "notas": [],
-   "historico": [],
+   "historico": [
+    {
+     "quando": "2026-12-02T09:35:10+00:00",
+     "status": "agendado"
+    }
+   ],
    "tipo": "short",
    "titulo": "Pra Onde Vai o Que Você Ia Dizer #shorts",
-   "descricao": "Memória de trabalho e interferência (Baddeley, 2003).\n\nVídeo completo: [LINK DO VÍDEO]\n\n#psicologia #curiosidades #shorts",
+   "descricao": "Memória de trabalho e interferência (Baddeley, 2003).\n\nVídeo completo: https://youtu.be/i3l-e1W7cz8\n\n#psicologia #curiosidades #shorts",
    "tags": [
     "memória de trabalho",
     "esquecer",
@@ -45,9 +50,11 @@
    "thumb_texto": {},
    "tema": "Esquece o que ia dizer",
    "duracao_s": 18,
-   "run": "46602924574",
-   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602924574",
-   "status": "renderizado"
+   "run": "46851838951",
+   "download": "https://github.com/amiraldopedro/descifre/actions/runs/46851838951",
+   "status": "agendado",
+   "youtube_id": "Eg1ZJN9hwpI",
+   "agendado_para": "2026-12-26T22:30:00Z"
   },
   {
    "id": "s114",
@@ -5863,5 +5870,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-02T09:34:46+00:00"
+ "atualizado": "2026-12-02T09:35:11+00:00"
 }
