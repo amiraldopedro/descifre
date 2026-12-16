@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T04:18:08+00:00",
+ "atualizado": "2026-12-16T19:26:49+00:00",
  "canal": {
   "nome": "Descifre & Domine",
   "inscritos": 154,
-  "views": 57094,
-  "videos": 121,
+  "views": 59523,
+  "videos": 123,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
@@ -784,8 +784,8 @@
   },
   {
    "day": "2026-12-12",
-   "views": 3466,
-   "estimatedMinutesWatched": 486,
+   "views": 3457,
+   "estimatedMinutesWatched": 485,
    "subscribersGained": 11,
    "subscribersLost": 1,
    "likes": 79,
@@ -803,13 +803,35 @@
  ],
  "videos": [
   {
+   "youtube_id": "9fne5ohVxOY",
+   "titulo": "Ela Vive Com Metade do Cérebro #shorts",
+   "publicado": "2026-12-16T16:00:03Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 184,
+   "curtidas": 2,
+   "comentarios": 0,
+   "duracao": "PT29S"
+  },
+  {
+   "youtube_id": "2743E_J1Wnk",
+   "titulo": "O Que É o Déjà Vu, de Verdade #shorts",
+   "publicado": "2026-12-16T11:00:06Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 220,
+   "curtidas": 6,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
    "youtube_id": "81qIfBw4XUQ",
    "titulo": "Por Que Você Esquece o Nome na Hora #shorts",
    "publicado": "2026-12-15T22:30:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 644,
-   "curtidas": 6,
+   "views": 856,
+   "curtidas": 7,
    "comentarios": 0,
    "duracao": "PT17S"
   },
@@ -819,7 +841,7 @@
    "publicado": "2026-12-15T16:00:10Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 935,
+   "views": 931,
    "curtidas": 20,
    "comentarios": 0,
    "duracao": "PT20S"
@@ -830,8 +852,8 @@
    "publicado": "2026-12-15T11:00:03Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 103,
-   "curtidas": 2,
+   "views": 117,
+   "curtidas": 3,
    "comentarios": 0,
    "duracao": "PT18S"
   },
@@ -841,7 +863,7 @@
    "publicado": "2026-12-14T22:30:10Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 214,
+   "views": 247,
    "curtidas": 4,
    "comentarios": 0,
    "duracao": "PT24S"
@@ -852,7 +874,7 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S"
@@ -863,7 +885,7 @@
    "publicado": "2026-12-14T16:00:24Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 869,
+   "views": 914,
    "curtidas": 19,
    "comentarios": 0,
    "duracao": "PT31S"
@@ -874,7 +896,7 @@
    "publicado": "2026-12-14T11:00:05Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 778,
+   "views": 791,
    "curtidas": 3,
    "comentarios": 1,
    "duracao": "PT23S"
@@ -1569,26 +1591,15 @@
    "duracao": "PT24S"
   },
   {
-   "youtube_id": "TekOgeH_dgk",
-   "titulo": "Como Saber Se um Sorriso É Falso #shorts",
-   "publicado": "2026-12-01T08:05:40Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-30T22:30:00Z",
-   "views": 0,
-   "curtidas": 0,
+   "youtube_id": "2743E_J1Wnk",
+   "titulo": "O Que É o Déjà Vu, de Verdade #shorts",
+   "publicado": "2026-12-16T11:00:06Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 220,
+   "curtidas": 6,
    "comentarios": 0,
-   "duracao": "PT18S"
-  },
-  {
-   "youtube_id": "Lt5JCiBl8R8",
-   "titulo": "Teste: Você Sente a Dor Dos Outros? #shorts",
-   "publicado": "2026-12-01T08:05:39Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-31T11:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT21S"
+   "duracao": "PT24S"
   },
   {
    "youtube_id": "81qIfBw4XUQ",
@@ -1596,8 +1607,8 @@
    "publicado": "2026-12-15T22:30:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 644,
-   "curtidas": 6,
+   "views": 856,
+   "curtidas": 7,
    "comentarios": 0,
    "duracao": "PT17S"
   },
@@ -1607,8 +1618,8 @@
    "publicado": "2026-12-15T11:00:03Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 105,
-   "curtidas": 2,
+   "views": 117,
+   "curtidas": 3,
    "comentarios": 0,
    "duracao": "PT18S"
   },
@@ -1618,7 +1629,7 @@
    "publicado": "2026-12-14T22:30:10Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 173,
+   "views": 247,
    "curtidas": 4,
    "comentarios": 0,
    "duracao": "PT24S"
@@ -1629,7 +1640,7 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S"
@@ -1640,7 +1651,7 @@
    "publicado": "2026-12-14T16:00:24Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 869,
+   "views": 914,
    "curtidas": 19,
    "comentarios": 0,
    "duracao": "PT31S"
@@ -1651,7 +1662,7 @@
    "publicado": "2026-12-14T11:00:05Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 778,
+   "views": 791,
    "curtidas": 3,
    "comentarios": 1,
    "duracao": "PT23S"
@@ -2242,17 +2253,6 @@
    "likes": 7,
    "comments": 0,
    "shares": 0
-  },
-  {
-   "youtube_id": "2743E_J1Wnk",
-   "titulo": "O Que É o Déjà Vu, de Verdade #shorts",
-   "publicado": "2026-12-01T08:03:03Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-16T11:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT24S"
   },
   {
    "youtube_id": "xWEw_W4kamc",
@@ -4064,12 +4064,12 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 41203,
-   "estimatedMinutesWatched": 6980
+   "views": 41193,
+   "estimatedMinutesWatched": 6979
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1603,
+   "views": 1604,
    "estimatedMinutesWatched": 1306
   },
   {
@@ -4248,409 +4248,6 @@
    "subscribersGained": 12
   }
  ],
- "retencao": {
-  "Ri4JH6s3WaQ": [
-   [
-    0.01,
-    1.263
-   ],
-   [
-    0.02,
-    1.267
-   ],
-   [
-    0.03,
-    1.26
-   ],
-   [
-    0.04,
-    1.25
-   ],
-   [
-    0.05,
-    1.248
-   ],
-   [
-    0.06,
-    1.237
-   ],
-   [
-    0.07,
-    1.235
-   ],
-   [
-    0.08,
-    1.231
-   ],
-   [
-    0.09,
-    1.223
-   ],
-   [
-    0.1,
-    1.221
-   ],
-   [
-    0.11,
-    1.216
-   ],
-   [
-    0.12,
-    1.21
-   ],
-   [
-    0.13,
-    1.208
-   ],
-   [
-    0.14,
-    1.198
-   ],
-   [
-    0.15,
-    1.198
-   ],
-   [
-    0.16,
-    1.195
-   ],
-   [
-    0.17,
-    1.189
-   ],
-   [
-    0.18,
-    1.187
-   ],
-   [
-    0.19,
-    1.183
-   ],
-   [
-    0.2,
-    1.181
-   ],
-   [
-    0.21,
-    1.168
-   ],
-   [
-    0.22,
-    1.145
-   ],
-   [
-    0.23,
-    1.099
-   ],
-   [
-    0.24,
-    1.086
-   ],
-   [
-    0.25,
-    1.061
-   ],
-   [
-    0.26,
-    1.027
-   ],
-   [
-    0.27,
-    1.002
-   ],
-   [
-    0.28,
-    0.981
-   ],
-   [
-    0.29,
-    0.956
-   ],
-   [
-    0.3,
-    0.933
-   ],
-   [
-    0.31,
-    0.908
-   ],
-   [
-    0.32,
-    0.897
-   ],
-   [
-    0.33,
-    0.872
-   ],
-   [
-    0.34,
-    0.859
-   ],
-   [
-    0.35,
-    0.838
-   ],
-   [
-    0.36,
-    0.817
-   ],
-   [
-    0.37,
-    0.79
-   ],
-   [
-    0.38,
-    0.758
-   ],
-   [
-    0.39,
-    0.733
-   ],
-   [
-    0.4,
-    0.716
-   ],
-   [
-    0.41,
-    0.689
-   ],
-   [
-    0.42,
-    0.664
-   ],
-   [
-    0.43,
-    0.632
-   ],
-   [
-    0.44,
-    0.626
-   ],
-   [
-    0.45,
-    0.605
-   ],
-   [
-    0.46,
-    0.588
-   ],
-   [
-    0.47,
-    0.574
-   ],
-   [
-    0.48,
-    0.563
-   ],
-   [
-    0.49,
-    0.555
-   ],
-   [
-    0.5,
-    0.544
-   ],
-   [
-    0.51,
-    0.527
-   ],
-   [
-    0.52,
-    0.513
-   ],
-   [
-    0.53,
-    0.498
-   ],
-   [
-    0.54,
-    0.483
-   ],
-   [
-    0.55,
-    0.479
-   ],
-   [
-    0.56,
-    0.469
-   ],
-   [
-    0.57,
-    0.462
-   ],
-   [
-    0.58,
-    0.456
-   ],
-   [
-    0.59,
-    0.454
-   ],
-   [
-    0.6,
-    0.448
-   ],
-   [
-    0.61,
-    0.443
-   ],
-   [
-    0.62,
-    0.437
-   ],
-   [
-    0.63,
-    0.422
-   ],
-   [
-    0.64,
-    0.418
-   ],
-   [
-    0.65,
-    0.41
-   ],
-   [
-    0.66,
-    0.408
-   ],
-   [
-    0.67,
-    0.399
-   ],
-   [
-    0.68,
-    0.397
-   ],
-   [
-    0.69,
-    0.391
-   ],
-   [
-    0.7,
-    0.391
-   ],
-   [
-    0.71,
-    0.387
-   ],
-   [
-    0.72,
-    0.387
-   ],
-   [
-    0.73,
-    0.382
-   ],
-   [
-    0.74,
-    0.378
-   ],
-   [
-    0.75,
-    0.378
-   ],
-   [
-    0.76,
-    0.374
-   ],
-   [
-    0.77,
-    0.37
-   ],
-   [
-    0.78,
-    0.363
-   ],
-   [
-    0.79,
-    0.363
-   ],
-   [
-    0.8,
-    0.359
-   ],
-   [
-    0.81,
-    0.355
-   ],
-   [
-    0.82,
-    0.345
-   ],
-   [
-    0.83,
-    0.338
-   ],
-   [
-    0.84,
-    0.332
-   ],
-   [
-    0.85,
-    0.33
-   ],
-   [
-    0.86,
-    0.326
-   ],
-   [
-    0.87,
-    0.321
-   ],
-   [
-    0.88,
-    0.311
-   ],
-   [
-    0.89,
-    0.311
-   ],
-   [
-    0.9,
-    0.3
-   ],
-   [
-    0.91,
-    0.296
-   ],
-   [
-    0.92,
-    0.288
-   ],
-   [
-    0.93,
-    0.281
-   ],
-   [
-    0.94,
-    0.281
-   ],
-   [
-    0.95,
-    0.281
-   ],
-   [
-    0.96,
-    0.277
-   ],
-   [
-    0.97,
-    0.279
-   ],
-   [
-    0.98,
-    0.279
-   ],
-   [
-    0.99,
-    0.277
-   ],
-   [
-    1,
-    0.277
-   ]
-  ]
- },
+ "retencao": {},
  "avisos": []
 }
