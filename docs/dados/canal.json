@@ -1,22 +1,13 @@
 {
- "atualizado": "2026-12-20T15:14:42+00:00",
+ "atualizado": "2026-12-21T18:55:11+00:00",
  "canal": {
   "nome": "Descifre & Domine",
-  "inscritos": 164,
-  "views": 63330,
-  "videos": 136,
+  "inscritos": 168,
+  "views": 65910,
+  "videos": 141,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
-  {
-   "day": "2026-09-21",
-   "views": 15,
-   "estimatedMinutesWatched": 55,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "likes": 0,
-   "comments": 0
-  },
   {
    "day": "2026-09-22",
    "views": 27,
@@ -784,7 +775,7 @@
   },
   {
    "day": "2026-12-16",
-   "views": 1041,
+   "views": 1040,
    "estimatedMinutesWatched": 139,
    "subscribersGained": 1,
    "subscribersLost": 1,
@@ -799,17 +790,81 @@
    "subscribersLost": 0,
    "likes": 3,
    "comments": 0
+  },
+  {
+   "day": "2026-12-18",
+   "views": 117,
+   "estimatedMinutesWatched": 49,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "likes": 0,
+   "comments": 0
   }
  ],
  "videos": [
+  {
+   "youtube_id": "9vBu6i6KBWE",
+   "titulo": "Por Que Você Ensaia Conversa no Chuveiro #shorts",
+   "publicado": "2026-12-21T16:00:18Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 72,
+   "curtidas": 4,
+   "comentarios": 0,
+   "duracao": "PT20S"
+  },
+  {
+   "youtube_id": "Zq7NZgG3nOQ",
+   "titulo": "A Dor Não Está no Seu Dedo #shorts",
+   "publicado": "2026-12-21T11:00:12Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 851,
+   "curtidas": 21,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "IY9KqB9sbZE",
+   "titulo": "Por Que Domingo à Noite Dá Angústia #shorts",
+   "publicado": "2026-12-20T22:30:33Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 881,
+   "curtidas": 13,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "FqWHjQ94YTw",
+   "titulo": "E Se Você Não Sentisse Dor Nenhuma? (Insensibilidade Congênita à Dor)",
+   "publicado": "2026-12-20T21:00:04Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT9M18S"
+  },
+  {
+   "youtube_id": "7X2zjav-zls",
+   "titulo": "Ela Nasceu Sem Sentir Dor (Não É Superpoder) #shorts",
+   "publicado": "2026-12-20T16:00:02Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 863,
+   "curtidas": 15,
+   "comentarios": 0,
+   "duracao": "PT30S"
+  },
   {
    "youtube_id": "V9boM94cW5E",
    "titulo": "O Experimento da Multidão Olhando Pra Cima #shorts",
    "publicado": "2026-12-20T11:00:31Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 456,
-   "curtidas": 15,
+   "views": 993,
+   "curtidas": 17,
    "comentarios": 0,
    "duracao": "PT20S"
   },
@@ -819,8 +874,8 @@
    "publicado": "2026-12-19T22:30:37Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 948,
-   "curtidas": 14,
+   "views": 997,
+   "curtidas": 17,
    "comentarios": 0,
    "duracao": "PT17S"
   },
@@ -830,8 +885,8 @@
    "publicado": "2026-12-19T16:00:27Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 950,
-   "curtidas": 15,
+   "views": 1002,
+   "curtidas": 17,
    "comentarios": 1,
    "duracao": "PT21S"
   },
@@ -841,7 +896,7 @@
    "publicado": "2026-12-19T11:00:02Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 67,
+   "views": 84,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT25S"
@@ -852,10 +907,17 @@
    "publicado": "2026-12-18T22:30:09Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 114,
+   "views": 6,
    "curtidas": 2,
    "comentarios": 1,
-   "duracao": "PT19S"
+   "duracao": "PT19S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "x24NhwS9sPM",
@@ -863,10 +925,17 @@
    "publicado": "2026-12-18T21:00:23Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT10M31S"
+   "duracao": "PT10M31S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 54,
+   "averageViewPercentage": 8.69,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "PXUYevOmSmQ",
@@ -874,7 +943,7 @@
    "publicado": "2026-12-18T16:00:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 4,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT37S"
@@ -885,10 +954,17 @@
    "publicado": "2026-12-18T11:00:21Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 57,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT19S"
+   "duracao": "PT19S",
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 104.54999999999998,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "xbjQodOcmdE",
@@ -896,13 +972,13 @@
    "publicado": "2026-12-17T22:30:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 48,
+   "views": 54,
    "curtidas": 2,
    "comentarios": 0,
    "duracao": "PT20S",
    "estimatedMinutesWatched": 5,
    "averageViewDuration": 11,
-   "averageViewPercentage": 58.67,
+   "averageViewPercentage": 59.260000000000005,
    "subscribersGained": 0,
    "likes": 2,
    "comments": 0,
@@ -914,13 +990,13 @@
    "publicado": "2026-12-17T16:00:35Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 44,
+   "views": 64,
    "curtidas": 4,
    "comentarios": 0,
    "duracao": "PT19S",
-   "estimatedMinutesWatched": 4,
+   "estimatedMinutesWatched": 7,
    "averageViewDuration": 10,
-   "averageViewPercentage": 53.239999999999995,
+   "averageViewPercentage": 56.87,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -932,13 +1008,13 @@
    "publicado": "2026-12-17T11:00:09Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 20,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT24S",
    "estimatedMinutesWatched": 2,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 63.080000000000005,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 55.91,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -986,13 +1062,13 @@
    "publicado": "2026-12-16T16:00:03Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 507,
+   "views": 513,
    "curtidas": 4,
    "comentarios": 0,
    "duracao": "PT29S",
    "estimatedMinutesWatched": 53,
    "averageViewDuration": 13,
-   "averageViewPercentage": 45.36,
+   "averageViewPercentage": 45.15,
    "subscribersGained": 0,
    "likes": 4,
    "comments": 0,
@@ -1004,13 +1080,13 @@
    "publicado": "2026-12-16T11:00:06Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 344,
+   "views": 348,
    "curtidas": 5,
    "comentarios": 0,
    "duracao": "PT24S",
-   "estimatedMinutesWatched": 35,
+   "estimatedMinutesWatched": 36,
    "averageViewDuration": 12,
-   "averageViewPercentage": 52.66,
+   "averageViewPercentage": 53.05,
    "subscribersGained": 1,
    "likes": 6,
    "comments": 0,
@@ -1166,13 +1242,13 @@
    "publicado": "2026-12-13T16:00:36Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 694,
+   "views": 695,
    "curtidas": 4,
    "comentarios": 0,
    "duracao": "PT17S",
    "estimatedMinutesWatched": 58,
    "averageViewDuration": 10,
-   "averageViewPercentage": 62.01,
+   "averageViewPercentage": 61.82,
    "subscribersGained": 1,
    "likes": 4,
    "comments": 0,
@@ -1346,7 +1422,7 @@
    "publicado": "2026-12-10T21:00:17Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M40S",
@@ -1550,94 +1626,15 @@
    "shares": 0
   },
   {
-   "youtube_id": "d-70LHDAz-A",
-   "titulo": "Eles Voltavam Calmos. E Vazios. #shorts",
-   "publicado": "2026-12-07T11:00:11Z",
+   "youtube_id": "FqWHjQ94YTw",
+   "titulo": "E Se Você Não Sentisse Dor Nenhuma? (Insensibilidade Congênita à Dor)",
+   "publicado": "2026-12-20T21:00:04Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 656,
-   "curtidas": 21,
-   "comentarios": 0,
-   "duracao": "PT28S",
-   "estimatedMinutesWatched": 85,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 55.69,
-   "subscribersGained": 1,
-   "likes": 21,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "i4qBrmGl3D4",
-   "titulo": "Por Que Você Treme Quando Tá Quase Dormindo #shorts",
-   "publicado": "2026-12-06T22:30:28Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 1354,
-   "curtidas": 34,
-   "comentarios": 0,
-   "duracao": "PT27S",
-   "estimatedMinutesWatched": 493,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 92.84,
-   "subscribersGained": 0,
-   "likes": 34,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "t_UcOf55zcI",
-   "titulo": "E Se Fizessem Uma Lobotomia em Você? A Cirurgia Que Ganhou o Nobel",
-   "publicado": "2026-12-06T21:00:28Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 11,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT12M2S",
-   "estimatedMinutesWatched": 62,
-   "averageViewDuration": 418,
-   "averageViewPercentage": 57.91,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "YNqKa30FgoU",
-   "titulo": "A Fila do Lado Não Anda Mais Rápido (Seu Cérebro Mente) #shorts",
-   "publicado": "2026-12-06T16:00:34Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 906,
-   "curtidas": 8,
-   "comentarios": 0,
-   "duracao": "PT16S",
-   "estimatedMinutesWatched": 94,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 72.15,
-   "subscribersGained": 0,
-   "likes": 8,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "Q1phIskN0kY",
-   "titulo": "E Se Você Fosse Nikola Tesla? Como Funcionaria a Sua Cabeça",
-   "publicado": "2026-12-04T21:00:40Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT11M39S",
-   "estimatedMinutesWatched": 7,
-   "averageViewDuration": 93,
-   "averageViewPercentage": 13.44,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
+   "duracao": "PT9M18S"
   },
   {
    "youtube_id": "x24NhwS9sPM",
@@ -1645,10 +1642,17 @@
    "publicado": "2026-12-18T21:00:23Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT10M31S"
+   "duracao": "PT10M31S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 54,
+   "averageViewPercentage": 8.69,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "EienjWkVpWA",
@@ -1674,13 +1678,13 @@
    "publicado": "2026-12-16T11:00:06Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 344,
+   "views": 348,
    "curtidas": 5,
    "comentarios": 0,
    "duracao": "PT24S",
-   "estimatedMinutesWatched": 35,
+   "estimatedMinutesWatched": 36,
    "averageViewDuration": 12,
-   "averageViewPercentage": 52.66,
+   "averageViewPercentage": 53.05,
    "subscribersGained": 1,
    "likes": 6,
    "comments": 0,
@@ -1962,7 +1966,7 @@
    "publicado": "2026-12-10T21:00:17Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M40S",
@@ -2207,7 +2211,7 @@
    "publicado": "2026-12-06T21:00:28Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT12M2S",
@@ -2424,17 +2428,6 @@
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M8S"
-  },
-  {
-   "youtube_id": "FqWHjQ94YTw",
-   "titulo": "E Se Você Não Sentisse Dor Nenhuma? (Insensibilidade Congênita à Dor)",
-   "publicado": "2026-12-01T07:37:39Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-20T21:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT9M18S"
   },
   {
    "youtube_id": "hGkjT2cL4IQ",
@@ -3062,7 +3055,7 @@
    "publicado": "2026-11-19T11:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1039,
+   "views": 1040,
    "curtidas": 44,
    "comentarios": 2,
    "duracao": "PT41S",
@@ -3793,13 +3786,13 @@
    "publicado": "2025-10-15T13:01:22Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 4250,
+   "views": 4266,
    "curtidas": 114,
    "comentarios": 5,
    "duracao": "PT15M59S",
-   "estimatedMinutesWatched": 17324,
+   "estimatedMinutesWatched": 17360,
    "averageViewDuration": 356,
-   "averageViewPercentage": 37.14,
+   "averageViewPercentage": 37.12,
    "subscribersGained": 43,
    "likes": 114,
    "comments": 3,
@@ -4169,33 +4162,33 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 39897,
+   "views": 39885,
    "estimatedMinutesWatched": 6186
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1620,
-   "estimatedMinutesWatched": 1264
+   "views": 1604,
+   "estimatedMinutesWatched": 1209
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 328,
-   "estimatedMinutesWatched": 501
+   "views": 308,
+   "estimatedMinutesWatched": 491
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 164,
-   "estimatedMinutesWatched": 710
+   "views": 142,
+   "estimatedMinutesWatched": 670
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 122,
+   "views": 120,
    "estimatedMinutesWatched": 37
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 113,
-   "estimatedMinutesWatched": 243
+   "views": 112,
+   "estimatedMinutesWatched": 239
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -4204,8 +4197,8 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 22,
-   "estimatedMinutesWatched": 59
+   "views": 19,
+   "estimatedMinutesWatched": 51
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
@@ -4214,8 +4207,8 @@
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 3,
-   "estimatedMinutesWatched": 16
+   "views": 4,
+   "estimatedMinutesWatched": 28
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
@@ -4226,7 +4219,7 @@
  "paises": [
   {
    "country": "BR",
-   "views": 37918
+   "views": 37829
   },
   {
    "country": "PT",
@@ -4342,15 +4335,15 @@
   },
   {
    "creatorContentType": "shorts",
-   "views": 41269,
-   "estimatedMinutesWatched": 6448,
+   "views": 41255,
+   "estimatedMinutesWatched": 6447,
    "subscribersGained": 72
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 1040,
-   "estimatedMinutesWatched": 2589,
-   "subscribersGained": 11
+   "views": 979,
+   "estimatedMinutesWatched": 2484,
+   "subscribersGained": 10
   }
  ],
  "retencao": {},
