@@ -1,22 +1,13 @@
 {
- "atualizado": "2026-12-22T16:43:17+00:00",
+ "atualizado": "2026-12-23T16:35:50+00:00",
  "canal": {
   "nome": "Descifre & Domine",
-  "inscritos": 171,
-  "views": 67589,
-  "videos": 144,
+  "inscritos": 175,
+  "views": 71170,
+  "videos": 148,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
-  {
-   "day": "2026-09-23",
-   "views": 19,
-   "estimatedMinutesWatched": 110,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "likes": 0,
-   "comments": 0
-  },
   {
    "day": "2026-09-24",
    "views": 18,
@@ -784,8 +775,8 @@
   },
   {
    "day": "2026-12-18",
-   "views": 117,
-   "estimatedMinutesWatched": 49,
+   "views": 115,
+   "estimatedMinutesWatched": 48,
    "subscribersGained": 0,
    "subscribersLost": 0,
    "likes": 0,
@@ -799,17 +790,70 @@
    "subscribersLost": 3,
    "likes": 34,
    "comments": 2
+  },
+  {
+   "day": "2026-12-20",
+   "views": 2581,
+   "estimatedMinutesWatched": 386,
+   "subscribersGained": 4,
+   "subscribersLost": 2,
+   "likes": 43,
+   "comments": 0
   }
  ],
  "videos": [
+  {
+   "youtube_id": "-yVzTmNB9mA",
+   "titulo": "O Celular Vibrou no Bolso. Não Vibrou. #shorts",
+   "publicado": "2026-12-23T16:00:18Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT24S"
+  },
+  {
+   "youtube_id": "3xVYLCGPZyg",
+   "titulo": "Teste: Você Tem Cegueira Para Rostos? #shorts",
+   "publicado": "2026-12-23T11:00:17Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 82,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT25S"
+  },
+  {
+   "youtube_id": "VjK_sRPBh1c",
+   "titulo": "Por Que Você Sente Vergonha Alheia #shorts",
+   "publicado": "2026-12-22T22:30:14Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 901,
+   "curtidas": 29,
+   "comentarios": 0,
+   "duracao": "PT18S"
+  },
+  {
+   "youtube_id": "hGkjT2cL4IQ",
+   "titulo": "E Se Você Não Reconhecesse Nenhum Rosto, Nem o da Sua Mãe? (Prosopagnosia)",
+   "publicado": "2026-12-22T21:00:10Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT8M51S"
+  },
   {
    "youtube_id": "aqrlLBibEkk",
    "titulo": "Ele Não Reconhece o Próprio Rosto no Espelho #shorts",
    "publicado": "2026-12-22T16:00:05Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 0,
-   "curtidas": 0,
+   "views": 914,
+   "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT32S"
   },
@@ -819,7 +863,7 @@
    "publicado": "2026-12-22T11:00:16Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1031,
+   "views": 1167,
    "curtidas": 9,
    "comentarios": 0,
    "duracao": "PT19S"
@@ -830,8 +874,8 @@
    "publicado": "2026-12-21T22:30:31Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 79,
-   "curtidas": 1,
+   "views": 111,
+   "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT15S"
   },
@@ -841,8 +885,8 @@
    "publicado": "2026-12-21T16:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 582,
-   "curtidas": 15,
+   "views": 892,
+   "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT20S"
   },
@@ -852,7 +896,7 @@
    "publicado": "2026-12-21T11:00:12Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 944,
+   "views": 985,
    "curtidas": 21,
    "comentarios": 0,
    "duracao": "PT25S"
@@ -863,10 +907,17 @@
    "publicado": "2026-12-20T22:30:33Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 961,
+   "views": 608,
    "curtidas": 13,
    "comentarios": 0,
-   "duracao": "PT18S"
+   "duracao": "PT18S",
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 127.56,
+   "subscribersGained": 0,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "FqWHjQ94YTw",
@@ -877,7 +928,14 @@
    "views": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT9M18S"
+   "duracao": "PT9M18S",
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 557,
+   "averageViewPercentage": 99.84,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "7X2zjav-zls",
@@ -885,10 +943,17 @@
    "publicado": "2026-12-20T16:00:02Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 990,
+   "views": 858,
    "curtidas": 21,
    "comentarios": 0,
-   "duracao": "PT30S"
+   "duracao": "PT30S",
+   "estimatedMinutesWatched": 84,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 50.55,
+   "subscribersGained": 3,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "V9boM94cW5E",
@@ -899,7 +964,14 @@
    "views": 993,
    "curtidas": 17,
    "comentarios": 0,
-   "duracao": "PT20S"
+   "duracao": "PT20S",
+   "estimatedMinutesWatched": 118,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 61.53999999999999,
+   "subscribersGained": 0,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "fgl_n608eDE",
@@ -907,15 +979,15 @@
    "publicado": "2026-12-19T22:30:37Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 948,
+   "views": 978,
    "curtidas": 17,
    "comentarios": 0,
    "duracao": "PT17S",
-   "estimatedMinutesWatched": 70,
+   "estimatedMinutesWatched": 72,
    "averageViewDuration": 8,
-   "averageViewPercentage": 48.56,
+   "averageViewPercentage": 48.77,
    "subscribersGained": 2,
-   "likes": 14,
+   "likes": 15,
    "comments": 0,
    "shares": 0
   },
@@ -925,7 +997,7 @@
    "publicado": "2026-12-19T16:00:27Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 945,
+   "views": 946,
    "curtidas": 17,
    "comentarios": 1,
    "duracao": "PT21S",
@@ -943,13 +1015,13 @@
    "publicado": "2026-12-19T11:00:02Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 65,
+   "views": 86,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT25S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 42.81,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 47.34,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -961,15 +1033,15 @@
    "publicado": "2026-12-18T22:30:09Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 110,
+   "views": 146,
    "curtidas": 2,
    "comentarios": 1,
    "duracao": "PT19S",
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 47.24,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 56.99999999999999,
    "subscribersGained": 1,
-   "likes": 1,
+   "likes": 2,
    "comments": 1,
    "shares": 0
   },
@@ -979,13 +1051,13 @@
    "publicado": "2026-12-18T21:00:23Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M31S",
-   "estimatedMinutesWatched": 29,
-   "averageViewDuration": 145,
-   "averageViewPercentage": 23.04,
+   "estimatedMinutesWatched": 33,
+   "averageViewDuration": 140,
+   "averageViewPercentage": 22.25,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1015,13 +1087,13 @@
    "publicado": "2026-12-18T11:00:21Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 57,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT19S",
    "estimatedMinutesWatched": 7,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 98.86,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 93.42,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1149,7 +1221,7 @@
    "averageViewDuration": 12,
    "averageViewPercentage": 52.81,
    "subscribersGained": 1,
-   "likes": 6,
+   "likes": 5,
    "comments": 0,
    "shares": 0
   },
@@ -1231,13 +1303,13 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S",
-   "estimatedMinutesWatched": 35,
-   "averageViewDuration": 159,
-   "averageViewPercentage": 24.64,
+   "estimatedMinutesWatched": 46,
+   "averageViewDuration": 193,
+   "averageViewPercentage": 29.969999999999995,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1568,69 +1640,15 @@
    "shares": 1
   },
   {
-   "youtube_id": "NYAysoOHunk",
-   "titulo": "Ele Nunca Lembrava de Treinar, Mas Melhorava #shorts",
-   "publicado": "2026-12-09T11:00:21Z",
+   "youtube_id": "hGkjT2cL4IQ",
+   "titulo": "E Se Você Não Reconhecesse Nenhum Rosto, Nem o da Sua Mãe? (Prosopagnosia)",
+   "publicado": "2026-12-22T21:00:10Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 953,
-   "curtidas": 20,
-   "comentarios": 0,
-   "duracao": "PT30S",
-   "estimatedMinutesWatched": 108,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 40.38,
-   "subscribersGained": 2,
-   "likes": 20,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "hOiyOP7KEyo",
-   "titulo": "Cochilo de 20 Minutos ou de 1 Hora? #shorts",
-   "publicado": "2026-12-08T22:30:03Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 780,
-   "curtidas": 13,
-   "comentarios": 0,
-   "duracao": "PT25S",
-   "estimatedMinutesWatched": 77,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 57.34,
-   "subscribersGained": 1,
-   "likes": 13,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "SsHYlcIWBqY",
-   "titulo": "E Se Você Nunca Mais Guardasse Uma Lembrança? (O Caso H.M.)",
-   "publicado": "2026-12-08T21:00:04Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT11M10S"
-  },
-  {
-   "youtube_id": "frBYJMJn4io",
-   "titulo": "O Homem Que Não Guardou Uma Lembrança em 55 Anos #shorts",
-   "publicado": "2026-12-08T16:00:17Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 433,
-   "curtidas": 11,
-   "comentarios": 0,
-   "duracao": "PT32S",
-   "estimatedMinutesWatched": 59,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 56.50999999999999,
-   "subscribersGained": 0,
-   "likes": 11,
-   "comments": 0,
-   "shares": 0
+   "duracao": "PT8M51S"
   },
   {
    "youtube_id": "FqWHjQ94YTw",
@@ -1641,7 +1659,14 @@
    "views": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT9M18S"
+   "duracao": "PT9M18S",
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 557,
+   "averageViewPercentage": 99.84,
+   "subscribersGained": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "x24NhwS9sPM",
@@ -1649,13 +1674,13 @@
    "publicado": "2026-12-18T21:00:23Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M31S",
-   "estimatedMinutesWatched": 29,
-   "averageViewDuration": 145,
-   "averageViewPercentage": 23.04,
+   "estimatedMinutesWatched": 33,
+   "averageViewDuration": 140,
+   "averageViewPercentage": 22.25,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1693,7 +1718,7 @@
    "averageViewDuration": 12,
    "averageViewPercentage": 52.81,
    "subscribersGained": 1,
-   "likes": 6,
+   "likes": 5,
    "comments": 0,
    "shares": 0
   },
@@ -1757,13 +1782,13 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S",
-   "estimatedMinutesWatched": 35,
-   "averageViewDuration": 159,
-   "averageViewPercentage": 24.64,
+   "estimatedMinutesWatched": 46,
+   "averageViewDuration": 193,
+   "averageViewPercentage": 29.969999999999995,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -2218,7 +2243,7 @@
    "publicado": "2026-12-06T21:00:28Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 12,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT12M2S",
@@ -2437,17 +2462,6 @@
    "duracao": "PT10M8S"
   },
   {
-   "youtube_id": "hGkjT2cL4IQ",
-   "titulo": "E Se Você Não Reconhecesse Nenhum Rosto, Nem o da Sua Mãe? (Prosopagnosia)",
-   "publicado": "2026-12-01T07:36:34Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-22T21:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT8M51S"
-  },
-  {
    "youtube_id": "ya6uJUejF40",
    "titulo": "Por Que Você Acorda às 3 da Manhã #shorts",
    "publicado": "2026-12-01T05:50:23Z",
@@ -2637,7 +2651,7 @@
    "publicado": "2026-11-26T14:45:00Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 979,
+   "views": 980,
    "curtidas": 22,
    "comentarios": 0,
    "duracao": "PT43S",
@@ -3062,7 +3076,7 @@
    "publicado": "2026-11-19T11:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1040,
+   "views": 1039,
    "curtidas": 44,
    "comentarios": 2,
    "duracao": "PT41S",
@@ -3152,7 +3166,7 @@
    "publicado": "2026-11-18T13:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT4M9S",
@@ -3415,7 +3429,7 @@
    "publicado": "2026-11-18T13:00:01Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT4M9S",
@@ -3793,13 +3807,13 @@
    "publicado": "2025-10-15T13:01:22Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 4288,
+   "views": 4310,
    "curtidas": 114,
    "comentarios": 5,
    "duracao": "PT15M59S",
-   "estimatedMinutesWatched": 17429,
+   "estimatedMinutesWatched": 17491,
    "averageViewDuration": 356,
-   "averageViewPercentage": 37.14,
+   "averageViewPercentage": 37.15,
    "subscribersGained": 43,
    "likes": 114,
    "comments": 3,
@@ -4169,33 +4183,33 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 41293,
-   "estimatedMinutesWatched": 6320
+   "views": 42414,
+   "estimatedMinutesWatched": 6401
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1626,
-   "estimatedMinutesWatched": 1221
+   "views": 1625,
+   "estimatedMinutesWatched": 1240
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 302,
-   "estimatedMinutesWatched": 482
+   "views": 265,
+   "estimatedMinutesWatched": 443
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 147,
-   "estimatedMinutesWatched": 689
+   "views": 136,
+   "estimatedMinutesWatched": 657
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 123,
+   "views": 120,
    "estimatedMinutesWatched": 37
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 111,
-   "estimatedMinutesWatched": 229
+   "views": 109,
+   "estimatedMinutesWatched": 217
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -4204,8 +4218,8 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 16,
-   "estimatedMinutesWatched": 49
+   "views": 14,
+   "estimatedMinutesWatched": 33
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
@@ -4226,23 +4240,27 @@
  "paises": [
   {
    "country": "BR",
-   "views": 39124
+   "views": 39998
   },
   {
    "country": "PT",
-   "views": 1304
+   "views": 1325
   },
   {
    "country": "MX",
-   "views": 201
+   "views": 227
   },
   {
    "country": "AO",
-   "views": 133
+   "views": 154
   },
   {
    "country": "US",
    "views": 86
+  },
+  {
+   "country": "AR",
+   "views": 44
   },
   {
    "country": "MZ",
@@ -4253,10 +4271,6 @@
    "views": 17
   },
   {
-   "country": "AR",
-   "views": 15
-  },
-  {
    "country": "ES",
    "views": 0
   }
@@ -4265,12 +4279,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 11.2
+   "viewerPercentage": 11.1
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 14.3
+   "viewerPercentage": 14.2
   },
   {
    "ageGroup": "age18-24",
@@ -4280,12 +4294,12 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 4.4
+   "viewerPercentage": 4.5
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 11.6
+   "viewerPercentage": 11.7
   },
   {
    "ageGroup": "age25-34",
@@ -4315,7 +4329,7 @@
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 1.4
+   "viewerPercentage": 1.3
   },
   {
    "ageGroup": "age55-64",
@@ -4330,7 +4344,7 @@
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.4
   }
  ],
  "tipo_conteudo": [
@@ -4338,18 +4352,18 @@
    "creatorContentType": "creatorContentTypeUnspecified",
    "views": 0,
    "estimatedMinutesWatched": 0,
-   "subscribersGained": 4
+   "subscribersGained": 5
   },
   {
    "creatorContentType": "shorts",
-   "views": 42681,
-   "estimatedMinutesWatched": 6583,
-   "subscribersGained": 83
+   "views": 43824,
+   "estimatedMinutesWatched": 6663,
+   "subscribersGained": 84
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 981,
-   "estimatedMinutesWatched": 2494,
+   "views": 921,
+   "estimatedMinutesWatched": 2414,
    "subscribersGained": 10
   }
  ],
