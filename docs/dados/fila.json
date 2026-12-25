@@ -35,7 +35,7 @@
    "status": "publicado",
    "youtube_id": "c0nkf3XknII",
    "agendado_para": "2026-12-19T11:00:00Z",
-   "views": 85,
+   "views": 84,
    "publicado_em": "2026-12-19T11:00:02Z"
   },
   {
@@ -78,6 +78,10 @@
     {
      "quando": "2026-12-01T08:08:09+00:00",
      "status": "agendado"
+    },
+    {
+     "quando": "2026-12-25T16:33:37+00:00",
+     "status": "publicado"
     }
    ],
    "tipo": "short",
@@ -98,10 +102,11 @@
    "duracao_s": 17,
    "run": "46602916710",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46602916710",
-   "status": "agendado",
+   "status": "publicado",
    "youtube_id": "oKjpv5QWaOA",
    "agendado_para": "2026-12-25T11:00:00Z",
-   "views": 0
+   "views": 0,
+   "publicado_em": "2026-12-25T11:00:15Z"
   },
   {
    "id": "s79",
@@ -138,7 +143,7 @@
    "status": "publicado",
    "youtube_id": "5kgKsDRt4YA",
    "agendado_para": "2026-12-13T16:00:00Z",
-   "views": 696,
+   "views": 697,
    "publicado_em": "2026-12-13T16:00:36Z"
   },
   {
@@ -672,7 +677,7 @@
    "status": "publicado",
    "youtube_id": "84yR0gilRmA",
    "agendado_para": "2026-12-24T16:00:00Z",
-   "views": 0,
+   "views": 892,
    "publicado_em": "2026-12-24T16:00:09Z"
   },
   {
@@ -776,7 +781,7 @@
    "status": "publicado",
    "youtube_id": "-yVzTmNB9mA",
    "agendado_para": "2026-12-23T16:00:00Z",
-   "views": 879,
+   "views": 1001,
    "publicado_em": "2026-12-23T16:00:18Z"
   },
   {
@@ -846,7 +851,7 @@
    "status": "publicado",
    "youtube_id": "IY9KqB9sbZE",
    "agendado_para": "2026-12-20T22:30:00Z",
-   "views": 921,
+   "views": 959,
    "publicado_em": "2026-12-20T22:30:33Z"
   },
   {
@@ -890,6 +895,10 @@
     {
      "quando": "2026-12-01T08:04:59+00:00",
      "status": "agendado"
+    },
+    {
+     "quando": "2026-12-25T16:33:37+00:00",
+     "status": "publicado"
     }
    ],
    "tipo": "short",
@@ -909,10 +918,11 @@
    "duracao_s": 15,
    "run": "46601117831",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601117831",
-   "status": "agendado",
+   "status": "publicado",
    "youtube_id": "x3QKVww7cKI",
    "agendado_para": "2026-12-25T16:00:00Z",
-   "views": 0
+   "views": 0,
+   "publicado_em": "2026-12-25T16:00:15Z"
   },
   {
    "id": "s113",
@@ -922,6 +932,10 @@
     {
      "quando": "2026-12-01T08:04:53+00:00",
      "status": "agendado"
+    },
+    {
+     "quando": "2026-12-25T16:33:37+00:00",
+     "status": "publicado"
     }
    ],
    "tipo": "short",
@@ -942,10 +956,11 @@
    "duracao_s": 20,
    "run": "46601100901",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601100901",
-   "status": "agendado",
+   "status": "publicado",
    "youtube_id": "ugex5INFpQo",
    "agendado_para": "2026-12-24T22:30:00Z",
-   "views": 0
+   "views": 974,
+   "publicado_em": "2026-12-24T22:30:39Z"
   },
   {
    "id": "s111",
@@ -982,7 +997,7 @@
    "status": "publicado",
    "youtube_id": "vWALTacASiA",
    "agendado_para": "2026-12-24T11:00:00Z",
-   "views": 790,
+   "views": 1076,
    "publicado_em": "2026-12-24T11:00:39Z"
   },
   {
@@ -1020,7 +1035,7 @@
    "status": "publicado",
    "youtube_id": "aqrlLBibEkk",
    "agendado_para": "2026-12-22T16:00:00Z",
-   "views": 998,
+   "views": 910,
    "publicado_em": "2026-12-22T16:00:05Z"
   },
   {
@@ -1058,7 +1073,7 @@
    "status": "publicado",
    "youtube_id": "XQF1vitDBpE",
    "agendado_para": "2026-12-22T11:00:00Z",
-   "views": 1175,
+   "views": 1164,
    "publicado_em": "2026-12-22T11:00:16Z"
   },
   {
@@ -1096,7 +1111,7 @@
    "status": "publicado",
    "youtube_id": "ffVic5tw_a8",
    "agendado_para": "2026-12-23T22:30:00Z",
-   "views": 930,
+   "views": 964,
    "publicado_em": "2026-12-23T22:30:08Z"
   },
   {
@@ -1134,7 +1149,7 @@
    "status": "publicado",
    "youtube_id": "VjK_sRPBh1c",
    "agendado_para": "2026-12-22T22:30:00Z",
-   "views": 963,
+   "views": 590,
    "publicado_em": "2026-12-22T22:30:14Z"
   },
   {
@@ -1172,7 +1187,7 @@
    "status": "publicado",
    "youtube_id": "9vBu6i6KBWE",
    "agendado_para": "2026-12-21T16:00:00Z",
-   "views": 229,
+   "views": 897,
    "publicado_em": "2026-12-21T16:00:18Z"
   },
   {
@@ -1210,7 +1225,7 @@
    "status": "publicado",
    "youtube_id": "Zq7NZgG3nOQ",
    "agendado_para": "2026-12-21T11:00:00Z",
-   "views": 946,
+   "views": 949,
    "publicado_em": "2026-12-21T11:00:12Z"
   },
   {
@@ -1323,7 +1338,7 @@
    "status": "publicado",
    "youtube_id": "3xVYLCGPZyg",
    "agendado_para": "2026-12-23T11:00:00Z",
-   "views": 167,
+   "views": 191,
    "publicado_em": "2026-12-23T11:00:17Z"
   },
   {
@@ -1437,7 +1452,7 @@
    "status": "publicado",
    "youtube_id": "bgxj2vg2-bs",
    "agendado_para": "2026-12-21T22:30:00Z",
-   "views": 69,
+   "views": 112,
    "publicado_em": "2026-12-21T22:30:31Z"
   },
   {
@@ -1588,7 +1603,7 @@
    "status": "publicado",
    "youtube_id": "7X2zjav-zls",
    "agendado_para": "2026-12-20T16:00:00Z",
-   "views": 900,
+   "views": 990,
    "publicado_em": "2026-12-20T16:00:02Z"
   },
   {
@@ -1816,7 +1831,7 @@
    "status": "publicado",
    "youtube_id": "uuTciinw1E8",
    "agendado_para": "2026-12-14T16:00:00Z",
-   "views": 924,
+   "views": 925,
    "publicado_em": "2026-12-14T16:00:24Z"
   },
   {
@@ -2728,7 +2743,7 @@
    "status": "publicado",
    "youtube_id": "frBYJMJn4io",
    "agendado_para": "2026-12-08T16:00:00Z",
-   "views": 433,
+   "views": 434,
    "publicado_em": "2026-12-08T16:00:17Z"
   },
   {
@@ -2896,6 +2911,10 @@
     {
      "quando": "2026-12-01T07:39:43+00:00",
      "status": "agendado"
+    },
+    {
+     "quando": "2026-12-25T16:33:37+00:00",
+     "status": "publicado"
     }
    ],
    "tipo": "longo",
@@ -2923,10 +2942,11 @@
    "duracao_s": 610,
    "run": "46597595454",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46597595454",
-   "status": "agendado",
+   "status": "publicado",
    "youtube_id": "7nCiogLNQWw",
    "agendado_para": "2026-12-24T21:00:00Z",
-   "views": 0
+   "views": 0,
+   "publicado_em": "2026-12-24T21:00:16Z"
   },
   {
    "id": "019",
@@ -3998,7 +4018,7 @@
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46578955391",
    "status": "publicado",
    "youtube_id": "RYw3im8XpDU",
-   "views": 783,
+   "views": 785,
    "publicado_em": "2026-12-01T05:05:27Z"
   },
   {
@@ -4603,7 +4623,7 @@
    "status": "publicado",
    "youtube_id": "uMVo2VJRggI",
    "agendado_para": "2026-11-19T11:00:00Z",
-   "views": 1039,
+   "views": 1040,
    "publicado_em": "2026-11-19T11:00:01Z"
   },
   {
@@ -5997,7 +6017,7 @@
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/42874117282",
    "status": "publicado",
    "youtube_id": "zuFiW7qSO7Y",
-   "views": 51,
+   "views": 52,
    "agendado_para": "2026-11-18T13:00:00Z",
    "publicado_em": "2026-11-18T13:00:01Z"
   },
@@ -6244,5 +6264,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-24T16:28:45+00:00"
+ "atualizado": "2026-12-25T16:33:37+00:00"
 }
