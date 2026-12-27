@@ -1,22 +1,13 @@
 {
- "atualizado": "2026-12-26T15:40:59+00:00",
+ "atualizado": "2026-12-27T16:08:39+00:00",
  "canal": {
   "nome": "Descifre & Domine",
-  "inscritos": 181,
-  "views": 76885,
-  "videos": 157,
+  "inscritos": 187,
+  "views": 80197,
+  "videos": 162,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
-  {
-   "day": "2026-09-27",
-   "views": 33,
-   "estimatedMinutesWatched": 194,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "likes": 0,
-   "comments": 0
-  },
   {
    "day": "2026-09-28",
    "views": 40,
@@ -784,8 +775,8 @@
   },
   {
    "day": "2026-12-22",
-   "views": 3546,
-   "estimatedMinutesWatched": 446,
+   "views": 3539,
+   "estimatedMinutesWatched": 445,
    "subscribersGained": 7,
    "subscribersLost": 2,
    "likes": 57,
@@ -799,17 +790,81 @@
    "subscribersLost": 0,
    "likes": 41,
    "comments": 0
+  },
+  {
+   "day": "2026-12-24",
+   "views": 3448,
+   "estimatedMinutesWatched": 445,
+   "subscribersGained": 3,
+   "subscribersLost": 0,
+   "likes": 76,
+   "comments": 2
   }
  ],
  "videos": [
+  {
+   "youtube_id": "u8X6UHf2rWE",
+   "titulo": "Procrastinar Não É Preguiça #shorts",
+   "publicado": "2026-12-27T16:00:39Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT21S"
+  },
+  {
+   "youtube_id": "yby42QPHfdw",
+   "titulo": "A Epidemia de Risada de 1962 #shorts",
+   "publicado": "2026-12-27T11:00:19Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 112,
+   "curtidas": 3,
+   "comentarios": 0,
+   "duracao": "PT22S"
+  },
+  {
+   "youtube_id": "Eg1ZJN9hwpI",
+   "titulo": "Pra Onde Vai o Que Você Ia Dizer #shorts",
+   "publicado": "2026-12-26T22:30:04Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 74,
+   "curtidas": 1,
+   "comentarios": 0,
+   "duracao": "PT17S"
+  },
+  {
+   "youtube_id": "e29XTwpjwpU",
+   "titulo": "E Se Você Dançasse Sem Conseguir Parar? (A Praga da Dança de 1518)",
+   "publicado": "2026-12-26T21:00:30Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT10M20S"
+  },
+  {
+   "youtube_id": "Gzo0MVKG6JY",
+   "titulo": "A Cidade Que Dançou Até Morrer (1518) #shorts",
+   "publicado": "2026-12-26T16:00:26Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 898,
+   "curtidas": 24,
+   "comentarios": 0,
+   "duracao": "PT35S"
+  },
   {
    "youtube_id": "qwOtPkzm6uc",
    "titulo": "Você Mente Pra Si Mesmo Todo Dia #shorts",
    "publicado": "2026-12-26T11:00:28Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 338,
-   "curtidas": 11,
+   "views": 899,
+   "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT18S"
   },
@@ -819,7 +874,7 @@
    "publicado": "2026-12-25T22:30:07Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1170,
+   "views": 1286,
    "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT19S"
@@ -852,10 +907,17 @@
    "publicado": "2026-12-24T22:30:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1014,
+   "views": 941,
    "curtidas": 28,
    "comentarios": 0,
-   "duracao": "PT19S"
+   "duracao": "PT19S",
+   "estimatedMinutesWatched": 102,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 60.33,
+   "subscribersGained": 1,
+   "likes": 26,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "7nCiogLNQWw",
@@ -874,10 +936,17 @@
    "publicado": "2026-12-24T16:00:09Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1039,
-   "curtidas": 20,
+   "views": 891,
+   "curtidas": 19,
    "comentarios": 1,
-   "duracao": "PT33S"
+   "duracao": "PT33S",
+   "estimatedMinutesWatched": 111,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 41.22,
+   "subscribersGained": 2,
+   "likes": 18,
+   "comments": 1,
+   "shares": 1
   },
   {
    "youtube_id": "vWALTacASiA",
@@ -885,10 +954,17 @@
    "publicado": "2026-12-24T11:00:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1086,
-   "curtidas": 27,
+   "views": 1064,
+   "curtidas": 28,
    "comentarios": 1,
-   "duracao": "PT19S"
+   "duracao": "PT19S",
+   "estimatedMinutesWatched": 131,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 58.84,
+   "subscribersGained": 0,
+   "likes": 26,
+   "comments": 1,
+   "shares": 0
   },
   {
    "youtube_id": "ffVic5tw_a8",
@@ -896,15 +972,15 @@
    "publicado": "2026-12-23T22:30:08Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 606,
+   "views": 966,
    "curtidas": 11,
    "comentarios": 0,
    "duracao": "PT21S",
-   "estimatedMinutesWatched": 49,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 43.98,
+   "estimatedMinutesWatched": 89,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 49.9,
    "subscribersGained": 0,
-   "likes": 8,
+   "likes": 11,
    "comments": 0,
    "shares": 0
   },
@@ -914,15 +990,15 @@
    "publicado": "2026-12-23T16:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 880,
+   "views": 913,
    "curtidas": 21,
    "comentarios": 0,
    "duracao": "PT24S",
-   "estimatedMinutesWatched": 76,
+   "estimatedMinutesWatched": 79,
    "averageViewDuration": 10,
-   "averageViewPercentage": 43.63,
+   "averageViewPercentage": 43.61,
    "subscribersGained": 0,
-   "likes": 18,
+   "likes": 19,
    "comments": 0,
    "shares": 0
   },
@@ -932,13 +1008,13 @@
    "publicado": "2026-12-23T11:00:17Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 149,
+   "views": 189,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT25S",
-   "estimatedMinutesWatched": 9,
+   "estimatedMinutesWatched": 11,
    "averageViewDuration": 9,
-   "averageViewPercentage": 36.97,
+   "averageViewPercentage": 37.5,
    "subscribersGained": 0,
    "likes": 1,
    "comments": 0,
@@ -956,9 +1032,9 @@
    "duracao": "PT18S",
    "estimatedMinutesWatched": 130,
    "averageViewDuration": 14,
-   "averageViewPercentage": 82.96,
+   "averageViewPercentage": 82.76,
    "subscribersGained": 4,
-   "likes": 32,
+   "likes": 33,
    "comments": 0,
    "shares": 0
   },
@@ -986,15 +1062,15 @@
    "publicado": "2026-12-22T16:00:05Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 928,
+   "views": 1002,
    "curtidas": 19,
    "comentarios": 0,
    "duracao": "PT32S",
-   "estimatedMinutesWatched": 96,
-   "averageViewDuration": 11,
-   "averageViewPercentage": 37.18,
+   "estimatedMinutesWatched": 115,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 38.97,
    "subscribersGained": 2,
-   "likes": 17,
+   "likes": 19,
    "comments": 0,
    "shares": 0
   },
@@ -1004,13 +1080,13 @@
    "publicado": "2026-12-22T11:00:16Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1174,
+   "views": 1196,
    "curtidas": 9,
    "comentarios": 0,
    "duracao": "PT19S",
-   "estimatedMinutesWatched": 137,
+   "estimatedMinutesWatched": 141,
    "averageViewDuration": 11,
-   "averageViewPercentage": 58.17,
+   "averageViewPercentage": 58.37,
    "subscribersGained": 1,
    "likes": 9,
    "comments": 0,
@@ -1022,7 +1098,7 @@
    "publicado": "2026-12-21T22:30:31Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 110,
+   "views": 109,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT15S",
@@ -1046,7 +1122,7 @@
    "duracao": "PT20S",
    "estimatedMinutesWatched": 75,
    "averageViewDuration": 11,
-   "averageViewPercentage": 55.71,
+   "averageViewPercentage": 55.60000000000001,
    "subscribersGained": 2,
    "likes": 16,
    "comments": 0,
@@ -1472,7 +1548,7 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S",
@@ -1557,94 +1633,15 @@
    "shares": 1
   },
   {
-   "youtube_id": "_qEj0H1yoDk",
-   "titulo": "A Idade Depois da Qual o Cérebro Não Aprende Igual #shorts",
-   "publicado": "2026-12-13T11:00:37Z",
+   "youtube_id": "e29XTwpjwpU",
+   "titulo": "E Se Você Dançasse Sem Conseguir Parar? (A Praga da Dança de 1518)",
+   "publicado": "2026-12-26T21:00:30Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1107,
-   "curtidas": 33,
-   "comentarios": 0,
-   "duracao": "PT29S",
-   "estimatedMinutesWatched": 189,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 57.78,
-   "subscribersGained": 0,
-   "likes": 33,
-   "comments": 0,
-   "shares": 1
-  },
-  {
-   "youtube_id": "0Dh1I2ygwIU",
-   "titulo": "Por Que Você Não Consegue Parar de Rolar o Feed #shorts",
-   "publicado": "2026-12-12T22:30:34Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 973,
-   "curtidas": 15,
-   "comentarios": 0,
-   "duracao": "PT22S",
-   "estimatedMinutesWatched": 90,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 45.6,
-   "subscribersGained": 3,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "rUEnzaAeeVk",
-   "titulo": "E Se Você Fosse Criado no Escuro Até os 16 Anos? (Kaspar Hauser)",
-   "publicado": "2026-12-12T21:00:31Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 35,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT11M26S",
-   "estimatedMinutesWatched": 14,
-   "averageViewDuration": 74,
-   "averageViewPercentage": 10.81,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "FUNgZrZ8j7Y",
-   "titulo": "O Menino Que Cresceu no Escuro #shorts",
-   "publicado": "2026-12-12T16:00:37Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 1137,
-   "curtidas": 24,
-   "comentarios": 0,
-   "duracao": "PT34S",
-   "estimatedMinutesWatched": 172,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 49.78,
-   "subscribersGained": 5,
-   "likes": 24,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "G0EoWpgOgi0",
-   "titulo": "Por Que o Tempo Passa Mais Rápido Com a Idade #shorts",
-   "publicado": "2026-12-12T11:00:33Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 1096,
-   "curtidas": 32,
-   "comentarios": 0,
-   "duracao": "PT24S",
-   "estimatedMinutesWatched": 153,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 59.19,
-   "subscribersGained": 2,
-   "likes": 32,
-   "comments": 0,
-   "shares": 1
+   "duracao": "PT10M20S"
   },
   {
    "youtube_id": "7nCiogLNQWw",
@@ -1807,7 +1804,7 @@
    "publicado": "2026-12-14T21:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M46S",
@@ -2186,7 +2183,7 @@
    "averageViewDuration": 13,
    "averageViewPercentage": 60.91,
    "subscribersGained": 2,
-   "likes": 31,
+   "likes": 30,
    "comments": 0,
    "shares": 0
   },
@@ -2250,7 +2247,7 @@
    "publicado": "2026-12-06T22:30:28Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1355,
+   "views": 1356,
    "curtidas": 34,
    "comentarios": 0,
    "duracao": "PT27S",
@@ -2465,17 +2462,6 @@
    "duracao": "PT9M34S"
   },
   {
-   "youtube_id": "e29XTwpjwpU",
-   "titulo": "E Se Você Dançasse Sem Conseguir Parar? (A Praga da Dança de 1518)",
-   "publicado": "2026-12-01T07:41:55Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-26T21:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT10M20S"
-  },
-  {
    "youtube_id": "ya6uJUejF40",
    "titulo": "Por Que Você Acorda às 3 da Manhã #shorts",
    "publicado": "2026-12-01T05:50:23Z",
@@ -2575,7 +2561,7 @@
    "publicado": "2026-12-01T05:05:27Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 785,
+   "views": 786,
    "curtidas": 4,
    "comentarios": 2,
    "duracao": "PT20S",
@@ -3821,13 +3807,13 @@
    "publicado": "2025-10-15T13:01:22Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 4365,
+   "views": 4378,
    "curtidas": 115,
    "comentarios": 5,
    "duracao": "PT15M59S",
-   "estimatedMinutesWatched": 17698,
-   "averageViewDuration": 357,
-   "averageViewPercentage": 37.23,
+   "estimatedMinutesWatched": 17728,
+   "averageViewDuration": 356,
+   "averageViewPercentage": 37.22,
    "subscribersGained": 43,
    "likes": 114,
    "comments": 3,
@@ -4197,33 +4183,33 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 44692,
-   "estimatedMinutesWatched": 6145
+   "views": 47835,
+   "estimatedMinutesWatched": 6507
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1699,
-   "estimatedMinutesWatched": 1278
+   "views": 1762,
+   "estimatedMinutesWatched": 1250
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 201,
-   "estimatedMinutesWatched": 371
+   "views": 175,
+   "estimatedMinutesWatched": 312
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 113,
+   "estimatedMinutesWatched": 202
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 113,
+   "views": 112,
    "estimatedMinutesWatched": 36
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 106,
-   "estimatedMinutesWatched": 493
-  },
-  {
-   "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 106,
-   "estimatedMinutesWatched": 200
+   "views": 100,
+   "estimatedMinutesWatched": 475
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -4232,8 +4218,8 @@
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 15,
-   "estimatedMinutesWatched": 30
+   "views": 17,
+   "estimatedMinutesWatched": 31
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -4254,23 +4240,23 @@
  "paises": [
   {
    "country": "BR",
-   "views": 42201
+   "views": 45092
   },
   {
    "country": "PT",
-   "views": 1348
+   "views": 1454
   },
   {
    "country": "MX",
-   "views": 222
+   "views": 242
   },
   {
    "country": "AO",
-   "views": 145
+   "views": 181
   },
   {
    "country": "US",
-   "views": 61
+   "views": 80
   },
   {
    "country": "AR",
@@ -4293,12 +4279,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 11.5
+   "viewerPercentage": 11.6
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 14
+   "viewerPercentage": 13.9
   },
   {
    "ageGroup": "age18-24",
@@ -4308,27 +4294,27 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 4.4
+   "viewerPercentage": 4.5
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 11.9
+   "viewerPercentage": 12.1
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 11.5
+   "viewerPercentage": 11.4
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 15
+   "viewerPercentage": 14.9
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.8
+   "viewerPercentage": 12.7
   },
   {
    "ageGroup": "age45-54",
@@ -4343,7 +4329,7 @@
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 1.5
+   "viewerPercentage": 1.6
   },
   {
    "ageGroup": "age55-64",
@@ -4353,12 +4339,12 @@
   {
    "ageGroup": "age65-",
    "gender": "female",
-   "viewerPercentage": 0.9
+   "viewerPercentage": 0.8
   },
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.4
   }
  ],
  "tipo_conteudo": [
@@ -4370,15 +4356,15 @@
   },
   {
    "creatorContentType": "shorts",
-   "views": 46158,
-   "estimatedMinutesWatched": 6401,
-   "subscribersGained": 80
+   "views": 49380,
+   "estimatedMinutesWatched": 6770,
+   "subscribersGained": 83
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 811,
-   "estimatedMinutesWatched": 2180,
-   "subscribersGained": 7
+   "views": 771,
+   "estimatedMinutesWatched": 2070,
+   "subscribersGained": 6
   }
  ],
  "retencao": {},
