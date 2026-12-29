@@ -1,22 +1,13 @@
 {
- "atualizado": "2026-12-28T20:00:36+00:00",
+ "atualizado": "2026-12-29T17:14:04+00:00",
  "canal": {
   "nome": "Descifre & Domine",
-  "inscritos": 196,
-  "views": 82803,
-  "videos": 165,
+  "inscritos": 195,
+  "views": 86048,
+  "videos": 169,
   "foto": "https://yt3.ggpht.com/7Icg6egJLFOFwkgsi62NDeasvlxROJNTG4xwD9zW3QXpBDFZXnp9fRwoogERz3lbiCJG8mkHuH0=s88-c-k-c0x00ffffff-no-rj"
  },
  "por_dia": [
-  {
-   "day": "2026-09-29",
-   "views": 25,
-   "estimatedMinutesWatched": 111,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "likes": 1,
-   "comments": 0
-  },
   {
    "day": "2026-09-30",
    "views": 14,
@@ -799,16 +790,69 @@
    "subscribersLost": 1,
    "likes": 24,
    "comments": 0
+  },
+  {
+   "day": "2026-12-26",
+   "views": 2025,
+   "estimatedMinutesWatched": 303,
+   "subscribersGained": 8,
+   "subscribersLost": 3,
+   "likes": 43,
+   "comments": 0
   }
  ],
  "videos": [
+  {
+   "youtube_id": "WMg2zv5R1Dk",
+   "titulo": "Por Que Choro de Bebê Incomoda Tanto #shorts",
+   "publicado": "2026-12-29T16:00:29Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT23S"
+  },
+  {
+   "youtube_id": "H7epOUuNfeQ",
+   "titulo": "Duas Pessoas Dentro de Uma Cabeça #shorts",
+   "publicado": "2026-12-29T11:00:36Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 88,
+   "curtidas": 1,
+   "comentarios": 0,
+   "duracao": "PT16S"
+  },
+  {
+   "youtube_id": "IlULP_u_hd4",
+   "titulo": "Por Que Você Balança o Pé Sem Perceber #shorts",
+   "publicado": "2026-12-28T22:30:32Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 635,
+   "curtidas": 2,
+   "comentarios": 0,
+   "duracao": "PT15S"
+  },
+  {
+   "youtube_id": "HJX8xDZsS1k",
+   "titulo": "E Se a Sua Mão Tivesse Vontade Própria? (Síndrome da Mão Alheia)",
+   "publicado": "2026-12-28T21:00:35Z",
+   "privacidade": "public",
+   "agendado_para": null,
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "duracao": "PT9M34S"
+  },
   {
    "youtube_id": "Tg-tcVxSkVU",
    "titulo": "A Mão Dele Tem Vontade Própria #shorts",
    "publicado": "2026-12-28T16:00:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 674,
+   "views": 902,
    "curtidas": 9,
    "comentarios": 0,
    "duracao": "PT27S"
@@ -819,8 +863,8 @@
    "publicado": "2026-12-28T11:00:36Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1017,
-   "curtidas": 24,
+   "views": 1033,
+   "curtidas": 22,
    "comentarios": 0,
    "duracao": "PT22S"
   },
@@ -830,8 +874,8 @@
    "publicado": "2026-12-27T22:30:19Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1206,
-   "curtidas": 34,
+   "views": 1249,
+   "curtidas": 35,
    "comentarios": 1,
    "duracao": "PT21S"
   },
@@ -841,8 +885,8 @@
    "publicado": "2026-12-27T16:00:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 832,
-   "curtidas": 24,
+   "views": 920,
+   "curtidas": 25,
    "comentarios": 0,
    "duracao": "PT21S"
   },
@@ -852,7 +896,7 @@
    "publicado": "2026-12-27T11:00:19Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 303,
+   "views": 406,
    "curtidas": 6,
    "comentarios": 0,
    "duracao": "PT22S"
@@ -863,10 +907,17 @@
    "publicado": "2026-12-26T22:30:04Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 379,
+   "views": 59,
    "curtidas": 4,
    "comentarios": 0,
-   "duracao": "PT17S"
+   "duracao": "PT17S",
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 49.11,
+   "subscribersGained": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "e29XTwpjwpU",
@@ -885,10 +936,17 @@
    "publicado": "2026-12-26T16:00:26Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 990,
+   "views": 900,
    "curtidas": 26,
    "comentarios": 0,
-   "duracao": "PT35S"
+   "duracao": "PT35S",
+   "estimatedMinutesWatched": 128,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 41.19,
+   "subscribersGained": 6,
+   "likes": 24,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "qwOtPkzm6uc",
@@ -896,10 +954,17 @@
    "publicado": "2026-12-26T11:00:28Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1017,
+   "views": 895,
    "curtidas": 19,
    "comentarios": 0,
-   "duracao": "PT18S"
+   "duracao": "PT18S",
+   "estimatedMinutesWatched": 78,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 55.96,
+   "subscribersGained": 2,
+   "likes": 17,
+   "comments": 0,
+   "shares": 0
   },
   {
    "youtube_id": "xPPuXDv0c7M",
@@ -907,13 +972,13 @@
    "publicado": "2026-12-25T22:30:07Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1158,
+   "views": 1286,
    "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT19S",
-   "estimatedMinutesWatched": 137,
+   "estimatedMinutesWatched": 153,
    "averageViewDuration": 13,
-   "averageViewPercentage": 69.74,
+   "averageViewPercentage": 69.3,
    "subscribersGained": 3,
    "likes": 16,
    "comments": 0,
@@ -943,7 +1008,7 @@
    "publicado": "2026-12-25T11:00:15Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT16S"
@@ -954,15 +1019,15 @@
    "publicado": "2026-12-24T22:30:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1012,
+   "views": 1013,
    "curtidas": 28,
    "comentarios": 0,
    "duracao": "PT19S",
    "estimatedMinutesWatched": 113,
    "averageViewDuration": 11,
-   "averageViewPercentage": 61.15999999999999,
+   "averageViewPercentage": 61.11,
    "subscribersGained": 1,
-   "likes": 27,
+   "likes": 28,
    "comments": 0,
    "shares": 0
   },
@@ -991,7 +1056,7 @@
    "averageViewDuration": 13,
    "averageViewPercentage": 41.02,
    "subscribersGained": 2,
-   "likes": 20,
+   "likes": 19,
    "comments": 1,
    "shares": 1
   },
@@ -1001,15 +1066,15 @@
    "publicado": "2026-12-24T11:00:39Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1088,
+   "views": 1095,
    "curtidas": 29,
    "comentarios": 1,
    "duracao": "PT19S",
    "estimatedMinutesWatched": 134,
    "averageViewDuration": 11,
-   "averageViewPercentage": 58.75,
+   "averageViewPercentage": 58.68,
    "subscribersGained": 0,
-   "likes": 27,
+   "likes": 28,
    "comments": 1,
    "shares": 0
   },
@@ -1037,7 +1102,7 @@
    "publicado": "2026-12-23T16:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1001,
+   "views": 1000,
    "curtidas": 21,
    "comentarios": 0,
    "duracao": "PT24S",
@@ -1055,7 +1120,7 @@
    "publicado": "2026-12-23T11:00:17Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 192,
+   "views": 191,
    "curtidas": 1,
    "comentarios": 0,
    "duracao": "PT25S",
@@ -1073,7 +1138,7 @@
    "publicado": "2026-12-22T22:30:14Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 967,
+   "views": 968,
    "curtidas": 33,
    "comentarios": 0,
    "duracao": "PT18S",
@@ -1109,7 +1174,7 @@
    "publicado": "2026-12-22T16:00:05Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1001,
+   "views": 999,
    "curtidas": 19,
    "comentarios": 0,
    "duracao": "PT32S",
@@ -1127,13 +1192,13 @@
    "publicado": "2026-12-22T11:00:16Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1205,
+   "views": 1206,
    "curtidas": 9,
    "comentarios": 0,
    "duracao": "PT19S",
    "estimatedMinutesWatched": 142,
    "averageViewDuration": 11,
-   "averageViewPercentage": 58.24,
+   "averageViewPercentage": 58.19,
    "subscribersGained": 1,
    "likes": 9,
    "comments": 0,
@@ -1145,13 +1210,13 @@
    "publicado": "2026-12-21T22:30:31Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 109,
+   "views": 110,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT15S",
    "estimatedMinutesWatched": 5,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 68.2,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 65.61,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1163,13 +1228,13 @@
    "publicado": "2026-12-21T16:00:18Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 895,
+   "views": 896,
    "curtidas": 16,
    "comentarios": 0,
    "duracao": "PT20S",
    "estimatedMinutesWatched": 75,
    "averageViewDuration": 11,
-   "averageViewPercentage": 55.60000000000001,
+   "averageViewPercentage": 55.50999999999999,
    "subscribersGained": 2,
    "likes": 16,
    "comments": 0,
@@ -1181,13 +1246,13 @@
    "publicado": "2026-12-21T11:00:12Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 986,
+   "views": 987,
    "curtidas": 21,
    "comentarios": 0,
    "duracao": "PT25S",
    "estimatedMinutesWatched": 92,
    "averageViewDuration": 10,
-   "averageViewPercentage": 42.49,
+   "averageViewPercentage": 42.61,
    "subscribersGained": 1,
    "likes": 21,
    "comments": 0,
@@ -1199,7 +1264,7 @@
    "publicado": "2026-12-20T22:30:33Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 961,
+   "views": 962,
    "curtidas": 13,
    "comentarios": 0,
    "duracao": "PT18S",
@@ -1217,13 +1282,13 @@
    "publicado": "2026-12-20T21:00:04Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT9M18S",
    "estimatedMinutesWatched": 9,
-   "averageViewDuration": 557,
-   "averageViewPercentage": 99.84,
+   "averageViewDuration": 279,
+   "averageViewPercentage": 50.11,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1554,76 +1619,15 @@
    "shares": 0
   },
   {
-   "youtube_id": "FpCzRhDqgbI",
-   "titulo": "Quantos Dias Dá Para Ficar Sem Dormir? #shorts",
-   "publicado": "2026-12-15T11:00:03Z",
+   "youtube_id": "HJX8xDZsS1k",
+   "titulo": "E Se a Sua Mão Tivesse Vontade Própria? (Síndrome da Mão Alheia)",
+   "publicado": "2026-12-28T21:00:35Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 129,
-   "curtidas": 2,
-   "comentarios": 0,
-   "duracao": "PT18S",
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 53.849999999999994,
-   "subscribersGained": 0,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "wf37zDQ_BIE",
-   "titulo": "Pensa num Número de 1 a 10 (Vou Adivinhar) #shorts",
-   "publicado": "2026-12-14T22:30:10Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 276,
-   "curtidas": 4,
-   "comentarios": 0,
-   "duracao": "PT24S",
-   "estimatedMinutesWatched": 75,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 130.66,
-   "subscribersGained": 0,
-   "likes": 4,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "6fG8VHMIsks",
-   "titulo": "E Se Você Nunca Mais Conseguisse Dormir? (Insônia Familiar Fatal)",
-   "publicado": "2026-12-14T21:00:18Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 19,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "duracao": "PT10M46S",
-   "estimatedMinutesWatched": 46,
-   "averageViewDuration": 193,
-   "averageViewPercentage": 29.969999999999995,
-   "subscribersGained": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "youtube_id": "uuTciinw1E8",
-   "titulo": "A Família Que Para de Dormir e Morre #shorts",
-   "publicado": "2026-12-14T16:00:24Z",
-   "privacidade": "public",
-   "agendado_para": null,
-   "views": 926,
-   "curtidas": 19,
-   "comentarios": 0,
-   "duracao": "PT31S",
-   "estimatedMinutesWatched": 103,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 40.88,
-   "subscribersGained": 2,
-   "likes": 19,
-   "comments": 0,
-   "shares": 0
+   "duracao": "PT9M34S"
   },
   {
    "youtube_id": "e29XTwpjwpU",
@@ -1671,13 +1675,13 @@
    "publicado": "2026-12-20T21:00:04Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT9M18S",
    "estimatedMinutesWatched": 9,
-   "averageViewDuration": 557,
-   "averageViewPercentage": 99.84,
+   "averageViewDuration": 279,
+   "averageViewPercentage": 50.11,
    "subscribersGained": 0,
    "likes": 0,
    "comments": 0,
@@ -1887,13 +1891,13 @@
    "publicado": "2026-12-12T22:30:34Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 973,
+   "views": 975,
    "curtidas": 15,
    "comentarios": 0,
    "duracao": "PT22S",
    "estimatedMinutesWatched": 90,
    "averageViewDuration": 10,
-   "averageViewPercentage": 45.6,
+   "averageViewPercentage": 45.65,
    "subscribersGained": 3,
    "likes": 15,
    "comments": 0,
@@ -2442,17 +2446,6 @@
    "curtidas": 0,
    "comentarios": 0,
    "duracao": "PT10M24S"
-  },
-  {
-   "youtube_id": "HJX8xDZsS1k",
-   "titulo": "E Se a Sua Mão Tivesse Vontade Própria? (Síndrome da Mão Alheia)",
-   "publicado": "2026-12-01T07:49:19Z",
-   "privacidade": "private",
-   "agendado_para": "2026-12-28T21:00:00Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "duracao": "PT9M34S"
   },
   {
    "youtube_id": "ya6uJUejF40",
@@ -3800,13 +3793,13 @@
    "publicado": "2025-10-15T13:01:22Z",
    "privacidade": "public",
    "agendado_para": null,
-   "views": 4396,
+   "views": 4416,
    "curtidas": 115,
-   "comentarios": 5,
+   "comentarios": 6,
    "duracao": "PT15M59S",
-   "estimatedMinutesWatched": 17779,
+   "estimatedMinutesWatched": 17854,
    "averageViewDuration": 357,
-   "averageViewPercentage": 37.25,
+   "averageViewPercentage": 37.3,
    "subscribersGained": 43,
    "likes": 115,
    "comments": 3,
@@ -4176,18 +4169,13 @@
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 49197,
-   "estimatedMinutesWatched": 6659
+   "views": 51079,
+   "estimatedMinutesWatched": 6873
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1775,
-   "estimatedMinutesWatched": 1241
-  },
-  {
-   "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 143,
-   "estimatedMinutesWatched": 200
+   "views": 1818,
+   "estimatedMinutesWatched": 1216
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -4195,24 +4183,29 @@
    "estimatedMinutesWatched": 191
   },
   {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 112,
+   "estimatedMinutesWatched": 185
+  },
+  {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 107,
+   "views": 111,
    "estimatedMinutesWatched": 35
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 96,
-   "estimatedMinutesWatched": 459
+   "views": 90,
+   "estimatedMinutesWatched": 419
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 23,
-   "estimatedMinutesWatched": 11
+   "views": 21,
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 16,
-   "estimatedMinutesWatched": 30
+   "views": 14,
+   "estimatedMinutesWatched": 41
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -4233,15 +4226,15 @@
  "paises": [
   {
    "country": "BR",
-   "views": 46239
+   "views": 47933
   },
   {
    "country": "PT",
-   "views": 1454
+   "views": 1512
   },
   {
    "country": "MX",
-   "views": 277
+   "views": 305
   },
   {
    "country": "AO",
@@ -4272,12 +4265,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 11.7
+   "viewerPercentage": 11.8
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 13.9
+   "viewerPercentage": 13.7
   },
   {
    "ageGroup": "age18-24",
@@ -4292,12 +4285,12 @@
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 12.1
+   "viewerPercentage": 12.2
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 11.4
+   "viewerPercentage": 11.3
   },
   {
    "ageGroup": "age35-44",
@@ -4307,12 +4300,12 @@
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.7
+   "viewerPercentage": 12.6
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 6.4
+   "viewerPercentage": 6.5
   },
   {
    "ageGroup": "age45-54",
@@ -4322,7 +4315,7 @@
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 1.6
+   "viewerPercentage": 1.7
   },
   {
    "ageGroup": "age55-64",
@@ -4349,822 +4342,17 @@
   },
   {
    "creatorContentType": "shorts",
-   "views": 50767,
-   "estimatedMinutesWatched": 6925,
-   "subscribersGained": 87
+   "views": 52687,
+   "estimatedMinutesWatched": 7142,
+   "subscribersGained": 95
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 720,
-   "estimatedMinutesWatched": 1916,
-   "subscribersGained": 6
+   "views": 679,
+   "estimatedMinutesWatched": 1842,
+   "subscribersGained": 5
   }
  ],
- "retencao": {
-  "Eg1ZJN9hwpI": [
-   [
-    0.01,
-    1.1
-   ],
-   [
-    0.02,
-    1.1
-   ],
-   [
-    0.03,
-    1.1
-   ],
-   [
-    0.04,
-    1.1
-   ],
-   [
-    0.05,
-    1.1
-   ],
-   [
-    0.06,
-    1.1
-   ],
-   [
-    0.07,
-    1.1
-   ],
-   [
-    0.08,
-    1.1
-   ],
-   [
-    0.09,
-    1.1
-   ],
-   [
-    0.1,
-    1.1
-   ],
-   [
-    0.11,
-    1.1
-   ],
-   [
-    0.12,
-    1.1
-   ],
-   [
-    0.13,
-    1.1
-   ],
-   [
-    0.14,
-    1.1
-   ],
-   [
-    0.15,
-    1.1
-   ],
-   [
-    0.16,
-    1.1
-   ],
-   [
-    0.17,
-    1.1
-   ],
-   [
-    0.18,
-    1.1
-   ],
-   [
-    0.19,
-    1.1
-   ],
-   [
-    0.2,
-    1.1
-   ],
-   [
-    0.21,
-    1.1
-   ],
-   [
-    0.22,
-    1.1
-   ],
-   [
-    0.23,
-    1.1
-   ],
-   [
-    0.24,
-    1
-   ],
-   [
-    0.25,
-    1
-   ],
-   [
-    0.26,
-    1
-   ],
-   [
-    0.27,
-    1
-   ],
-   [
-    0.28,
-    0.9
-   ],
-   [
-    0.29,
-    0.9
-   ],
-   [
-    0.3,
-    0.9
-   ],
-   [
-    0.31,
-    0.9
-   ],
-   [
-    0.32,
-    0.9
-   ],
-   [
-    0.33,
-    0.9
-   ],
-   [
-    0.34,
-    0.8
-   ],
-   [
-    0.35,
-    0.8
-   ],
-   [
-    0.36,
-    0.7
-   ],
-   [
-    0.37,
-    0.7
-   ],
-   [
-    0.38,
-    0.7
-   ],
-   [
-    0.39,
-    0.7
-   ],
-   [
-    0.4,
-    0.6
-   ],
-   [
-    0.41,
-    0.6
-   ],
-   [
-    0.42,
-    0.6
-   ],
-   [
-    0.43,
-    0.5
-   ],
-   [
-    0.44,
-    0.5
-   ],
-   [
-    0.45,
-    0.5
-   ],
-   [
-    0.46,
-    0.5
-   ],
-   [
-    0.47,
-    0.5
-   ],
-   [
-    0.48,
-    0.5
-   ],
-   [
-    0.49,
-    0.4
-   ],
-   [
-    0.5,
-    0.4
-   ],
-   [
-    0.51,
-    0.3
-   ],
-   [
-    0.52,
-    0.3
-   ],
-   [
-    0.53,
-    0.2
-   ],
-   [
-    0.54,
-    0.1
-   ],
-   [
-    0.55,
-    0.1
-   ],
-   [
-    0.56,
-    0.1
-   ],
-   [
-    0.57,
-    0.1
-   ],
-   [
-    0.58,
-    0.1
-   ],
-   [
-    0.59,
-    0.1
-   ],
-   [
-    0.6,
-    0.1
-   ],
-   [
-    0.61,
-    0.1
-   ],
-   [
-    0.62,
-    0.1
-   ],
-   [
-    0.63,
-    0.1
-   ],
-   [
-    0.64,
-    0.1
-   ],
-   [
-    0.65,
-    0.1
-   ],
-   [
-    0.66,
-    0.1
-   ],
-   [
-    0.67,
-    0.1
-   ],
-   [
-    0.68,
-    0.1
-   ],
-   [
-    0.69,
-    0.1
-   ],
-   [
-    0.7,
-    0.1
-   ],
-   [
-    0.71,
-    0.1
-   ],
-   [
-    0.72,
-    0.1
-   ],
-   [
-    0.73,
-    0.1
-   ],
-   [
-    0.74,
-    0.1
-   ],
-   [
-    0.75,
-    0.1
-   ],
-   [
-    0.76,
-    0.1
-   ],
-   [
-    0.77,
-    0.1
-   ],
-   [
-    0.78,
-    0.1
-   ],
-   [
-    0.79,
-    0.1
-   ],
-   [
-    0.8,
-    0.1
-   ],
-   [
-    0.81,
-    0.1
-   ],
-   [
-    0.82,
-    0.1
-   ],
-   [
-    0.83,
-    0.1
-   ],
-   [
-    0.84,
-    0.1
-   ],
-   [
-    0.85,
-    0.1
-   ],
-   [
-    0.86,
-    0.1
-   ],
-   [
-    0.87,
-    0.1
-   ],
-   [
-    0.88,
-    0.1
-   ],
-   [
-    0.89,
-    0.1
-   ],
-   [
-    0.9,
-    0.1
-   ],
-   [
-    0.91,
-    0.1
-   ],
-   [
-    0.92,
-    0.1
-   ],
-   [
-    0.93,
-    0.1
-   ],
-   [
-    0.94,
-    0.1
-   ],
-   [
-    0.95,
-    0.1
-   ],
-   [
-    0.96,
-    0.1
-   ],
-   [
-    0.97,
-    0.1
-   ],
-   [
-    0.98,
-    0.1
-   ],
-   [
-    0.99,
-    0.1
-   ],
-   [
-    1,
-    0.1
-   ]
-  ],
-  "Gzo0MVKG6JY": [
-   [
-    0.01,
-    1.065
-   ],
-   [
-    0.02,
-    1.063
-   ],
-   [
-    0.03,
-    1.061
-   ],
-   [
-    0.04,
-    1.056
-   ],
-   [
-    0.05,
-    1.05
-   ],
-   [
-    0.06,
-    1.043
-   ],
-   [
-    0.07,
-    1.041
-   ],
-   [
-    0.08,
-    1.041
-   ],
-   [
-    0.09,
-    1.034
-   ],
-   [
-    0.1,
-    1.034
-   ],
-   [
-    0.11,
-    1.034
-   ],
-   [
-    0.12,
-    1.034
-   ],
-   [
-    0.13,
-    1.011
-   ],
-   [
-    0.14,
-    0.982
-   ],
-   [
-    0.15,
-    0.93
-   ],
-   [
-    0.16,
-    0.885
-   ],
-   [
-    0.17,
-    0.849
-   ],
-   [
-    0.18,
-    0.817
-   ],
-   [
-    0.19,
-    0.765
-   ],
-   [
-    0.2,
-    0.752
-   ],
-   [
-    0.21,
-    0.686
-   ],
-   [
-    0.22,
-    0.67
-   ],
-   [
-    0.23,
-    0.641
-   ],
-   [
-    0.24,
-    0.616
-   ],
-   [
-    0.25,
-    0.58
-   ],
-   [
-    0.26,
-    0.56
-   ],
-   [
-    0.27,
-    0.544
-   ],
-   [
-    0.28,
-    0.542
-   ],
-   [
-    0.29,
-    0.53
-   ],
-   [
-    0.3,
-    0.517
-   ],
-   [
-    0.31,
-    0.49
-   ],
-   [
-    0.32,
-    0.474
-   ],
-   [
-    0.33,
-    0.456
-   ],
-   [
-    0.34,
-    0.449
-   ],
-   [
-    0.35,
-    0.431
-   ],
-   [
-    0.36,
-    0.422
-   ],
-   [
-    0.37,
-    0.406
-   ],
-   [
-    0.38,
-    0.395
-   ],
-   [
-    0.39,
-    0.372
-   ],
-   [
-    0.4,
-    0.366
-   ],
-   [
-    0.41,
-    0.357
-   ],
-   [
-    0.42,
-    0.357
-   ],
-   [
-    0.43,
-    0.352
-   ],
-   [
-    0.44,
-    0.348
-   ],
-   [
-    0.45,
-    0.345
-   ],
-   [
-    0.46,
-    0.334
-   ],
-   [
-    0.47,
-    0.33
-   ],
-   [
-    0.48,
-    0.323
-   ],
-   [
-    0.49,
-    0.32
-   ],
-   [
-    0.5,
-    0.316
-   ],
-   [
-    0.51,
-    0.309
-   ],
-   [
-    0.52,
-    0.307
-   ],
-   [
-    0.53,
-    0.298
-   ],
-   [
-    0.54,
-    0.284
-   ],
-   [
-    0.55,
-    0.278
-   ],
-   [
-    0.56,
-    0.275
-   ],
-   [
-    0.57,
-    0.273
-   ],
-   [
-    0.58,
-    0.273
-   ],
-   [
-    0.59,
-    0.271
-   ],
-   [
-    0.6,
-    0.269
-   ],
-   [
-    0.61,
-    0.26
-   ],
-   [
-    0.62,
-    0.255
-   ],
-   [
-    0.63,
-    0.244
-   ],
-   [
-    0.64,
-    0.237
-   ],
-   [
-    0.65,
-    0.235
-   ],
-   [
-    0.66,
-    0.235
-   ],
-   [
-    0.67,
-    0.228
-   ],
-   [
-    0.68,
-    0.217
-   ],
-   [
-    0.69,
-    0.212
-   ],
-   [
-    0.7,
-    0.208
-   ],
-   [
-    0.71,
-    0.196
-   ],
-   [
-    0.72,
-    0.185
-   ],
-   [
-    0.73,
-    0.181
-   ],
-   [
-    0.74,
-    0.169
-   ],
-   [
-    0.75,
-    0.163
-   ],
-   [
-    0.76,
-    0.16
-   ],
-   [
-    0.77,
-    0.156
-   ],
-   [
-    0.78,
-    0.149
-   ],
-   [
-    0.79,
-    0.142
-   ],
-   [
-    0.8,
-    0.14
-   ],
-   [
-    0.81,
-    0.135
-   ],
-   [
-    0.82,
-    0.129
-   ],
-   [
-    0.83,
-    0.122
-   ],
-   [
-    0.84,
-    0.12
-   ],
-   [
-    0.85,
-    0.115
-   ],
-   [
-    0.86,
-    0.113
-   ],
-   [
-    0.87,
-    0.108
-   ],
-   [
-    0.88,
-    0.104
-   ],
-   [
-    0.89,
-    0.104
-   ],
-   [
-    0.9,
-    0.097
-   ],
-   [
-    0.91,
-    0.095
-   ],
-   [
-    0.92,
-    0.093
-   ],
-   [
-    0.93,
-    0.09
-   ],
-   [
-    0.94,
-    0.09
-   ],
-   [
-    0.95,
-    0.09
-   ],
-   [
-    0.96,
-    0.088
-   ],
-   [
-    0.97,
-    0.086
-   ],
-   [
-    0.98,
-    0.081
-   ],
-   [
-    0.99,
-    0.081
-   ],
-   [
-    1,
-    0.079
-   ]
-  ]
- },
+ "retencao": {},
  "avisos": []
 }
