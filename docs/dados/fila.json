@@ -72,7 +72,7 @@
    "status": "publicado",
    "youtube_id": "Eg1ZJN9hwpI",
    "agendado_para": "2026-12-26T22:30:00Z",
-   "views": 436,
+   "views": 435,
    "publicado_em": "2026-12-26T22:30:04Z"
   },
   {
@@ -185,7 +185,7 @@
    "status": "publicado",
    "youtube_id": "IlULP_u_hd4",
    "agendado_para": "2026-12-28T22:30:00Z",
-   "views": 625,
+   "views": 683,
    "publicado_em": "2026-12-28T22:30:32Z"
   },
   {
@@ -261,7 +261,7 @@
    "status": "publicado",
    "youtube_id": "MpP79UAISYs",
    "agendado_para": "2026-12-28T11:00:00Z",
-   "views": 1037,
+   "views": 1043,
    "publicado_em": "2026-12-28T11:00:36Z"
   },
   {
@@ -299,7 +299,7 @@
    "status": "publicado",
    "youtube_id": "D-mVhcWoMLg",
    "agendado_para": "2026-12-31T16:00:00Z",
-   "views": 2,
+   "views": 87,
    "publicado_em": "2026-12-31T16:00:00Z"
   },
   {
@@ -337,7 +337,7 @@
    "status": "publicado",
    "youtube_id": "TekOgeH_dgk",
    "agendado_para": "2026-12-30T22:30:00Z",
-   "views": 1063,
+   "views": 1066,
    "publicado_em": "2026-12-30T22:30:37Z"
   },
   {
@@ -375,7 +375,7 @@
    "status": "publicado",
    "youtube_id": "Lt5JCiBl8R8",
    "agendado_para": "2026-12-31T11:00:00Z",
-   "views": 12,
+   "views": 51,
    "publicado_em": "2026-12-31T11:00:13Z"
   },
   {
@@ -386,6 +386,10 @@
     {
      "quando": "2026-12-01T08:05:39+00:00",
      "status": "agendado"
+    },
+    {
+     "quando": "2027-01-01T17:22:24+00:00",
+     "status": "publicado"
     }
    ],
    "tipo": "short",
@@ -406,10 +410,11 @@
    "duracao_s": 25,
    "run": "46601268760",
    "download": "https://github.com/amiraldopedro/descifre/actions/runs/46601268760",
-   "status": "agendado",
+   "status": "publicado",
    "youtube_id": "cwraN80aiy8",
    "agendado_para": "2026-12-31T22:30:00Z",
-   "views": 0
+   "views": 59,
+   "publicado_em": "2026-12-31T22:30:38Z"
   },
   {
    "id": "s127",
@@ -445,7 +450,7 @@
    "status": "publicado",
    "youtube_id": "WMg2zv5R1Dk",
    "agendado_para": "2026-12-29T16:00:00Z",
-   "views": 1082,
+   "views": 1038,
    "publicado_em": "2026-12-29T16:00:29Z"
   },
   {
@@ -482,7 +487,7 @@
    "status": "publicado",
    "youtube_id": "j1SHPGZGHV8",
    "agendado_para": "2026-12-27T22:30:00Z",
-   "views": 1251,
+   "views": 1268,
    "publicado_em": "2026-12-27T22:30:19Z"
   },
   {
@@ -519,7 +524,7 @@
    "status": "publicado",
    "youtube_id": "u8X6UHf2rWE",
    "agendado_para": "2026-12-27T16:00:00Z",
-   "views": 884,
+   "views": 962,
    "publicado_em": "2026-12-27T16:00:39Z"
   },
   {
@@ -595,7 +600,7 @@
    "status": "publicado",
    "youtube_id": "13vUMkdsCdY",
    "agendado_para": "2026-12-30T11:00:00Z",
-   "views": 916,
+   "views": 964,
    "publicado_em": "2026-12-30T11:00:07Z"
   },
   {
@@ -633,7 +638,7 @@
    "status": "publicado",
    "youtube_id": "H7epOUuNfeQ",
    "agendado_para": "2026-12-29T11:00:00Z",
-   "views": 360,
+   "views": 247,
    "publicado_em": "2026-12-29T11:00:36Z"
   },
   {
@@ -671,7 +676,7 @@
    "status": "publicado",
    "youtube_id": "zrH6jTSJCxQ",
    "agendado_para": "2026-12-30T16:00:00Z",
-   "views": 1002,
+   "views": 1003,
    "publicado_em": "2026-12-30T16:00:24Z"
   },
   {
@@ -709,7 +714,7 @@
    "status": "publicado",
    "youtube_id": "Tg-tcVxSkVU",
    "agendado_para": "2026-12-28T16:00:00Z",
-   "views": 904,
+   "views": 993,
    "publicado_em": "2026-12-28T16:00:39Z"
   },
   {
@@ -823,7 +828,7 @@
    "status": "publicado",
    "youtube_id": "5DA2YPdv8TE",
    "agendado_para": "2026-12-29T22:30:00Z",
-   "views": 738,
+   "views": 51,
    "publicado_em": "2026-12-29T22:30:27Z"
   },
   {
@@ -898,7 +903,7 @@
    "status": "publicado",
    "youtube_id": "qwOtPkzm6uc",
    "agendado_para": "2026-12-26T11:00:00Z",
-   "views": 1018,
+   "views": 1019,
    "publicado_em": "2026-12-26T11:00:28Z"
   },
   {
@@ -974,7 +979,7 @@
    "status": "publicado",
    "youtube_id": "xPPuXDv0c7M",
    "agendado_para": "2026-12-25T22:30:00Z",
-   "views": 1299,
+   "views": 1301,
    "publicado_em": "2026-12-25T22:30:07Z"
   },
   {
@@ -1087,7 +1092,7 @@
    "status": "publicado",
    "youtube_id": "vWALTacASiA",
    "agendado_para": "2026-12-24T11:00:00Z",
-   "views": 1099,
+   "views": 1106,
    "publicado_em": "2026-12-24T11:00:39Z"
   },
   {
@@ -1125,7 +1130,7 @@
    "status": "publicado",
    "youtube_id": "aqrlLBibEkk",
    "agendado_para": "2026-12-22T16:00:00Z",
-   "views": 999,
+   "views": 1001,
    "publicado_em": "2026-12-22T16:00:05Z"
   },
   {
@@ -1428,7 +1433,7 @@
    "status": "publicado",
    "youtube_id": "3xVYLCGPZyg",
    "agendado_para": "2026-12-23T11:00:00Z",
-   "views": 192,
+   "views": 195,
    "publicado_em": "2026-12-23T11:00:17Z"
   },
   {
@@ -3140,7 +3145,7 @@
    "status": "publicado",
    "youtube_id": "hGkjT2cL4IQ",
    "agendado_para": "2026-12-22T21:00:00Z",
-   "views": 1,
+   "views": 2,
    "publicado_em": "2026-12-22T21:00:10Z"
   },
   {
@@ -3463,7 +3468,7 @@
    "status": "publicado",
    "youtube_id": "t_UcOf55zcI",
    "agendado_para": "2026-12-06T21:00:00Z",
-   "views": 15,
+   "views": 16,
    "publicado_em": "2026-12-06T21:00:28Z"
   },
   {
@@ -4938,7 +4943,7 @@
    "status": "publicado",
    "youtube_id": "Ynz5MyedtVw",
    "agendado_para": "2026-11-28T22:00:00Z",
-   "views": 481,
+   "views": 483,
    "publicado_em": "2026-11-17T09:53:50Z"
   },
   {
@@ -5547,7 +5552,7 @@
    "status": "publicado",
    "youtube_id": "yoOL8Y84Ijw",
    "agendado_para": "2026-11-18T15:00:00Z",
-   "views": 2,
+   "views": 5,
    "publicado_em": "2026-11-18T15:00:03Z"
   },
   {
@@ -6369,5 +6374,5 @@
   ],
   "fuso": "America/Sao_Paulo"
  },
- "atualizado": "2026-12-31T17:10:03+00:00"
+ "atualizado": "2027-01-01T17:22:24+00:00"
 }
